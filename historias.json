@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-26c",
+ "em": "2026-12-27",
  "historias": [
   {
    "id": "prilili",
@@ -1950,7 +1950,15 @@
      "url": "https://www.cbsnews.com/amp/news/sunspring-film-written-by-artificial-intelligence"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Sunspring"
+    ],
+    "anos": [
+     2016
+    ]
+   }
   },
   {
    "id": "ia-avos",
@@ -2001,7 +2009,15 @@
      "url": "https://techcrunch.com/2024/05/11/at-the-ai-film-festival-humanity-triumphed-over-tech"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Where Do Grandmas Go When They Get Lost?"
+    ],
+    "anos": [
+     2024
+    ]
+   }
   },
   {
    "id": "ia-festival",
@@ -2050,7 +2066,8 @@
      "url": "https://www.dawn.com/news/1833186"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "ia-casa",
@@ -2104,7 +2121,15 @@
      "url": "https://www.rollingstone.com/culture-council/articles/why-best-ai-films-dont-feel-artificial-at-all-1235407766/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Get Me Out"
+    ],
+    "anos": [
+     2024
+    ]
+   }
   },
   {
    "id": "dorama-sonata",
@@ -2157,7 +2182,13 @@
      "url": "https://news.abs-cbn.com/entertainment/08/25/23/korea-boom-in-japan-sparked-by-drama-20-yrs-ago-kept-going-by-young"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Winter Sonata"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "dorama-ilha",
@@ -2202,7 +2233,13 @@
      "url": "https://www.koreaherald.com/article/10354054"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Winter Sonata"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "dorama-palacio",
@@ -2252,7 +2289,14 @@
      "url": "https://www.koreaherald.com/article/10354054"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Jewel in the Palace",
+     "Dae Jang Geum"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "web-the-spot",
@@ -2306,7 +2350,8 @@
      "url": "https://encyclopedia.pub/entry/37188"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "web-lonelygirl",
@@ -2360,7 +2405,8 @@
      "url": "https://nzherald.co.nz/entertainment/kiwi-youtube-sensation-lonelygirl15-celebrates-10-year-anniversary/7WO672RQJGERNLDQXIIFUKYIW4"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "lgbt-diferente",
@@ -2416,7 +2462,17 @@
      "url": "https://www.goethe.de/ins/jp/en/m/kul/eui/filmspezial-rvp/verboten-verwegen-visionaer.html"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Diferente dos Outros",
+     "Anders als die Andern",
+     "Different from the Others"
+    ],
+    "anos": [
+     1919
+    ]
+   }
   },
   {
    "id": "lgbt-uniforme",
@@ -2467,7 +2523,16 @@
      "url": "https://www.goethe.de/prj/geg/en/thm/flm/27211823.html"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Senhoritas de Uniforme",
+     "Mädchen in Uniform"
+    ],
+    "anos": [
+     1931
+    ]
+   }
   },
   {
    "id": "natal-felicidade",
@@ -2523,7 +2588,16 @@
      "url": "https://www.historyhit.com/culture/1946-wonderful-life/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Felicidade Não se Compra",
+     "It's a Wonderful Life"
+    ],
+    "anos": [
+     1946
+    ]
+   }
   },
   {
    "id": "natal-neve",
@@ -2577,7 +2651,16 @@
      "url": "https://www.thepinknews.com/2026/12/23/wonderful-life-80th-anniversary/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Felicidade Não se Compra",
+     "It's a Wonderful Life"
+    ],
+    "anos": [
+     1946
+    ]
+   }
   },
   {
    "id": "natal-cartao",
@@ -2627,7 +2710,16 @@
      "url": "https://www.thepinknews.com/2026/12/23/wonderful-life-80th-anniversary/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Felicidade Não se Compra",
+     "It's a Wonderful Life"
+    ],
+    "anos": [
+     1946
+    ]
+   }
   },
   {
    "id": "musical-chuva",
@@ -2679,7 +2771,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-toe-tapping-facts-about-singin-rain"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Cantando na Chuva",
+     "Singin' in the Rain"
+    ],
+    "anos": [
+     1952
+    ]
+   }
   },
   {
    "id": "musical-debbie",
@@ -2730,7 +2831,16 @@
      "url": "https://www.filmsite.org/singinintherain.html"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Cantando na Chuva",
+     "Singin' in the Rain"
+    ],
+    "anos": [
+     1952
+    ]
+   }
   },
   {
    "id": "catastrofe-som",
@@ -2784,7 +2894,16 @@
      "url": "https://filmstories.co.uk/news/earthquake-and-how-sensurround-shook-1974s-cinemas-to-their-foundations/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Terremoto",
+     "Earthquake"
+    ],
+    "anos": [
+     1974
+    ]
+   }
   },
   {
    "id": "catastrofe-torre",
@@ -2839,7 +2958,16 @@
      "url": "https://spokesman.com/further-review/disaster-at-the-theatres"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Inferno na Torre",
+     "The Towering Inferno"
+    ],
+    "anos": [
+     1974
+    ]
+   }
   },
   {
    "id": "esqueletos-jasao",
@@ -2896,7 +3024,16 @@
      "url": "https://animationobsessive.substack.com/p/how-ray-harryhausen-conjured-the"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Jasão e os Argonautas",
+     "Jason and the Argonauts"
+    ],
+    "anos": [
+     1963
+    ]
+   }
   },
   {
    "id": "betty-boop",
@@ -2938,7 +3075,13 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Betty Boop"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "tom-jerry-nome",
@@ -2989,7 +3132,15 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Tom e Jerry",
+     "Tom and Jerry",
+     "Tom & Jerry"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "jerry-danca",
@@ -3036,7 +3187,16 @@
      "url": "https://metv.com/lists/5-things-you-never-knew-about-tom-and-jerry-cartoons"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Marujos do Amor",
+     "Anchors Aweigh"
+    ],
+    "anos": [
+     1945
+    ]
+   }
   },
   {
    "id": "totoro-bicho",
@@ -3078,7 +3238,17 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Meu Amigo Totoro",
+     "Meu Vizinho Totoro",
+     "My Neighbor Totoro"
+    ],
+    "anos": [
+     1988
+    ]
+   }
   },
   {
    "id": "smurfette",
@@ -3120,7 +3290,15 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Os Smurfs",
+     "The Smurfs",
+     "Smurfs"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "gato-felix",
@@ -3163,7 +3341,15 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Gato Félix",
+     "O Gato Félix",
+     "Felix the Cat"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "pateta-pai",
@@ -3211,7 +3397,16 @@
      "url": "https://listverse.com/2013/12/02/10-forgotten-facts-about-classic-cartoon-characters/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Pateta: O Filme",
+     "A Goofy Movie"
+    ],
+    "anos": [
+     1995
+    ]
+   }
   },
   {
    "id": "akira-cores",
@@ -3262,7 +3457,15 @@
      "url": "https://www.fandom.com/articles/why-akira-was-such-a-groundbreaking-film"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Akira"
+    ],
+    "anos": [
+     1988
+    ]
+   }
   },
   {
    "id": "akira-vozes",
@@ -3307,7 +3510,15 @@
      "url": "https://www.slashfilm.com/807579/how-akiras-record-breaking-use-of-color-resulted-in-50-new-shades"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Akira"
+    ],
+    "anos": [
+     1988
+    ]
+   }
   },
   {
    "id": "nanook-fogo",
@@ -3358,7 +3569,17 @@
      "url": "https://publicdomainreview.org/collection/nanook-of-the-north/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Nanook, o Esquimó",
+     "Nanook do Norte",
+     "Nanook of the North"
+    ],
+    "anos": [
+     1922
+    ]
+   }
   },
   {
    "id": "nanook-iglu",
@@ -3407,7 +3628,17 @@
      "url": "https://www.Wikipedia.com/wiki/Nanook_of_the_North"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Nanook, o Esquimó",
+     "Nanook do Norte",
+     "Nanook of the North"
+    ],
+    "anos": [
+     1922
+    ]
+   }
   },
   {
    "id": "nanook-morsa",
@@ -3457,7 +3688,17 @@
      "url": "https://www.thecanadianencyclopedia.ca/article/nanook-of-the-north/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Nanook, o Esquimó",
+     "Nanook do Norte",
+     "Nanook of the North"
+    ],
+    "anos": [
+     1922
+    ]
+   }
   },
   {
    "id": "geri-xadrez",
@@ -3509,7 +3750,16 @@
      "url": "https://www.wonderwall.com/?p=349050"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Jogo de Geri",
+     "Geri's Game"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "geri-paleto",
@@ -3551,7 +3801,16 @@
      "url": "https://cartoonbrew.com/cgi/geris-game-turns-20-director-jan-pinkava-reflects-game-changing-pixar-short-154646.html"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Jogo de Geri",
+     "Geri's Game"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "hair-love",
@@ -3601,7 +3860,15 @@
      "url": "https://www.shortoftheweek.com/news/oscar-winning-short-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Hair Love"
+    ],
+    "anos": [
+     2019
+    ]
+   }
   },
   {
    "id": "bao",
@@ -3649,7 +3916,15 @@
      "url": "https://www.wonderwall.com/?p=349050"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Bao"
+    ],
+    "anos": [
+     2018
+    ]
+   }
   },
   {
    "id": "queen-live-aid",
@@ -3700,7 +3975,8 @@
      "url": "https://www.history.com/articles/freddie-mercury-queen-live-aid-performance-1985"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "queen-volume",
@@ -3740,7 +4016,8 @@
      "url": "https://www.history.com/articles/freddie-mercury-queen-live-aid-performance-1985"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "woodstock",
@@ -3786,7 +4063,16 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Woodstock",
+     "Woodstock: 3 Dias de Paz, Amor e Música"
+    ],
+    "anos": [
+     1970
+    ]
+   }
   },
   {
    "id": "beatles-shea",
@@ -3831,7 +4117,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "elvis-68",
@@ -3878,7 +4165,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "dylan-eletrico",
@@ -3924,7 +4212,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "nirvana-acustico",
@@ -3969,7 +4258,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "beyonce-coachella",
@@ -4008,7 +4298,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "prince-chuva",
@@ -4052,7 +4343,8 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "hendrix-manha",
@@ -4092,7 +4384,16 @@
      "url": "https://festivaltopia.com/?p=50388"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Woodstock",
+     "Woodstock: 3 Dias de Paz, Amor e Música"
+    ],
+    "anos": [
+     1970
+    ]
+   }
   },
   {
    "id": "compadecida-cidade",
@@ -4140,7 +4441,16 @@
      "url": "https://concursosnobrasil.com/artigo/6-curiosidades-sobre-o-filme-o-auto-da-compadecida/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Auto da Compadecida",
+     "A Dog's Will"
+    ],
+    "anos": [
+     2000
+    ]
+   }
   },
   {
    "id": "compadecida-dupla",
@@ -4187,7 +4497,16 @@
      "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2024/12/amp/7015340-4-curiosidades-de-o-auto-da-compadecida-por-selton-mello.html"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Auto da Compadecida",
+     "A Dog's Will"
+    ],
+    "anos": [
+     2000
+    ]
+   }
   },
   {
    "id": "compadecida-severino",
@@ -4229,7 +4548,16 @@
      "url": "https://concursosnobrasil.com/artigo/6-curiosidades-sobre-o-filme-o-auto-da-compadecida/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Auto da Compadecida",
+     "A Dog's Will"
+    ],
+    "anos": [
+     2000
+    ]
+   }
   },
   {
    "id": "cidade-de-deus",
@@ -4280,7 +4608,16 @@
      "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000100745/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Cidade de Deus",
+     "City of God"
+    ],
+    "anos": [
+     2002
+    ]
+   }
   },
   {
    "id": "central-cartas",
@@ -4327,7 +4664,16 @@
      "url": "https://www.adorocinema.com/filmes/filme-19250/curiosidades/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Central do Brasil",
+     "Central Station"
+    ],
+    "anos": [
+     1998
+    ]
+   }
   },
   {
    "id": "ryan-um-dia",
@@ -4374,7 +4720,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-fascinating-facts-about-saving-private-ryan"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Resgate do Soldado Ryan",
+     "Saving Private Ryan"
+    ],
+    "anos": [
+     1998
+    ]
+   }
   },
   {
    "id": "ryan-praia",
@@ -4423,7 +4778,16 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Resgate do Soldado Ryan",
+     "Saving Private Ryan"
+    ],
+    "anos": [
+     1998
+    ]
+   }
   },
   {
    "id": "ryan-treino",
@@ -4467,7 +4831,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-fascinating-facts-about-saving-private-ryan"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Resgate do Soldado Ryan",
+     "Saving Private Ryan"
+    ],
+    "anos": [
+     1998
+    ]
+   }
   },
   {
    "id": "platoon",
@@ -4513,7 +4886,15 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Platoon"
+    ],
+    "anos": [
+     1986
+    ]
+   }
   },
   {
    "id": "dunkirk",
@@ -4559,7 +4940,15 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Dunkirk"
+    ],
+    "anos": [
+     2017
+    ]
+   }
   },
   {
    "id": "apocalypse-now",
@@ -4605,7 +4994,15 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Apocalypse Now"
+    ],
+    "anos": [
+     1979
+    ]
+   }
   },
   {
    "id": "guerra-ao-terror",
@@ -4648,7 +5045,16 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Guerra ao Terror",
+     "The Hurt Locker"
+    ],
+    "anos": [
+     2009
+    ]
+   }
   },
   {
    "id": "falcao-negro",
@@ -4688,7 +5094,16 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Falcão Negro em Perigo",
+     "Black Hawk Down"
+    ],
+    "anos": [
+     2001
+    ]
+   }
   },
   {
    "id": "nascido-para-matar",
@@ -4729,7 +5144,16 @@
      "url": "https://www.factinate.com/things/24-brutal-facts-war-films"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Nascido para Matar",
+     "Full Metal Jacket"
+    ],
+    "anos": [
+     1987
+    ]
+   }
   },
   {
    "id": "dragao-maos",
@@ -4771,7 +5195,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-enter-the-dragon-bruce-lee"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Operação Dragão",
+     "Enter the Dragon"
+    ],
+    "anos": [
+     1973
+    ]
+   }
   },
   {
    "id": "dragao-espelhos",
@@ -4813,7 +5246,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-enter-the-dragon-bruce-lee"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Operação Dragão",
+     "Enter the Dragon"
+    ],
+    "anos": [
+     1973
+    ]
+   }
   },
   {
    "id": "dragao-figurantes",
@@ -4853,7 +5295,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-enter-the-dragon-bruce-lee"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Operação Dragão",
+     "Enter the Dragon"
+    ],
+    "anos": [
+     1973
+    ]
+   }
   },
   {
    "id": "dragao-jackie",
@@ -4894,7 +5345,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-enter-the-dragon-bruce-lee"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Operação Dragão",
+     "Enter the Dragon"
+    ],
+    "anos": [
+     1973
+    ]
+   }
   },
   {
    "id": "dragao-garrafa",
@@ -4934,7 +5394,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-enter-the-dragon-bruce-lee"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Operação Dragão",
+     "Enter the Dragon"
+    ],
+    "anos": [
+     1973
+    ]
+   }
   },
   {
    "id": "tres-homens-ponte",
@@ -4981,7 +5450,17 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/12-great-facts-about-good-bad-and-ugly"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Três Homens em Conflito",
+     "The Good, the Bad and the Ugly",
+     "Il buono, il brutto, il cattivo"
+    ],
+    "anos": [
+     1966
+    ]
+   }
   },
   {
    "id": "tres-homens-charuto",
@@ -5022,7 +5501,17 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/12-great-facts-about-good-bad-and-ugly"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Três Homens em Conflito",
+     "The Good, the Bad and the Ugly",
+     "Il buono, il brutto, il cattivo"
+    ],
+    "anos": [
+     1966
+    ]
+   }
   },
   {
    "id": "tres-homens-titulo",
@@ -5063,7 +5552,17 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/12-great-facts-about-good-bad-and-ugly"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Três Homens em Conflito",
+     "The Good, the Bad and the Ugly",
+     "Il buono, il brutto, il cattivo"
+    ],
+    "anos": [
+     1966
+    ]
+   }
   },
   {
    "id": "tres-homens-poncho",
@@ -5104,7 +5603,17 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/12-great-facts-about-good-bad-and-ugly"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Três Homens em Conflito",
+     "The Good, the Bad and the Ugly",
+     "Il buono, il brutto, il cattivo"
+    ],
+    "anos": [
+     1966
+    ]
+   }
   },
   {
    "id": "round6-dez-anos",
@@ -5151,7 +5660,14 @@
      "url": "https://www.buzzfeed.com/jennaguillaume/squid-game-behind-the-scenes-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Round 6",
+     "Squid Game"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "round6-boneca",
@@ -5192,7 +5708,14 @@
      "url": "https://www.buzzfeed.com/jennaguillaume/squid-game-behind-the-scenes-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Round 6",
+     "Squid Game"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "round6-corda",
@@ -5233,7 +5756,14 @@
      "url": "https://www.buzzfeed.com/jennaguillaume/squid-game-behind-the-scenes-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Round 6",
+     "Squid Game"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "round6-doce",
@@ -5273,7 +5803,14 @@
      "url": "https://www.buzzfeed.com/jennaguillaume/squid-game-behind-the-scenes-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Round 6",
+     "Squid Game"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "round6-amizade",
@@ -5313,7 +5850,14 @@
      "url": "https://www.buzzfeed.com/jennaguillaume/squid-game-behind-the-scenes-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Round 6",
+     "Squid Game"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "titanic-desenho",
@@ -5360,7 +5904,15 @@
      "url": "https://nzherald.co.nz/entertainment/20-years-on-what-you-never-knew-about-titanic/VKX3MXHZB5EUCNBBZGQTMGSAHI"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-metade",
@@ -5401,7 +5953,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-estrelas",
@@ -5442,7 +6002,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-escada",
@@ -5483,7 +6051,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-1912",
@@ -5524,7 +6100,16 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Salva do Titanic",
+     "Saved from the Titanic"
+    ],
+    "anos": [
+     1912
+    ]
+   }
   },
   {
    "id": "titanic-rosa",
@@ -5566,7 +6151,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-musica",
@@ -5607,7 +6200,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "titanic-ator",
@@ -5648,7 +6249,15 @@
      "url": "https://bestlifeonline.com/titanic-facts/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Titanic"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "tenue-linha",
@@ -5699,7 +6308,16 @@
      "url": "https://www.criterion.com/current/posts/3500-the-thin-blue-line-a-radical-classic"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Tênue Linha da Morte",
+     "The Thin Blue Line"
+    ],
+    "anos": [
+     1988
+    ]
+   }
   },
   {
    "id": "tenue-reencenar",
@@ -5743,7 +6361,16 @@
      "url": "https://www.denofgeek.com/tv/the-thin-blue-line-and-its-prestige-true-crime-legacy/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Tênue Linha da Morte",
+     "The Thin Blue Line"
+    ],
+    "anos": [
+     1988
+    ]
+   }
   },
   {
    "id": "chihiro-roteiro",
@@ -5785,7 +6412,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-fascinating-facts-about-spirited-away"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Viagem de Chihiro",
+     "Spirited Away"
+    ],
+    "anos": [
+     2001
+    ]
+   }
   },
   {
    "id": "chihiro-bicicleta",
@@ -5827,7 +6463,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-fascinating-facts-about-spirited-away"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Viagem de Chihiro",
+     "Spirited Away"
+    ],
+    "anos": [
+     2001
+    ]
+   }
   },
   {
    "id": "chihiro-dragao",
@@ -5868,7 +6513,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-fascinating-facts-about-spirited-away"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Viagem de Chihiro",
+     "Spirited Away"
+    ],
+    "anos": [
+     2001
+    ]
+   }
   },
   {
    "id": "mononoke-espada",
@@ -5910,7 +6564,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/13-crowning-facts-about-princess-mononoke"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Princesa Mononoke",
+     "Princess Mononoke"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "mononoke-lapis",
@@ -5951,7 +6614,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/13-crowning-facts-about-princess-mononoke"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Princesa Mononoke",
+     "Princess Mononoke"
+    ],
+    "anos": [
+     1997
+    ]
+   }
   },
   {
    "id": "halloween-mascara",
@@ -5997,7 +6669,16 @@
      "url": "https://www.rd.com/article/fun-facts-about-scary-movies/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Halloween",
+     "Halloween: A Noite do Terror"
+    ],
+    "anos": [
+     1978
+    ]
+   }
   },
   {
    "id": "tubarao",
@@ -6039,7 +6720,16 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Tubarão",
+     "Jaws"
+    ],
+    "anos": [
+     1975
+    ]
+   }
   },
   {
    "id": "psicose-descarga",
@@ -6084,7 +6774,16 @@
      "url": "https://www.rd.com/article/fun-facts-about-scary-movies/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Psicose",
+     "Psycho"
+    ],
+    "anos": [
+     1960
+    ]
+   }
   },
   {
    "id": "iluminado-folhas",
@@ -6126,7 +6825,16 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Iluminado",
+     "The Shining"
+    ],
+    "anos": [
+     1980
+    ]
+   }
   },
   {
    "id": "bruxa-blair",
@@ -6167,7 +6875,16 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "A Bruxa de Blair",
+     "The Blair Witch Project"
+    ],
+    "anos": [
+     1999
+    ]
+   }
   },
   {
    "id": "king-kong",
@@ -6209,7 +6926,15 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "King Kong"
+    ],
+    "anos": [
+     1933
+    ]
+   }
   },
   {
    "id": "paranormal-spielberg",
@@ -6250,7 +6975,17 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Atividade Paranormal",
+     "Paranormal Activity"
+    ],
+    "anos": [
+     2007,
+     2009
+    ]
+   }
   },
   {
    "id": "lagoa-negra",
@@ -6291,7 +7026,16 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Monstro da Lagoa Negra",
+     "Creature from the Black Lagoon"
+    ],
+    "anos": [
+     1954
+    ]
+   }
   },
   {
    "id": "carrie",
@@ -6332,7 +7076,16 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Carrie, a Estranha",
+     "Carrie"
+    ],
+    "anos": [
+     1976
+    ]
+   }
   },
   {
    "id": "gremlins",
@@ -6374,7 +7127,15 @@
      "url": "https://www.mentalfloss.com/article/590273/40-fascinating-facts-about-your-favorite-horror-movies"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Gremlins"
+    ],
+    "anos": [
+     1984
+    ]
+   }
   },
   {
    "id": "filadelfia",
@@ -6416,7 +7177,16 @@
      "url": "https://www.buzzfeed.com/briangalindo/lgbtq-movie-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Filadélfia",
+     "Philadelphia"
+    ],
+    "anos": [
+     1993
+    ]
+   }
   },
   {
    "id": "moonlight",
@@ -6462,7 +7232,16 @@
      "url": "https://amp.cbc.ca/radio/q/blog/oscars-5-things-you-didn-t-know-about-moonlight-1.3996507"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Moonlight",
+     "Moonlight: Sob a Luz do Luar"
+    ],
+    "anos": [
+     2016
+    ]
+   }
   },
   {
    "id": "paris-is-burning",
@@ -6504,7 +7283,15 @@
      "url": "https://www.buzzfeed.com/briangalindo/lgbtq-movie-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Paris Is Burning"
+    ],
+    "anos": [
+     1990
+    ]
+   }
   },
   {
    "id": "watermelon-woman",
@@ -6546,7 +7333,15 @@
      "url": "https://www.buzzfeed.com/briangalindo/lgbtq-movie-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "The Watermelon Woman"
+    ],
+    "anos": [
+     1996
+    ]
+   }
   },
   {
    "id": "brokeback-espera",
@@ -6594,7 +7389,16 @@
      "url": "https://moviefone.com/news/brokeback-mountain-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Segredo de Brokeback Mountain",
+     "Brokeback Mountain"
+    ],
+    "anos": [
+     2005
+    ]
+   }
   },
   {
    "id": "brokeback-joelho",
@@ -6635,7 +7439,16 @@
      "url": "https://moviefone.com/news/brokeback-mountain-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Segredo de Brokeback Mountain",
+     "Brokeback Mountain"
+    ],
+    "anos": [
+     2005
+    ]
+   }
   },
   {
    "id": "rocky-horror",
@@ -6678,7 +7491,15 @@
      "url": "https://www.buzzfeed.com/briangalindo/lgbtq-movie-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "The Rocky Horror Picture Show"
+    ],
+    "anos": [
+     1975
+    ]
+   }
   },
   {
    "id": "oz-arco-iris",
@@ -6720,7 +7541,16 @@
      "url": "https://www.buzzfeed.com/briangalindo/lgbtq-movie-facts"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Mágico de Oz",
+     "The Wizard of Oz"
+    ],
+    "anos": [
+     1939
+    ]
+   }
   },
   {
    "id": "tres-por-cento",
@@ -6768,7 +7598,8 @@
      "url": "https://napratica.org.br/noticias/da-rejeicao-presenca-em-190-paises-jornada-de-3"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "matrix-barato",
@@ -6810,7 +7641,8 @@
      "url": "https://napratica.org.br/noticias/da-rejeicao-presenca-em-190-paises-jornada-de-3"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "semTitulo": true
   },
   {
    "id": "presidente-papel",
@@ -6863,7 +7695,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/13-investigative-facts-about-all-presidents-men"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Todos os Homens do Presidente",
+     "All the President's Men"
+    ],
+    "anos": [
+     1976
+    ]
+   }
   },
   {
    "id": "prenda-me-walken",
@@ -6914,7 +7755,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/12-fast-facts-about-catch-me-if-you-can"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Prenda-me Se For Capaz",
+     "Catch Me If You Can"
+    ],
+    "anos": [
+     2002
+    ]
+   }
   },
   {
    "id": "zodiaco-carvalhos",
@@ -6964,7 +7814,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-killer-facts-about-zodiac"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Zodíaco",
+     "Zodiac"
+    ],
+    "anos": [
+     2007
+    ]
+   }
   },
   {
    "id": "the-guild",
@@ -7016,7 +7875,13 @@
      "url": "https://www.inverse.com/article/35239-the-guild-felicia-day-oral-history"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "The Guild"
+    ],
+    "serie": true
+   }
   },
   {
    "id": "dr-horrible",
@@ -7067,7 +7932,15 @@
      "url": "https://www.tvline.com/news/dr-horrible-sing-along-blog-cast-reunion-memories-649628/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Dr. Horrible's Sing-Along Blog"
+    ],
+    "anos": [
+     2008
+    ]
+   }
   },
   {
    "id": "esqueceram-filme-falso",
@@ -7118,7 +7991,16 @@
      "url": "https://www.tvinsider.com/1343509/angels-with-filthy-souls-home-alone-real-movie/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Esqueceram de Mim",
+     "Home Alone"
+    ],
+    "anos": [
+     1990
+    ]
+   }
   },
   {
    "id": "charlie-brown-natal",
@@ -7171,7 +8053,16 @@
      "url": "https://www.mentalfloss.com/holidays/christmas/14-blockheaded-facts-about-charlie-brown-christmas"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Natal do Charlie Brown",
+     "A Charlie Brown Christmas"
+    ],
+    "anos": [
+     1965
+    ]
+   }
   },
   {
    "id": "snoopy-voz",
@@ -7217,7 +8108,16 @@
      "url": "https://www.mentalfloss.com/holidays/christmas/14-blockheaded-facts-about-charlie-brown-christmas"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Natal do Charlie Brown",
+     "A Charlie Brown Christmas"
+    ],
+    "anos": [
+     1965
+    ]
+   }
   },
   {
    "id": "ia-geada",
@@ -7267,7 +8167,15 @@
      "url": "https://www.technologyreview.com/2023/06/01/1073858/surreal-ai-generative-video-changing-film/amp/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "The Frost"
+    ],
+    "anos": [
+     2023
+    ]
+   }
   },
   {
    "id": "ia-balao",
@@ -7317,7 +8225,15 @@
      "url": "https://www.fxguide.com/fxfeatured/actually-using-sora/"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Air Head"
+    ],
+    "anos": [
+     2024
+    ]
+   }
   },
   {
    "id": "karate-miyagi",
@@ -7373,7 +8289,17 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/30-facts-about-karate-kid"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "Karatê Kid",
+     "Karatê Kid: A Hora da Verdade",
+     "The Karate Kid"
+    ],
+    "anos": [
+     1984
+    ]
+   }
   },
   {
    "id": "tigre-arvores",
@@ -7425,7 +8351,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-high-flying-facts-about-crouching-tiger-hidden-dragon"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Tigre e o Dragão",
+     "Crouching Tiger, Hidden Dragon"
+    ],
+    "anos": [
+     2000
+    ]
+   }
   },
   {
    "id": "tigre-idioma",
@@ -7471,7 +8406,16 @@
      "url": "https://www.mentalfloss.com/entertainment/movies/15-high-flying-facts-about-crouching-tiger-hidden-dragon"
     }
    ],
-   "revisado": "2026-12-26"
+   "revisado": "2026-12-26",
+   "ver": {
+    "nomes": [
+     "O Tigre e o Dragão",
+     "Crouching Tiger, Hidden Dragon"
+    ],
+    "anos": [
+     2000
+    ]
+   }
   }
  ]
 }

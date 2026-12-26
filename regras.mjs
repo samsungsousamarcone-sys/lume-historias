@@ -15,8 +15,10 @@ export function story(x){
  if(!nomes||!titulo||!chamada||!paginas||!fontes||!perguntas)return null;
  const anos=[...(year(x.ano)?[x.ano]:[]),...(Array.isArray(x.anos)?x.anos.filter(year).slice(0,4):[])];if(x.tipo==='filme'&&!anos.length)return null;
  const categorias=x.categorias===undefined?[]:list(x.categorias,0,10,c=>typeof c==='string'&&/^[a-z]{2,16}$/.test(c)?c:'');if(!categorias||x.tipo==='tema'&&!categorias.length)return null;
+ /* 6.9: the title a story speaks of, when it belongs to a category: with its year, or a series by its name */
+ const about=x.ver&&typeof x.ver==='object'?{nomes:list(x.ver.nomes,1,8,n=>text(n,2,120)),anos:Array.isArray(x.ver.anos)?x.ver.anos.filter(year).slice(0,4):[],serie:x.ver.serie===true}:null,ver=about?.nomes&&(about.anos.length||about.serie)?{nomes:about.nomes,...(about.serie?{serie:true}:{anos:about.anos})}:null;if(x.ver!==undefined&&!ver)return null;
  const canal=text(x.canal,2,80),assunto=text(x.assunto,2,60);
- return {id:x.id,tipo:x.tipo,nomes,titulo,chamada,resumo,cena:text(x.cena,2,24)||paginas[0].cena,paginas,perguntas,fontes,...(anos.length?{anos:[...new Set(anos)]}:{}),...(canal?{canal}:{}),...(assunto?{assunto}:{}),...(categorias.length?{categorias:[...new Set(categorias)]}:{})}
+ return {id:x.id,tipo:x.tipo,nomes,titulo,chamada,resumo,cena:text(x.cena,2,24)||paginas[0].cena,paginas,perguntas,fontes,...(anos.length?{anos:[...new Set(anos)]}:{}),...(ver?{ver}:{}),...(canal?{canal}:{}),...(assunto?{assunto}:{}),...(categorias.length?{categorias:[...new Set(categorias)]}:{})}
 }
 export function collection(raw){
  const j=typeof raw==='string'?JSON.parse(raw):raw;if(!j||j.versao!==1||!Array.isArray(j.historias))throw Error('stories-format');
