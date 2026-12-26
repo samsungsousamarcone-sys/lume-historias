@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-26b",
+ "em": "2026-12-26",
  "historias": [
   {
    "id": "prilili",
@@ -6808,6 +6808,667 @@
     {
      "nome": "Na Prática",
      "url": "https://napratica.org.br/noticias/da-rejeicao-presenca-em-190-paises-jornada-de-3"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "presidente-papel",
+   "tipo": "tema",
+   "nomes": [
+    "Todos os Homens do Presidente"
+   ],
+   "categorias": [
+    "crimes",
+    "suspense",
+    "drama",
+    "premiados",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "Todos os Homens do Presidente",
+   "titulo": "Uma tonelada de papel velho",
+   "chamada": "Para refazer um jornal, o cinema pediu até a bagunça das mesas.",
+   "resumo": "O jornal refeito em estúdio",
+   "cena": "jornal",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "O jornal não podia parar",
+     "texto": "“Todos os Homens do Presidente” se passa no Washington Post. Mas a redação de verdade estava trabalhando, e não dava para filmar lá."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Uma cópia em tamanho real",
+     "texto": "A equipe tirou centenas de fotos e medidas. Depois ergueu tudo de novo num estúdio na Califórnia, com mais de 150 mesas iguais, compradas da mesma empresa e pintadas da mesma cor."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Faltava a bagunça",
+     "texto": "Espalharam uma tonelada de papel pelas mesas. E os repórteres do Post doaram dezenas de caixas com as próprias tralhas."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "A bagunça valeu ouro",
+     "texto": "O cenário ganhou o Oscar."
+    }
+   ],
+   "perguntas": [
+    "O que a mesa de vocês contaria sobre vocês?",
+    "Quem é o mais bagunceiro da casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/13-investigative-facts-about-all-presidents-men"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "prenda-me-walken",
+   "tipo": "tema",
+   "nomes": [
+    "Prenda-me Se For Capaz"
+   ],
+   "categorias": [
+    "crimes",
+    "drama",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Prenda-me Se For Capaz",
+   "titulo": "A emoção que não estava combinada",
+   "chamada": "Num restaurante, Christopher Walken pegou Leonardo DiCaprio de surpresa.",
+   "resumo": "A cena que pegou DiCaprio de surpresa",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "cidade",
+     "titulo": "Uma correria digna do golpista",
+     "texto": "Steven Spielberg filmou “Prenda-me Se For Capaz” em mais de 140 lugares. Tudo em apenas 52 dias."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Mais de cem trocas",
+     "texto": "DiCaprio mudou o figurino mais de 100 vezes, contando até tirar um paletó."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Aí veio o restaurante",
+     "texto": "Christopher Walken, que faz o pai, improvisou na conversa com o filho. Numa das vezes, a emoção tomou conta dele."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Foi essa que ficou",
+     "texto": "DiCaprio contou que não esperava por aquilo. A surpresa de verdade está no filme."
+    }
+   ],
+   "perguntas": [
+    "Quando foi que um de vocês emocionou o outro sem querer?",
+    "Que disfarce combinaria com cada um?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/12-fast-facts-about-catch-me-if-you-can"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "zodiaco-carvalhos",
+   "tipo": "tema",
+   "nomes": [
+    "Zodíaco"
+   ],
+   "categorias": [
+    "crimes",
+    "suspense",
+    "filmes"
+   ],
+   "assunto": "Zodíaco",
+   "titulo": "As árvores chegaram de helicóptero",
+   "chamada": "David Fincher queria tudo como era. Até os carvalhos que já não existiam.",
+   "resumo": "Dois carvalhos vindos do céu",
+   "cena": "jornal",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "Meses lendo papéis",
+     "texto": "Antes de “Zodíaco”, Fincher e sua equipe passaram meses entre documentos da polícia e conversas com quem viveu o caso."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "Só que a paisagem mudou",
+     "texto": "Na beira de um lago da história, os carvalhos daquela época tinham sumido."
+    },
+    {
+     "cena": "nave",
+     "titulo": "Então eles vieram voando",
+     "texto": "A produção trouxe dois carvalhos enormes de helicóptero. E regou os dois por alguns dias, até a hora de filmar."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "E a rua que não era rua",
+     "texto": "Numa cena de esquina em San Francisco, só os atores, os carros e o meio-fio são reais. O resto foi criado depois."
+    }
+   ],
+   "perguntas": [
+    "Vocês são detalhistas ou deixam passar?",
+    "Que lugar de antigamente vocês trariam de volta?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-killer-facts-about-zodiac"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "the-guild",
+   "tipo": "tema",
+   "nomes": [
+    "The Guild"
+   ],
+   "categorias": [
+    "webseries",
+    "comedia",
+    "independente",
+    "inspiradores",
+    "series"
+   ],
+   "assunto": "The Guild",
+   "titulo": "A série salva pelos fãs",
+   "chamada": "Ela jogava demais. Alguém sugeriu escrever sobre isso.",
+   "resumo": "Do jogo online à série na internet",
+   "cena": "jogo",
+   "paginas": [
+    {
+     "cena": "jogo",
+     "titulo": "O jogo que virou roteiro",
+     "texto": "Felicia Day tentava a vida como atriz e passava horas em “World of Warcraft”. Seu grupo de escrita sugeriu: pare de jogar e escreva sobre isso."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "De TV para internet",
+     "texto": "Nasceu um piloto de meia hora. Depois de oferecê-lo por aí, a equipe cortou a história em pedacinhos para a internet."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "O estúdio era a sala",
+     "texto": "“The Guild” estreou em julho de 2007, filmada nas casas de Felicia e da produtora Kim Evey e com dinheiro do próprio bolso."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Quando faltou dinheiro",
+     "texto": "A primeira temporada só continuou com as doações dos fãs. A série durou seis temporadas."
+    }
+   ],
+   "perguntas": [
+    "Que mania de vocês daria uma série?",
+    "Que projeto vocês ajudariam a salvar?"
+   ],
+   "fontes": [
+    {
+     "nome": "Inverse",
+     "url": "https://www.inverse.com/article/35239-the-guild-felicia-day-oral-history"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "dr-horrible",
+   "tipo": "tema",
+   "nomes": [
+    "Dr. Horrible"
+   ],
+   "categorias": [
+    "webseries",
+    "musical",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Dr. Horrible",
+   "titulo": "Hollywood parou. Eles cantaram",
+   "chamada": "Um musical de vilão feito para a internet, com pouca luz e muita coragem.",
+   "resumo": "O musical que nasceu na greve",
+   "cena": "jornal",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "A greve deu o empurrão",
+     "texto": "Joss Whedon já sonhava com um vilão cantor. A greve dos roteiristas ajudou “Dr. Horrible” a sair do papel, por conta própria."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "O bolso era curto",
+     "texto": "Custou cerca de 200 mil dólares. Numa noite, a luz do dia acabou e ninguém tinha alugado refletores."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Serviu uma lanterna",
+     "texto": "Nathan Fillion conta que alguém ergueu uma lanterna para iluminar o rosto de Neil Patrick Harris."
+    },
+    {
+     "cena": "show",
+     "titulo": "E ela morria de medo",
+     "texto": "Felicia Day nunca tinha cantado diante das câmeras. Ficou apavorada. E cantou mesmo assim."
+    }
+   ],
+   "perguntas": [
+    "O que vocês fizeram com medo e deu certo?",
+    "Que música seria o tema de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "TVLine",
+     "url": "https://www.tvline.com/news/dr-horrible-sing-along-blog-cast-reunion-memories-649628/"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "esqueceram-filme-falso",
+   "tipo": "tema",
+   "nomes": [
+    "Esqueceram de Mim"
+   ],
+   "categorias": [
+    "natal",
+    "familia",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "Esqueceram de Mim",
+   "titulo": "O filme antigo que nunca existiu",
+   "chamada": "Procurar na locadora não adiantava: o filme de gângster do Kevin é de mentira.",
+   "resumo": "O filme dentro do filme",
+   "cena": "televisao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Aquele filme em preto e branco",
+     "texto": "Em “Esqueceram de Mim”, Kevin assusta o entregador com um velho filme de gângster. Parece dos anos 30. Só parece."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Um ginásio e fumaça",
+     "texto": "A cena foi feita só para o filme, num ginásio de escola abandonado, perto de Chicago. Gravaram em um dia, antes de tudo começar."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Trocaram os papéis",
+     "texto": "Michael Guido seria o chefão Johnny. Acabou trocando de lugar com Ralph Foody e virou Snakes."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Um minutinho inesquecível",
+     "texto": "Na tela, dura pouco mais de um minuto. O bastante para salvar a pizza do Kevin."
+    }
+   ],
+   "perguntas": [
+    "Que cena de filme vocês sabem imitar?",
+    "O que fariam com a casa só para vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "TV Insider",
+     "url": "https://www.tvinsider.com/1343509/angels-with-filthy-souls-home-alone-real-movie/"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "charlie-brown-natal",
+   "tipo": "tema",
+   "nomes": [
+    "O Natal do Charlie Brown"
+   ],
+   "categorias": [
+    "natal",
+    "familia",
+    "animacao",
+    "desenhos",
+    "classicos",
+    "inspiradores"
+   ],
+   "assunto": "O Natal do Charlie Brown",
+   "titulo": "Quase todos achavam que ia dar errado",
+   "chamada": "Três semanas antes da estreia, os chefes da TV não gostaram do que viram.",
+   "resumo": "O desenho em que ninguém confiava",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Seis meses e pouco dinheiro",
+     "texto": "Em 1965, uma equipe correu para fazer um especial de Natal com Charlie Brown. O dinheiro era curto e os traços saíram simples."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Silêncio na sala",
+     "texto": "A emissora achou o desenho lento e sem energia. Até Charles Schulz, o pai da turma, achava que seria um desastre."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Sem risadas gravadas",
+     "texto": "Quando falaram em pôr risadas de fundo, Schulz se levantou e saiu da sala. Entenderam o recado."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Aí chegou a noite da estreia",
+     "texto": "Cerca de 15 milhões de pessoas assistiram. Metade das TVs ligadas estava com ele."
+    }
+   ],
+   "perguntas": [
+    "O que vocês amam justamente por ser simples?",
+    "Qual é o desenho de Natal de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/14-blockheaded-facts-about-charlie-brown-christmas"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "snoopy-voz",
+   "tipo": "tema",
+   "nomes": [
+    "A voz do Snoopy"
+   ],
+   "categorias": [
+    "natal",
+    "familia",
+    "animacao",
+    "desenhos"
+   ],
+   "assunto": "A voz do Snoopy",
+   "titulo": "Quem late é o diretor",
+   "chamada": "O Snoopy não fala. Mas alguém teve de latir por ele.",
+   "resumo": "O homem por trás do Snoopy",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Um cachorro precisa de som",
+     "texto": "Em “O Natal do Charlie Brown”, quase todas as vozes eram de crianças comuns, sem carreira de ator. Faltava o Snoopy."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Sobrou para o chefe",
+     "texto": "Bill Melendez, o diretor, foi ao microfone. Latiu e bufou como um cachorro."
+    },
+    {
+     "cena": "discos",
+     "titulo": "O truque era a pressa",
+     "texto": "Depois aceleraram a gravação. E o latido de um homem adulto virou a voz do cachorrinho mais querido do Natal."
+    }
+   ],
+   "perguntas": [
+    "Quem de vocês imita melhor um bicho?",
+    "Que voz teria o bichinho de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/14-blockheaded-facts-about-charlie-brown-christmas"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "ia-geada",
+   "tipo": "tema",
+   "nomes": [
+    "The Frost"
+   ],
+   "categorias": [
+    "ia",
+    "independente",
+    "curtas"
+   ],
+   "assunto": "The Frost",
+   "titulo": "Pararam de brigar com a máquina",
+   "chamada": "Doze minutos de filme sem filmar uma cena sequer.",
+   "resumo": "Um curta feito de imagens paradas",
+   "cena": "neve",
+   "paginas": [
+    {
+     "cena": "neve",
+     "titulo": "Do roteiro à imagem",
+     "texto": "Uma empresa de Detroit entregou um roteiro escrito por gente a uma IA de desenho. Ela criou cada cena de “The Frost”."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Fotos que piscam",
+     "texto": "As imagens nasciam paradas. Outro programa fazia os olhos piscarem e os lábios se mexerem."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "O difícil era sentir",
+     "texto": "O diretor, Josh Rubin, contou que penava para conseguir emoção nos rostos."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "A saída foi aceitar",
+     "texto": "A equipe desistiu de buscar a imagem perfeita e abraçou o que era estranho. O estranho virou o estilo do curta."
+    }
+   ],
+   "perguntas": [
+    "Que defeito de vocês virou charme?",
+    "Um rosto feito por IA consegue emocionar vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2023/06/01/1073858/surreal-ai-generative-video-changing-film/amp/"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "ia-balao",
+   "tipo": "tema",
+   "nomes": [
+    "Air Head"
+   ],
+   "categorias": [
+    "ia",
+    "independente",
+    "curtas"
+   ],
+   "assunto": "Air Head",
+   "titulo": "O balão que não queria ser amarelo",
+   "chamada": "A IA fez as cenas. Três pessoas arrumaram o balão.",
+   "resumo": "O homem de cabeça de balão",
+   "cena": "circo",
+   "paginas": [
+    {
+     "cena": "circo",
+     "titulo": "Um homem com cabeça de balão",
+     "texto": "“Air Head” é um curta de cerca de um minuto e meio, feito com a IA Sora por um trio do Canadá, o Shy Kids."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "A IA teimava",
+     "texto": "Pediam um balão amarelo e, às vezes, vinha outra cor. Em algumas cenas, o balão aparecia até com um rosto."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Hora de arregaçar as mangas",
+     "texto": "Eles apagaram os rostos, acertaram a cor e tiraram o barbante que caía na camisa. Tudo depois, na mão."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Quase tudo ficou de fora",
+     "texto": "Pelas contas deles, que juram ser ruins, foram uns 300 minutos criados para cada minuto usado."
+    }
+   ],
+   "perguntas": [
+    "O que vocês fazem melhor que qualquer máquina?",
+    "Vocês têm paciência para tentar 300 vezes?"
+   ],
+   "fontes": [
+    {
+     "nome": "fxguide",
+     "url": "https://www.fxguide.com/fxfeatured/actually-using-sora/"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "karate-miyagi",
+   "tipo": "tema",
+   "nomes": [
+    "Karatê Kid"
+   ],
+   "categorias": [
+    "marciais",
+    "drama",
+    "familia",
+    "inspiradores",
+    "filmes"
+   ],
+   "assunto": "Karatê Kid",
+   "titulo": "Cinco testes para virar o senhor Miyagi",
+   "chamada": "O produtor não queria um comediante. Nem para um teste.",
+   "resumo": "O mestre que quase ficou de fora",
+   "cena": "riso",
+   "paginas": [
+    {
+     "cena": "riso",
+     "titulo": "Ele era o engraçado da TV",
+     "texto": "Pat Morita era conhecido pela série “Happy Days”. Para o produtor de “Karatê Kid”, ninguém o levaria a sério."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "O diretor insistiu",
+     "texto": "John Avildsen gravou uma conversa com ele e mostrou a fita. O produtor gostou, mas ainda não se convenceu."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "De novo, e de novo",
+     "texto": "Morita voltou mais quatro vezes. Sozinho, ao lado de Ralph Macchio e vestido de Miyagi."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O telefone tocou",
+     "texto": "O produtor admitiu que quase tinha cometido o pior erro da vida. Morita foi indicado ao Oscar pelo papel."
+    }
+   ],
+   "perguntas": [
+    "Quem já julgou vocês cedo demais?",
+    "Quem foi o Miyagi da vida de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "CinemaBlend",
+     "url": "https://cinemablend.com/news/1673549/why-pat-morita-had-to-audition-for-mr-miyagi-in-the-karate-kid-5-times"
+    },
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/30-facts-about-karate-kid"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "tigre-arvores",
+   "tipo": "tema",
+   "nomes": [
+    "O Tigre e o Dragão"
+   ],
+   "categorias": [
+    "marciais",
+    "aventura",
+    "romance",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "O Tigre e o Dragão",
+   "titulo": "Eles estavam mesmo nas árvores",
+   "chamada": "Ang Lee sonhava com aquela luta desde menino. Faltava convencer o mestre das lutas.",
+   "resumo": "A luta no alto das árvores",
+   "cena": "planta",
+   "paginas": [
+    {
+     "cena": "planta",
+     "titulo": "Um sonho de criança",
+     "texto": "Ang Lee queria uma luta na copa das árvores. O mestre das lutas, Yuen Woo-Ping, não queria fazer."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Dez dias só para armar",
+     "texto": "Foi o tempo que a equipe levou para preparar tudo. E os três primeiros dias de filmagem não serviram para nada."
+    },
+    {
+     "cena": "torre",
+     "titulo": "Nada de boneco",
+     "texto": "Quase sempre, quem está lá em cima são os próprios atores. O computador só apagou os cabos de segurança."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Valeu a teimosia",
+     "texto": "“O Tigre e o Dragão” ganhou quatro Oscars."
+    }
+   ],
+   "perguntas": [
+    "Que sonho de criança vocês ainda querem realizar?",
+    "Quem teria coragem de subir?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-high-flying-facts-about-crouching-tiger-hidden-dragon"
+    }
+   ],
+   "revisado": "2026-12-26"
+  },
+  {
+   "id": "tigre-idioma",
+   "tipo": "tema",
+   "nomes": [
+    "A língua de O Tigre e o Dragão"
+   ],
+   "categorias": [
+    "marciais",
+    "drama",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "A língua de O Tigre e o Dragão",
+   "titulo": "O difícil não era voar. Era falar",
+   "chamada": "Os astros lutavam no ar, mas tropeçavam nas palavras.",
+   "resumo": "Vinte e oito vezes a mesma cena",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Uma língua emprestada",
+     "texto": "“O Tigre e o Dragão” é falado em mandarim. Dos astros, só Zhang Ziyi, de Pequim, tinha crescido com a língua."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Vinte e oito vezes",
+     "texto": "Chow Yun-Fat, que falava cantonês, chegou a repetir uma cena 28 vezes. Michelle Yeoh quase chorou com tanta exigência."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O Oscar também ouviu",
+     "texto": "O diretor não abriu mão. E o filme levou, entre outros, o Oscar de melhor filme estrangeiro."
+    }
+   ],
+   "perguntas": [
+    "Que palavra um de vocês nunca acerta?",
+    "Que língua vocês aprenderiam juntos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-high-flying-facts-about-crouching-tiger-hidden-dragon"
     }
    ],
    "revisado": "2026-12-26"
