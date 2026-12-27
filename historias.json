@@ -8416,6 +8416,795 @@
      2000
     ]
    }
+  },
+  {
+   "id": "elf-caixinhas",
+   "tipo": "tema",
+   "nomes": [
+    "Os sustos de Um Duende em Nova York"
+   ],
+   "categorias": [
+    "natal",
+    "comedia",
+    "familia",
+    "fantasia",
+    "filmes"
+   ],
+   "assunto": "Os sustos de Um Duende em Nova York",
+   "titulo": "O susto dele era de verdade",
+   "chamada": "Will Ferrell girava a manivela. Quem decidia a hora do susto era outra pessoa.",
+   "resumo": "A caixinha surpresa tinha dono",
+   "cena": "mascaras",
+   "paginas": [
+    {
+     "cena": "mascaras",
+     "titulo": "Um teste nada divertido",
+     "texto": "Em “Um Duende em Nova York”, Buddy testa caixinhas surpresa. Ele gira a manivela, a musiquinha toca e o boneco pula."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "O controle estava escondido",
+     "texto": "As caixinhas do filme eram diferentes. Quem fazia o boneco saltar, por controle remoto, era o diretor Jon Favreau."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Nunca na hora esperada",
+     "texto": "Ele mudava o momento a cada vez. Will Ferrell não tinha como adivinhar. Aquela cara de aflição é real."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Truques à moda antiga",
+     "texto": "Favreau fugiu do computador sempre que pôde. Para Buddy parecer enorme, montaram dois cenários: um maior, para os duendes, e um menor, para ele."
+    }
+   ],
+   "perguntas": [
+    "Qual dos dois leva susto mais fácil?",
+    "Que brinquedo de infância vocês queriam de volta?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/article/60421/21-things-you-might-not-know-about-elf"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Um Duende em Nova York",
+     "Elf"
+    ],
+    "anos": [
+     2003
+    ]
+   }
+  },
+  {
+   "id": "elf-ultimo-dia",
+   "tipo": "tema",
+   "nomes": [
+    "O último dia de Buddy em Nova York"
+   ],
+   "categorias": [
+    "natal",
+    "comedia",
+    "familia",
+    "filmes"
+   ],
+   "assunto": "O último dia de Buddy em Nova York",
+   "titulo": "Três pessoas e uma cidade inteira",
+   "chamada": "No último dia em Nova York, quase toda a equipe ficou de fora.",
+   "resumo": "O duende solto na rua",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "cidade",
+     "titulo": "Sobraram só três",
+     "texto": "Era o último dia de “Um Duende em Nova York” na cidade. Foram para a rua Will Ferrell, o diretor Jon Favreau e um câmera."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Figurantes sem saber",
+     "texto": "Eles filmaram gente que passava por ali. Foi assim que pessoas comuns viraram o fundo da história."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Um duende à vontade",
+     "texto": "Buddy pulou pela faixa de pedestres, aceitou folhetos e parou para engraxar os sapatos."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Foi tudo para o filme",
+     "texto": "Aquelas brincadeiras entraram na sequência do passeio pela cidade. Às vezes, basta sair de casa e ver o que acontece."
+    }
+   ],
+   "perguntas": [
+    "O que vocês fariam se vissem o Buddy na rua?",
+    "Qual foi o melhor passeio sem plano de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/article/60421/21-things-you-might-not-know-about-elf"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Um Duende em Nova York",
+     "Elf"
+    ],
+    "anos": [
+     2003
+    ]
+   }
+  },
+  {
+   "id": "fargo-verdade",
+   "tipo": "tema",
+   "nomes": [
+    "Fargo"
+   ],
+   "categorias": [
+    "crimes",
+    "suspense",
+    "comedia",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "Fargo",
+   "titulo": "“Esta é uma história real.” Será?",
+   "chamada": "O filme começa com um aviso muito sério. E ele é parte da brincadeira.",
+   "resumo": "O aviso que era brincadeira",
+   "cena": "jornal",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "O aviso na tela",
+     "texto": "“Fargo” abre dizendo que é uma história real, acontecida em Minnesota, em 1987."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Procuraram e não acharam",
+     "texto": "Quem foi atrás desse caso em Minnesota voltou de mãos vazias. Joel Coen disse que havia um fato real na base, mas que os detalhes e os personagens eram inventados."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "A pista estava no roteiro",
+     "texto": "Ethan Coen, irmão e parceiro de Joel, escreveu na abertura do roteiro que o filme finge ser verdade."
+    },
+    {
+     "cena": "neve",
+     "titulo": "Nem a neve ajudou",
+     "texto": "O inverno das filmagens foi um dos mais quentes da história de Minnesota. A equipe teve de sair procurando neve."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O Oscar foi real",
+     "texto": "“Fargo” ganhou dois: melhor atriz, para Frances McDormand, e melhor roteiro original, para os irmãos."
+    }
+   ],
+   "perguntas": [
+    "Qual dos dois acredita mais fácil numa boa história?",
+    "Que história de vocês parece inventada, mas é real?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/21-darn-tootin-facts-about-fargo"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Fargo",
+     "Fargo: Uma Comédia de Erros"
+    ],
+    "anos": [
+     1996
+    ]
+   }
+  },
+  {
+   "id": "butch-bicicleta",
+   "tipo": "tema",
+   "nomes": [
+    "Butch Cassidy"
+   ],
+   "categorias": [
+    "faroeste",
+    "crimes",
+    "aventura",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "Butch Cassidy",
+   "titulo": "O dublê não parava em pé na bicicleta",
+   "chamada": "Contrataram um profissional para a cena. Ele só caía.",
+   "resumo": "Paul Newman foi lá e pedalou",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "sitio",
+     "titulo": "Um faroeste de bicicleta",
+     "texto": "Em “Butch Cassidy”, o bandido troca o cavalo por uma bicicleta e faz graça. O estúdio mandou um dublê para as manobras."
+    },
+    {
+     "cena": "circo",
+     "titulo": "Só havia um problema",
+     "texto": "O dublê não conseguia se equilibrar. O diretor, George Roy Hill, ficou bravo com o dinheiro jogado fora."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Deixa que eu faço",
+     "texto": "Paul Newman fez quase tudo sozinho. Só a batida na cerca ficou para outra pessoa: Conrad Hall, o diretor de fotografia."
+    },
+    {
+     "cena": "trem",
+     "titulo": "Mas o amigo, não",
+     "texto": "Quando Robert Redford correu perigo em cima de um trem, foi Newman quem se zangou: não queria perder o colega. Redford prometeu parar com aquilo."
+    }
+   ],
+   "perguntas": [
+    "Quem de vocês é o mais corajoso?",
+    "Que bronca foi, na verdade, carinho?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/12-wild-facts-about-butch-cassidy-and-sundance-kid"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Butch Cassidy",
+     "Butch Cassidy and the Sundance Kid"
+    ],
+    "anos": [
+     1969
+    ]
+   }
+  },
+  {
+   "id": "butch-titulo",
+   "tipo": "tema",
+   "nomes": [
+    "O nome de Butch Cassidy"
+   ],
+   "categorias": [
+    "faroeste",
+    "crimes",
+    "drama",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O nome de Butch Cassidy",
+   "titulo": "O filme tinha o nome ao contrário",
+   "chamada": "Uma troca de papéis fez até o título virar do avesso.",
+   "resumo": "Quem vem primeiro?",
+   "cena": "nomes",
+   "paginas": [
+    {
+     "cena": "nomes",
+     "titulo": "Primeiro vinha Sundance",
+     "texto": "O roteiro se chamava “The Sundance Kid and Butch Cassidy”. Paul Newman achava que seria o Sundance."
+    },
+    {
+     "cena": "deserto",
+     "titulo": "O diretor pensava diferente",
+     "texto": "George Roy Hill queria Newman como Butch, e ele topou. Faltava achar o parceiro."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Briga por um lugar no cartaz",
+     "texto": "Steve McQueen quase entrou, mas fazia questão do nome em primeiro lugar. Chegaram a sugerir metade das cópias para cada um. Ele não quis."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Uma dica de casa",
+     "texto": "Joanne Woodward, esposa de Newman, sugeriu Robert Redford. O estúdio resistiu até ceder. Como o nome mais famoso agora era o Butch, inverteram o título."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Deu certo",
+     "texto": "Foi o filme de maior bilheteria de 1969."
+    }
+   ],
+   "perguntas": [
+    "Quem dá os melhores palpites em casa?",
+    "Em que vocês formam uma boa dupla?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/12-wild-facts-about-butch-cassidy-and-sundance-kid"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Butch Cassidy",
+     "Butch Cassidy and the Sundance Kid"
+    ],
+    "anos": [
+     1969
+    ]
+   }
+  },
+  {
+   "id": "bebop-brinquedos",
+   "tipo": "tema",
+   "nomes": [
+    "Cowboy Bebop"
+   ],
+   "categorias": [
+    "animes",
+    "ficcao",
+    "acao",
+    "series"
+   ],
+   "assunto": "Cowboy Bebop",
+   "titulo": "Pediram um anúncio de brinquedo",
+   "chamada": "A única regra era ter naves espaciais. O resto ficou por conta do diretor.",
+   "resumo": "A fábrica de brinquedos desistiu",
+   "cena": "nave",
+   "paginas": [
+    {
+     "cena": "nave",
+     "titulo": "Naves para vender",
+     "texto": "A Bandai, gigante dos brinquedos, queria um desenho que ajudasse a vender naves. Sobre a história, não deu regra nenhuma."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Liberdade demais",
+     "texto": "O diretor Shinichiro Watanabe aproveitou. Com a equipe, resolveu fazer uma grande série, do jeito que eles achavam certo."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "“E os nossos brinquedos?”",
+     "texto": "Foi mais ou menos a reação da empresa. A série era escura e melancólica demais para a prateleira. Watanabe estava no quarto episódio quando tudo parou."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Socorro da própria família",
+     "texto": "Quem salvou “Cowboy Bebop” foi a Bandai Visual, o braço de filmes da mesma empresa. E a série seguiu viagem."
+    }
+   ],
+   "perguntas": [
+    "Que brinquedo vocês mais quiseram na vida?",
+    "Quando desobedecer valeu a pena?"
+   ],
+   "fontes": [
+    {
+     "nome": "SlashFilm",
+     "url": "https://www.slashfilm.com/829618/the-original-plan-for-cowboy-bebop-was-nothing-more-than-a-cash-grab"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Cowboy Bebop"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "rvb-seis",
+   "tipo": "tema",
+   "nomes": [
+    "Red vs. Blue"
+   ],
+   "categorias": [
+    "webseries",
+    "comedia",
+    "ficcao",
+    "animacao",
+    "series"
+   ],
+   "assunto": "Red vs. Blue",
+   "titulo": "Era para durar seis episódios",
+   "chamada": "Uns amigos, alguns videogames e uma piada que não acabou mais.",
+   "resumo": "A piada que passou de dez temporadas",
+   "cena": "jogo",
+   "paginas": [
+    {
+     "cena": "jogo",
+     "titulo": "O cenário era um videogame",
+     "texto": "Em abril de 2003, estreou na internet “Red vs. Blue”. Era uma comédia filmada dentro do jogo Halo, com os bonecos no lugar dos atores."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Antes do YouTube",
+     "texto": "Não existia YouTube. Quem queria assistir tinha de baixar cada episódio no site do grupo."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Seis e pronto",
+     "texto": "Os criadores não esperavam tanto sucesso. Pensavam em fazer só seis episódios."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "A turma cresceu",
+     "texto": "Em um ano, mais de cem mil pessoas acompanhavam. A brincadeira passou de doze temporadas."
+    }
+   ],
+   "perguntas": [
+    "Que brincadeira de vocês já dura anos?",
+    "Que jogo daria uma boa série?"
+   ],
+   "fontes": [
+    {
+     "nome": "Red Bull",
+     "url": "https://www.redbull.com/ke-en/inside-the-making-of-red-vs-blue"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Red vs. Blue",
+     "Red vs Blue"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "rvb-capacetes",
+   "tipo": "tema",
+   "nomes": [
+    "Os capacetes de Red vs. Blue"
+   ],
+   "categorias": [
+    "webseries",
+    "comedia",
+    "animacao",
+    "series"
+   ],
+   "assunto": "Os capacetes de Red vs. Blue",
+   "titulo": "Como fazer um capacete ficar triste",
+   "chamada": "Os personagens não têm rosto. Mesmo assim, a gente entende tudo.",
+   "resumo": "Emoção sem mostrar a cara",
+   "cena": "capacete",
+   "paginas": [
+    {
+     "cena": "capacete",
+     "titulo": "Ninguém mostra o rosto",
+     "texto": "Os heróis de “Red vs. Blue” são bonecos de videogame, sempre de capacete. Não dá para sorrir nem chorar."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "O segredo é o ângulo",
+     "texto": "Cabeça baixa, câmera no alto: parece raiva. Cabeça erguida, câmera embaixo: parece tristeza."
+    },
+    {
+     "cena": "jogo",
+     "titulo": "Um boneco teimoso",
+     "texto": "Em um dos jogos, ele levantava a arma sempre que andava. Um passeio calmo à beira do lago virou cena de ataque."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Muita gente num boneco só",
+     "texto": "Nas temporadas mais novas, um personagem pode ser o trabalho de três a seis pessoas. O capacete é um só, a emoção é de todos."
+    }
+   ],
+   "perguntas": [
+    "Como vocês sabem que o outro está triste sem ele falar?",
+    "Qual careta do outro vocês reconhecem de longe?"
+   ],
+   "fontes": [
+    {
+     "nome": "Red Bull",
+     "url": "https://www.redbull.com/ke-en/inside-the-making-of-red-vs-blue"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Red vs. Blue",
+     "Red vs Blue"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "woo-espera",
+   "tipo": "tema",
+   "nomes": [
+    "Uma Advogada Extraordinária"
+   ],
+   "categorias": [
+    "doramas",
+    "drama",
+    "inspiradores",
+    "series"
+   ],
+   "assunto": "Uma Advogada Extraordinária",
+   "titulo": "Esperaram um ano por ela",
+   "chamada": "Ela disse não. O diretor preferiu esperar a procurar outra.",
+   "resumo": "O não que virou sucesso",
+   "cena": "tribunal",
+   "paginas": [
+    {
+     "cena": "tribunal",
+     "titulo": "Um papel difícil",
+     "texto": "Park Eun-bin recebeu o convite para ser a advogada Woo Young-woo. Recusou: não sabia se daria conta do papel."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Ela foi fazer outra série",
+     "texto": "O diretor Yoo In-sik não imaginava mais ninguém no lugar dela. Então adiou a produção por um ano."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "O segundo convite",
+     "texto": "Quando Park terminou o outro trabalho, ele chamou de novo. Ver todos esperando por ela lhe deu confiança. Desta vez, foi sim."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "De canal pequeno para o mundo",
+     "texto": "A série passou num canal pouco conhecido da Coreia. E chegou ao topo da lista semanal da Netflix de séries que não são em inglês."
+    }
+   ],
+   "perguntas": [
+    "Por quem vocês esperariam um ano?",
+    "Que “não” de vocês depois virou “sim”?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Sun Malaysia",
+     "url": "https://thesun.my/style-life/director-waited-a-year-to-cast-extraordinary-attorney-woo-lead-CD9467253"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Uma Advogada Extraordinária",
+     "Extraordinary Attorney Woo"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "woo-baleias",
+   "tipo": "tema",
+   "nomes": [
+    "As baleias da advogada Woo"
+   ],
+   "categorias": [
+    "doramas",
+    "drama",
+    "fantasia",
+    "series"
+   ],
+   "assunto": "As baleias da advogada Woo",
+   "titulo": "As baleias quase foram dinossauros",
+   "chamada": "Toda boa ideia da advogada Woo vem com uma baleia. Podia ter sido um trem.",
+   "resumo": "O bicho que mora na cabeça dela",
+   "cena": "escrita",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Faltava uma imagem",
+     "texto": "A roteirista Moon Ji-won já tinha uns oito episódios de “Uma Advogada Extraordinária”. O diretor sugeriu mostrar o que se passa na cabeça da heroína."
+    },
+    {
+     "cena": "trem",
+     "titulo": "Muitos candidatos",
+     "texto": "Moon pensou em dinossauros, trens, carros e até no clima."
+    },
+    {
+     "cena": "mar",
+     "titulo": "Venceram as baleias",
+     "texto": "O motivo foi simples: elas são bonitas de ver. A roteirista estudou o assunto e pôs baleias na história desde o primeiro episódio."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Um salto, uma ideia",
+     "texto": "Desde então, quando a advogada descobre a resposta, uma baleia aparece. E quem assiste já sabe: lá vem coisa boa."
+    }
+   ],
+   "perguntas": [
+    "Que bicho apareceria quando vocês têm uma ideia?",
+    "Sobre que assunto o outro falaria por horas?"
+   ],
+   "fontes": [
+    {
+     "nome": "Soompi",
+     "url": "https://www.soompi.com/article/1538079wpp/extraordinary-attorney-woo-director"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Uma Advogada Extraordinária",
+     "Extraordinary Attorney Woo"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "professor-polvo",
+   "tipo": "tema",
+   "nomes": [
+    "Professor Polvo"
+   ],
+   "categorias": [
+    "documentario",
+    "inspiradores",
+    "drama",
+    "filmes",
+    "documentarios"
+   ],
+   "assunto": "Professor Polvo",
+   "titulo": "Antes do filme, ela aprendeu a mergulhar",
+   "chamada": "Durante seis meses, ele não contou que tinha uma história para filmar.",
+   "resumo": "Um convite que demorou seis meses",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Um amigo no fundo do mar",
+     "texto": "Craig Foster mergulhava todo dia perto de casa, na África do Sul, para visitar um polvo fêmea. Filmou por 18 meses."
+    },
+    {
+     "cena": "planta",
+     "titulo": "Seis meses de mergulho",
+     "texto": "Pippa Ehrlich nunca tinha dirigido um longa. Passou seis meses aprendendo com ele a mergulhar sem cilindro. Só depois Foster falou do filme."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Na mesa da cozinha",
+     "texto": "Foster contou tudo sentado onde sempre se senta, em casa. Foram três dias de conversa, com umas dez horas cada um."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Uma história de amor",
+     "texto": "O outro diretor, James Reed, diz que montaram o filme como um romance. “Professor Polvo” ganhou o Bafta de melhor documentário."
+    }
+   ],
+   "perguntas": [
+    "Que bicho já ensinou algo a vocês?",
+    "O que vocês aprenderiam juntos em seis meses?"
+   ],
+   "fontes": [
+    {
+     "nome": "Yahoo News / The Telegraph",
+     "url": "https://uk.news.yahoo.com/octopus-teacher-turned-fishy-friendship-115059399.html"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Professor Polvo",
+     "My Octopus Teacher"
+    ],
+    "anos": [
+     2020
+    ]
+   }
+  },
+  {
+   "id": "dinastias-pinguins",
+   "tipo": "tema",
+   "nomes": [
+    "Os pinguins de Dinastias"
+   ],
+   "categorias": [
+    "documentario",
+    "inspiradores",
+    "familia",
+    "aventura",
+    "series",
+    "documentarios"
+   ],
+   "assunto": "Os pinguins de Dinastias",
+   "titulo": "Onze meses com os pinguins",
+   "chamada": "Ele nunca tinha visto um pinguim. Nem no zoológico.",
+   "resumo": "A rampa cavada na neve",
+   "cena": "neve",
+   "paginas": [
+    {
+     "cena": "neve",
+     "titulo": "Um sonho no gelo",
+     "texto": "O britânico Lindsay McCrae sonhava em filmar pinguins-imperadores. Foi passar 11 meses na Antártida para uma série da BBC."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "O que ficou em casa",
+     "texto": "A companheira dele estava grávida. O filho, Walter, nasceu em abril. O pai só o conheceu aos sete meses."
+    },
+    {
+     "cena": "lua1902",
+     "titulo": "Perdidos no branco",
+     "texto": "A colônia ficava a sete quilômetros da base. Em dias bons, eram 10 minutos. Numa tempestade, a volta levou quase três horas."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Uma ajudinha",
+     "texto": "Depois da pior tempestade, havia pinguins presos em buracos fundos. A equipe conversou e cavou uma rampa baixa. O resto do caminho foi com eles."
+    }
+   ],
+   "perguntas": [
+    "Vocês teriam cavado a rampa?",
+    "Que saudade valeu a pena no fim?"
+   ],
+   "fontes": [
+    {
+     "nome": "WWNO / Here and Now",
+     "url": "https://www.wwno.org/2019-11-18/capturing-emperor-penguins-filmmaker-braved-antarctic-winter-to-film-majestic-mating-ritual"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Dinastias",
+     "Dynasties"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "ia-critterz",
+   "tipo": "tema",
+   "nomes": [
+    "Critterz"
+   ],
+   "categorias": [
+    "ia",
+    "comedia",
+    "animacao",
+    "fantasia",
+    "curtas"
+   ],
+   "assunto": "Critterz",
+   "titulo": "A floresta que saiu do computador",
+   "chamada": "A máquina fez os desenhos. Faltava alguém dar vida a eles.",
+   "resumo": "Bichos de IA, risadas de gente",
+   "cena": "planta",
+   "paginas": [
+    {
+     "cena": "planta",
+     "titulo": "Bichos nunca vistos",
+     "texto": "“Critterz”, de 2023, começa como um documentário de natureza e vira comédia. O diretor é Chad Nelson."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Centenas por dia",
+     "texto": "Os bichos nasceram na imaginação dele. Uma inteligência artificial criou as imagens da floresta e dos personagens, centenas por dia."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Aí entraram os animadores",
+     "texto": "As imagens eram paradas. Uma equipe montou com elas um mundo com profundidade, brilho de sol e pó mágico. E escolheu um elenco para as vozes."
+    },
+    {
+     "cena": "riso",
+     "titulo": "O narrador é o vizinho",
+     "texto": "Quem conduz o passeio é Dennis, que se apresenta como vizinho de David Attenborough, o famoso narrador da natureza."
+    }
+   ],
+   "perguntas": [
+    "Que bicho vocês inventariam juntos?",
+    "Quem de vocês seria o melhor narrador?"
+   ],
+   "fontes": [
+    {
+     "nome": "Animation World Network",
+     "url": "https://www.awn.com/news/watch-ai-assisted-critterz-animated-short"
+    },
+    {
+     "nome": "LBB Online",
+     "url": "https://lbbonline.com/news/native-foreign-produces-first-ai-designed-short-film-utilising-openais-dall-e-ai-technology"
+    }
+   ],
+   "revisado": "2026-12-27",
+   "ver": {
+    "nomes": [
+     "Critterz"
+    ],
+    "anos": [
+     2023
+    ]
+   }
   }
  ]
 }
