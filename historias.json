@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-27",
+ "em": "2026-12-30",
  "historias": [
   {
    "id": "prilili",
@@ -9203,6 +9203,744 @@
     ],
     "anos": [
      2023
+    ]
+   }
+  },
+  {
+   "id": "chechenia-rostos",
+   "tipo": "tema",
+   "nomes": [
+    "Bem-vindo à Chechênia"
+   ],
+   "categorias": [
+    "documentario",
+    "ia",
+    "lgbt",
+    "inspiradores",
+    "filmes",
+    "documentarios"
+   ],
+   "assunto": "Bem-vindo à Chechênia",
+   "titulo": "Emprestaram o rosto a desconhecidos",
+   "chamada": "Como mostrar alguém que não pode ser visto?",
+   "resumo": "22 rostos emprestados",
+   "cena": "mascaras",
+   "paginas": [
+    {
+     "cena": "mascaras",
+     "titulo": "Quem não podia aparecer",
+     "texto": "“Welcome to Chechnya”, de David France, acompanha pessoas LGBT que fugiam da Chechênia. Mostrar o rosto delas era perigoso. Escondê-lo demais apagaria a emoção."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Vinte e dois voluntários",
+     "texto": "A saída foi pedir rostos emprestados. Ativistas de Nova York e da Califórnia toparam: 22 voluntários, um para cada pessoa que precisava de proteção."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Nove câmeras em volta",
+     "texto": "Cada voluntário se sentou diante de nove câmeras, num estúdio no Brooklyn. Depois, um programa que aprende sozinho pôs aquele rosto no lugar do outro."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O véu que protege",
+     "texto": "O rosto é emprestado, mas acompanha cada expressão de quem está ali. O criador, Ryan Laney, chamou a técnica de véu digital. Um disfarce feito para deixar sentir."
+    }
+   ],
+   "perguntas": [
+    "Vocês emprestariam o rosto a um desconhecido?",
+    "Quem já protegeu vocês num momento difícil?"
+   ],
+   "fontes": [
+    {
+     "nome": "Documentary Magazine",
+     "url": "https://www.documentary.org/column/digital-disguise-welcome-chechnyas-face-veil-game-changer-identity-protection"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Bem-vindo à Chechênia",
+     "Welcome to Chechnya"
+    ],
+    "anos": [
+     2020
+    ]
+   }
+  },
+  {
+   "id": "ia-corvo",
+   "tipo": "tema",
+   "nomes": [
+    "The Crow"
+   ],
+   "categorias": [
+    "ia",
+    "animacao",
+    "curtas"
+   ],
+   "assunto": "The Crow",
+   "titulo": "A dança que virou corvo",
+   "chamada": "Uma dança, uma frase curta e um computador cheio de imaginação.",
+   "resumo": "Da dança ao voo",
+   "cena": "palco",
+   "paginas": [
+    {
+     "cena": "palco",
+     "titulo": "Primeiro, a dança",
+     "texto": "Existia no YouTube um curta de dança chamado “Painted”. Nele, uma pessoa de xale preto se move como se fosse um corvo."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Depois, uma frase",
+     "texto": "Glenn Marshall, compositor de Belfast, entregou as imagens a uma inteligência artificial. O pedido era simples: a pintura de um corvo numa paisagem desolada."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Quase tudo deu certo",
+     "texto": "Ele contou que nem precisou escolher muito entre os resultados. O pedido combinava com a dança, e a máquina foi atrás do movimento."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O prêmio",
+     "texto": "Em 2022, “The Crow” ganhou o prêmio do júri num festival de curtas em Cannes. O corvo é da máquina. O voo continua sendo de quem dançou."
+    }
+   ],
+   "perguntas": [
+    "Que bicho a dança de vocês seria?",
+    "Que vídeo de vocês dois viraria uma pintura?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/text-to-image-generator-creates-award-winning-ai-film-the-crow"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "The Crow"
+    ],
+    "anos": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "tokyo-godfathers-cidade",
+   "tipo": "tema",
+   "nomes": [
+    "Tokyo Godfathers"
+   ],
+   "categorias": [
+    "animes",
+    "natal",
+    "animacao",
+    "filmes"
+   ],
+   "assunto": "Tokyo Godfathers",
+   "titulo": "A Tóquio que só existe no desenho",
+   "chamada": "Parece foto, mas a maioria daqueles lugares foi inventada.",
+   "resumo": "Uma cidade inventada em detalhes",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "cidade",
+     "titulo": "Fotografaram tudo",
+     "texto": "Para “Tokyo Godfathers”, de 2003, a equipe de Satoshi Kon saiu fotografando Tóquio. O diretor de arte, Nobutaka Ike, contou que faziam fotos até no caminho do trabalho."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Mas não copiaram",
+     "texto": "Em vez de repetir as fotos, eles inventaram a maioria dos lugares. A ideia era que tudo parecesse poder estar em Tóquio."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Mais coisas que a vida real",
+     "texto": "Ike contou que os desenhos tinham muito mais coisas que as fotos. E o diretor ainda pedia: mais realista!"
+    },
+    {
+     "cena": "neve",
+     "titulo": "Branco sobre branco",
+     "texto": "A neve foi pintada em muitas camadas, branco em cima de branco, para dar profundidade. É um Natal inventado, com jeito de lugar onde a gente já esteve."
+    }
+   ],
+   "perguntas": [
+    "Que canto da cidade de vocês merecia virar desenho?",
+    "Que lugar inventado vocês visitariam juntos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Animation Obsessive",
+     "url": "https://animationobsessive.substack.com/p/satoshi-kons-impossibly-real-tokyo?open=false"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Tokyo Godfathers",
+     "Padrinhos de Tóquio"
+    ],
+    "anos": [
+     2003
+    ]
+   }
+  },
+  {
+   "id": "carmilla-quarto",
+   "tipo": "tema",
+   "nomes": [
+    "Carmilla"
+   ],
+   "categorias": [
+    "webseries",
+    "lgbt",
+    "terror",
+    "romance",
+    "series"
+   ],
+   "assunto": "Carmilla",
+   "titulo": "Uma vampira, um quarto e uma webcam",
+   "chamada": "Sem castelo e sem capa: a história cabe num quarto de faculdade.",
+   "resumo": "O quarto que rendeu um filme",
+   "cena": "vampiro",
+   "paginas": [
+    {
+     "cena": "vampiro",
+     "titulo": "Uma pergunta na internet",
+     "texto": "A produtora Steph Ouaknine queria adaptar uma história antiga e pediu ideias no Twitter. Sugeriram “Carmilla”, uma história de vampira do século 19."
+    },
+    {
+     "cena": "zona",
+     "titulo": "Tudo no mesmo quarto",
+     "texto": "A série canadense de 2014 virou o diário em vídeo de Laura, uma estudante. Tudo acontece no quarto dela, em episódios de poucos minutos."
+    },
+    {
+     "cena": "farmacia",
+     "titulo": "Quem pagou a conta",
+     "texto": "O dinheiro veio de um lugar inesperado: uma marca de absorventes, que financiou a série. Jordan Hall escreveu os 36 episódios da primeira temporada."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "O quarto ficou pequeno",
+     "texto": "Os fãs criaram contos e desenhos. Até 2017, a série passou de 70 milhões de visualizações, e a história da vampira foi parar no cinema."
+    }
+   ],
+   "perguntas": [
+    "Que história caberia inteira no quarto de vocês?",
+    "Vocês dividiriam o quarto com uma vampira simpática?"
+   ],
+   "fontes": [
+    {
+     "nome": "Xtra Magazine",
+     "url": "https://xtramagazine.com/?p=65198"
+    },
+    {
+     "nome": "Entrevista com as criadoras",
+     "url": "https://medium.com/@pearsewrites/an-interview-with-carmillas-steph-ouaknine-and-jordan-hall-9f8e70a3cf5d"
+    },
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carmilla_(web_series)"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Carmilla"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "dorama-pousando",
+   "tipo": "tema",
+   "nomes": [
+    "Pousando no Amor"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Pousando no Amor",
+   "titulo": "O roteirista que veio do outro lado",
+   "chamada": "Para inventar aquele vilarejo, chamaram quem conhecia o lugar.",
+   "resumo": "Um vilarejo feito de lembranças",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Um barco à deriva",
+     "texto": "A ideia de “Pousando no Amor” veio de um susto real. Em 2008, o barco de uma atriz foi arrastado e quase cruzou o limite com a Coreia do Norte."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Alguém que viveu lá",
+     "texto": "Na equipe do roteiro estava Kwak Moon-wan. Ele estudou cinema em Pyongyang, a capital do Norte, e se mudou para o Sul em 2004."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "Cortinas e kimchi",
+     "texto": "Nada foi gravado na Coreia do Norte: o vilarejo é cenário. Kang Nara, que nasceu lá e ajudou a série, elogiou as cortinas de renda e as covas de guardar kimchi."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Uma mesa em comum",
+     "texto": "A série chegou a 21,7% de audiência na Coreia do Sul. Para Kwak, até uma cena de gente dividindo kimchi ajuda um lado a entender o outro."
+    }
+   ],
+   "perguntas": [
+    "Que detalhe da casa de vocês contaria quem vocês são?",
+    "Onde vocês gostariam de pousar por acidente?"
+   ],
+   "fontes": [
+    {
+     "nome": "Her World",
+     "url": "https://www.herworld.com/life/entertainment/things-know-crash-landing-on-you"
+    },
+    {
+     "nome": "ABC7 New York",
+     "url": "https://abc7ny.com/a-cross-border-love-story-sweeps-up-south-korea/5960813/"
+    },
+    {
+     "nome": "The National",
+     "url": "https://www.thenationalnews.com/arts-culture/television/how-k-drama-crash-landing-on-you-was-brought-to-life-with-help-from-a-north-korean-defector-1.1143979"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Pousando no Amor",
+     "Crash Landing on You"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "bons-companheiros-cozinha",
+   "tipo": "tema",
+   "nomes": [
+    "Os Bons Companheiros"
+   ],
+   "categorias": [
+    "crimes",
+    "classicos",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "Os Bons Companheiros",
+   "titulo": "A cena mais famosa ficou pronta antes do almoço",
+   "chamada": "Um casal entra pela cozinha, e o cinema nunca mais esqueceu.",
+   "resumo": "Oito tentativas e uma mesa voadora",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "rolos",
+     "titulo": "Sem nenhum corte",
+     "texto": "Em “Os Bons Companheiros”, Ray Liotta leva Lorraine Bracco a uma boate. A câmera segue os dois pela escada, pelo corredor e pela cozinha, sem parar."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Por que a cozinha?",
+     "texto": "Quem pediu para passar por ali foi Michael Ballhaus, que cuidava da imagem. O motivo era simples: a luz da cozinha era linda."
+    },
+    {
+     "cena": "palco",
+     "titulo": "A mesa que voa",
+     "texto": "O diretor, Martin Scorsese, só fez um pedido: a mesa colocada para o casal tinha de vir voando até encher a tela."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Hora de almoçar",
+     "texto": "Larry McConkey, que levava a câmera no corpo, achava que o começo ia ficar péssimo. Fizeram umas oito vezes e foram almoçar. Estava pronta."
+    }
+   ],
+   "perguntas": [
+    "Em que lugar vocês entrariam pela cozinha?",
+    "Qual foi o encontro mais chique de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Filmmaker Magazine",
+     "url": "https://filmmakermagazine.com/?p=93916"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Os Bons Companheiros",
+     "Goodfellas"
+    ],
+    "anos": [
+     1990
+    ]
+   }
+  },
+  {
+   "id": "police-story-luzes",
+   "tipo": "tema",
+   "nomes": [
+    "Police Story"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "comedia",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "Police Story",
+   "titulo": "Ele pulou antes da hora",
+   "chamada": "Quinze câmeras, um poste cheio de lâmpadas e uma única chance.",
+   "resumo": "O salto de Jackie Chan",
+   "cena": "escada",
+   "paginas": [
+    {
+     "cena": "escada",
+     "titulo": "O fim no shopping",
+     "texto": "No final de “Police Story”, de 1985, Jackie Chan se joga num poste comprido e desce por ele, no meio de um shopping."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Luzes de verdade",
+     "texto": "O poste estava coberto de lâmpadas acesas. Uma bateria comum não dava conta, então usaram a energia do próprio prédio."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Entenderam errado",
+     "texto": "Havia 15 câmeras. Conta-se que elas começaram a rodar antes de ele estar pronto, por engano. Ele pulou assim mesmo. A cena foi feita de uma vez só."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Gente comum",
+     "texto": "Ele já comemorava com a equipe quando percebeu que tinha se machucado. E ele admite que dá medo, muito medo. Diz que é gente comum, e não o Super-Homem."
+    }
+   ],
+   "perguntas": [
+    "Do que vocês têm medo, mas fariam mesmo assim?",
+    "Quem de vocês pularia primeiro?"
+   ],
+   "fontes": [
+    {
+     "nome": "SlashFilm",
+     "url": "https://www.slashfilm.com/1160710/jackie-chan-didnt-have-much-time-to-film-police-storys-big-pole-jump"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Police Story: A Guerra das Drogas",
+     "Police Story",
+     "Ging chaat goo si"
+    ],
+    "anos": [
+     1985
+    ]
+   }
+  },
+  {
+   "id": "lobos-biscoito",
+   "tipo": "tema",
+   "nomes": [
+    "O búfalo de Dança com Lobos"
+   ],
+   "categorias": [
+    "faroeste",
+    "aventura",
+    "premiados",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O búfalo de Dança com Lobos",
+   "titulo": "O búfalo corria por um biscoito",
+   "chamada": "Parecia fúria. Era fome de doce.",
+   "resumo": "Cody e os biscoitos recheados",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "Oito dias de correria",
+     "texto": "A caçada de “Dança com Lobos” levou oito dias. Foram 20 vaqueiros, um helicóptero e 10 caminhonetes para conduzir a manada."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Uma chance por dia",
+     "texto": "O trabalho de juntar os animais começava às cinco da manhã. E a equipe só tinha uma chance por dia de filmar a correria."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Um búfalo famoso",
+     "texto": "Para as cenas de perto, havia búfalos mansos. Um deles, Mammoth, foi emprestado pelo cantor Neil Young."
+    },
+    {
+     "cena": "riso",
+     "titulo": "O segredo do ataque",
+     "texto": "O outro, Cody, era quem avançava com cara de bravo. O truque era um Oreo. Segundo o produtor, ele via o biscoito a uns 90 metros e saía em disparada."
+    }
+   ],
+   "perguntas": [
+    "Que comida faria vocês correrem assim?",
+    "Quem de vocês divide o último biscoito?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/18-epic-facts-about-dances-wolves"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Dança com Lobos",
+     "Dances with Wolves"
+    ],
+    "anos": [
+     1990
+    ]
+   }
+  },
+  {
+   "id": "lobos-professora",
+   "tipo": "tema",
+   "nomes": [
+    "A professora de Dança com Lobos"
+   ],
+   "categorias": [
+    "faroeste",
+    "inspiradores",
+    "drama",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "A professora de Dança com Lobos",
+   "titulo": "A professora foi traduzir e virou atriz",
+   "chamada": "Ela nunca tinha visto um roteiro. E foi chamada para traduzir um.",
+   "resumo": "Três semanas e um papel",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Uma língua no roteiro",
+     "texto": "Mais de um quarto do roteiro de “Dança com Lobos” precisava ser em lakota, língua de um povo indígena dos Estados Unidos. Faltava quem traduzisse."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Três semanas",
+     "texto": "A tarefa foi para Doris Leader Charge, de 60 anos, professora de lakota numa universidade de Dakota do Sul. Ela terminou em três semanas."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Ela disse não",
+     "texto": "Kevin Costner a levou para as filmagens e lhe ofereceu um papel. Ela recusou. Ele então ligou para o chefe da universidade e conseguiu que ela ficasse mais tempo."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Sete estatuetas",
+     "texto": "Ela virou Pretty Shield, a esposa do chefe Dez Ursos. O filme ganhou sete Oscars, inclusive o de melhor filme, com a língua que ela ensinava na sala de aula."
+    }
+   ],
+   "perguntas": [
+    "Que língua vocês aprenderiam juntos?",
+    "Que professor vocês colocariam num filme?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/18-epic-facts-about-dances-wolves"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Dança com Lobos",
+     "Dances with Wolves"
+    ],
+    "anos": [
+     1990
+    ]
+   }
+  },
+  {
+   "id": "twister-camelo",
+   "tipo": "tema",
+   "nomes": [
+    "O som de Twister"
+   ],
+   "categorias": [
+    "catastrofes",
+    "acao",
+    "aventura",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O som de Twister",
+   "titulo": "O tornado tem voz de camelo",
+   "chamada": "O vento mais assustador do cinema começou com um gemido.",
+   "resumo": "Um bicho dentro do vento",
+   "cena": "chuva",
+   "paginas": [
+    {
+     "cena": "chuva",
+     "titulo": "Que som tem um tornado?",
+     "texto": "“Twister”, de 1996, precisava de um vento que parecesse vivo. A resposta estava num bicho bem calmo."
+    },
+    {
+     "cena": "discos",
+     "titulo": "O gemido do deserto",
+     "texto": "Segundo a revista Variety, a gravação do gemido de um camelo foi modificada e ajudou a criar o som das tempestades."
+    },
+    {
+     "cena": "nave",
+     "titulo": "Vento de avião",
+     "texto": "No set, o vento também era sério: usaram um jato Boeing 707 e várias máquinas de vento. Depois das cenas, vinha alguém com colírio para os atores."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "E a vaca voadora?",
+     "texto": "Ela é obra da equipe de efeitos. Ninguém nunca tinha filmado uma vaca num tornado, então imaginaram como seria. O camelo, pelo menos, era de verdade."
+    }
+   ],
+   "perguntas": [
+    "Que som de casa daria um bom monstro?",
+    "Vocês correriam atrás de um tornado ou para longe?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-facts-about-twister-dont-suck"
+    },
+    {
+     "nome": "befores & afters",
+     "url": "https://beforesandafters.com/2020/09/23/we-got-cows/"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Twister"
+    ],
+    "anos": [
+     1996
+    ]
+   }
+  },
+  {
+   "id": "twister-wakita",
+   "tipo": "tema",
+   "nomes": [
+    "A cidade de Twister"
+   ],
+   "categorias": [
+    "catastrofes",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "A cidade de Twister",
+   "titulo": "A cidade que fez um museu para um tornado de mentira",
+   "chamada": "344 moradores, um filme enorme e um museu só dele.",
+   "resumo": "Wakita, a cidade do filme",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "sitio",
+     "titulo": "Um lugar já bagunçado",
+     "texto": "A equipe de “Twister” procurava uma cidade para destruir na tela. Em Wakita, em Oklahoma, ainda havia entulho de uma chuva de granizo de 1993."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Quase todo mundo no filme",
+     "texto": "Wakita tinha 344 habitantes. A maioria se inscreveu para ser figurante, por 100 dólares ao dia."
+    },
+    {
+     "cena": "pavilhao",
+     "titulo": "O museu chegou antes",
+     "texto": "Alguns meses antes da estreia, a cidade já tinha aberto um museu dedicado ao filme."
+    },
+    {
+     "cena": "jogo",
+     "titulo": "O presente do ator",
+     "texto": "Entre as lembranças do filme na cidade há uma máquina de fliperama de “Twister”, presente do ator Bill Paxton. O tornado era de mentira. O carinho pela cidade ficou."
+    }
+   ],
+   "perguntas": [
+    "Que filme poderia ser gravado na rua de vocês?",
+    "O que haveria num museu sobre vocês dois?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-facts-about-twister-dont-suck"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Twister"
+    ],
+    "anos": [
+     1996
+    ]
+   }
+  },
+  {
+   "id": "bacurau-barra",
+   "tipo": "tema",
+   "nomes": [
+    "Bacurau"
+   ],
+   "categorias": [
+    "nacional",
+    "suspense",
+    "premiados",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "Bacurau",
+   "titulo": "O cinema foi até o povoado",
+   "chamada": "O cinema mais perto ficava a 100 quilômetros. Então levaram a tela.",
+   "resumo": "A estreia no campo de futebol",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "sitio",
+     "titulo": "O lugar existe",
+     "texto": "A cidade de “Bacurau” é, na vida real, o povoado da Barra, no Rio Grande do Norte. São 24 quilômetros de estrada de terra até Parelhas."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Cozinheira e atriz",
+     "texto": "Os moradores entraram no filme. Rosa cozinhou para a equipe e ainda fez uma cena. Seu Tadeus foi figurante e contou que só não trabalhou quem não quis."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "De lá para Cannes",
+     "texto": "Gravado em 2018, o filme ganhou o Prêmio do Júri em Cannes no ano seguinte. Faltava mostrá-lo a quem emprestou a casa."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Faltou cadeira",
+     "texto": "Em 22 de agosto de 2019, a equipe voltou e exibiu tudo no campo de futebol. Levaram mil cadeiras. Apareceram mais de duas mil pessoas."
+    }
+   ],
+   "perguntas": [
+    "Que filme vocês exibiriam na rua de casa?",
+    "Que lugar de vocês merecia aparecer no mapa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Agência Pública, no DCM",
+     "url": "https://www.diariodocentrodomundo.com.br/a-gente-hoje-esta-no-mapa-diz-moradora-de-comunidade-onde-foi-filmado-bacurau-por-etore-medeiros/"
+    }
+   ],
+   "revisado": "2026-12-30",
+   "ver": {
+    "nomes": [
+     "Bacurau"
+    ],
+    "anos": [
+     2019
     ]
    }
   }
