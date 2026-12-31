@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-30",
+ "em": "2026-12-31",
  "historias": [
   {
    "id": "prilili",
@@ -9942,6 +9942,785 @@
     "anos": [
      2019
     ]
+   }
+  },
+  {
+   "id": "jack-cabecas",
+   "tipo": "tema",
+   "nomes": [
+    "As cabeças de Jack"
+   ],
+   "categorias": [
+    "natal",
+    "animacao",
+    "fantasia",
+    "familia",
+    "musical",
+    "filmes"
+   ],
+   "assunto": "As cabeças de Jack",
+   "titulo": "Um Jack, mais de 400 cabeças",
+   "chamada": "Cada careta dele era uma peça trocada à mão.",
+   "resumo": "As caras de Jack",
+   "cena": "abobora",
+   "paginas": [
+    {
+     "cena": "abobora",
+     "titulo": "Um rosto para cada emoção",
+     "texto": "Em “O Estranho Mundo de Jack”, os bonecos são movidos à mão, foto por foto. Só para o Jack foram feitas mais de 400 cabeças, cada uma com uma expressão."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Alçapões no cenário",
+     "texto": "Eram 230 cenários em miniatura. Havia alçapões escondidos neles, para o animador enfiar o braço e alcançar os bonecos."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Uma semana por minuto",
+     "texto": "Um minuto de filme pedia cerca de uma semana de trabalho. No total, foram três anos."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "O mais difícil era pequenininho",
+     "texto": "E a imagem que mais deu trabalho? O reflexo na maçaneta dourada da porta em forma de árvore de Natal. Vale pausar e procurar."
+    }
+   ],
+   "perguntas": [
+    "Que careta sua mereceria uma cabeça só dela?",
+    "Que trabalho vocês fariam com paciência por três anos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/21-things-you-didnt-know-about-nightmare-christmas"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Estranho Mundo de Jack",
+     "The Nightmare Before Christmas"
+    ],
+    "anos": [
+     1993
+    ]
+   }
+  },
+  {
+   "id": "jack-olhos",
+   "tipo": "tema",
+   "nomes": [
+    "Os olhos de Jack"
+   ],
+   "categorias": [
+    "natal",
+    "animacao",
+    "fantasia",
+    "familia",
+    "filmes"
+   ],
+   "assunto": "Os olhos de Jack",
+   "titulo": "Pediram para o Jack ter olhos bonzinhos",
+   "chamada": "O estúdio queria um olhar simpático. A resposta foi não.",
+   "resumo": "Os olhos que Jack não tem",
+   "cena": "esqueleto",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Nasceu de um poema",
+     "texto": "Antes do filme, Tim Burton escreveu um poema com Jack, o cachorro fantasma Zero e o Papai Noel. Ofereceu a ideia para a TV e para editoras. Ninguém quis."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "O diretor é outro",
+     "texto": "Quando virou filme, Burton estava ocupado com “Batman: O Retorno”. Quem dirigiu foi Henry Selick, no seu primeiro longa."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "O terno que sumia",
+     "texto": "Nos desenhos de Burton, o terno era todo preto. Nos testes, Jack desaparecia no cenário escuro. Selick pôs as listras brancas, e ele apareceu."
+    },
+    {
+     "cena": "esqueleto",
+     "titulo": "Dois buracos e pronto",
+     "texto": "A Disney insistiu em pôr olhos simpáticos no esqueleto. Selick e Burton recusaram. Jack ficou com dois buracos vazios, e mesmo assim a gente entende tudo o que ele sente."
+    }
+   ],
+   "perguntas": [
+    "Dá para saber o que o outro sente só pelo rosto?",
+    "Quando foi que dizer não valeu a pena para vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/21-things-you-didnt-know-about-nightmare-christmas"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Estranho Mundo de Jack",
+     "The Nightmare Before Christmas"
+    ],
+    "anos": [
+     1993
+    ]
+   }
+  },
+  {
+   "id": "sugar-man-celular",
+   "tipo": "tema",
+   "nomes": [
+    "Procurando Sugar Man"
+   ],
+   "categorias": [
+    "documentario",
+    "inspiradores",
+    "premiados",
+    "filmes",
+    "independente"
+   ],
+   "assunto": "Procurando Sugar Man",
+   "titulo": "O dinheiro acabou. Sobrou o celular",
+   "chamada": "Faltavam poucas cenas, e um aplicativo baratinho salvou o filme.",
+   "resumo": "O Oscar que passou pelo celular",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "discos",
+     "titulo": "Um cantor perdido",
+     "texto": "“Procurando Sugar Man” conta a busca por Rodriguez, cantor que lançou um disco em Detroit em 1970 e virou lenda na África do Sul."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Bonito, mas caro",
+     "texto": "O diretor Malik Bendjelloul começou filmando em película Super 8, aquela dos filmes caseiros antigos. O custo pesou mais do que ele esperava."
+    },
+    {
+     "cena": "farmacia",
+     "titulo": "Quase sem um tostão",
+     "texto": "Os três últimos anos foram feitos quase sem dinheiro. Ele então baixou um aplicativo de um ou dois dólares que imitava a película no iPhone."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Ninguém percebeu",
+     "texto": "Para ele, o resultado era praticamente igual ao verdadeiro. A cena do bar, no começo, saiu do aplicativo. Em 2013, o filme ganhou o Oscar de documentário."
+    }
+   ],
+   "perguntas": [
+    "Que história vocês filmariam só com o celular?",
+    "Que música esquecida merecia ser redescoberta?"
+   ],
+   "fontes": [
+    {
+     "nome": "Sundance Institute",
+     "url": "https://www.sundance.org/blogs/5-things-you-should-know-about-the-making-of-searching-for-sugar-man-3"
+    },
+    {
+     "nome": "PetaPixel",
+     "url": "https://petapixel.com/2013/02/28/oscar-winning-documentary-fimmaker-used-his-iphone-when-money-ran-out/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Procurando Sugar Man",
+     "À Procura de Sugar Man",
+     "Searching for Sugar Man"
+    ],
+    "anos": [
+     2012
+    ]
+   }
+  },
+  {
+   "id": "ia-morgan-trailer",
+   "tipo": "tema",
+   "nomes": [
+    "O trailer de Morgan"
+   ],
+   "categorias": [
+    "ia",
+    "terror",
+    "ficcao",
+    "suspense",
+    "filmes"
+   ],
+   "assunto": "O trailer de Morgan",
+   "titulo": "O computador que estudou o medo",
+   "chamada": "Ele viu cem trailers de terror para aprender a assustar.",
+   "resumo": "O trailer escolhido por uma máquina",
+   "cena": "robo",
+   "paginas": [
+    {
+     "cena": "robo",
+     "titulo": "Uma tarefa sob medida",
+     "texto": "“Morgan” fala de cientistas que criam um ser artificial e perdem o controle. Em 2016, o estúdio teve uma ideia: pedir o trailer a uma inteligência artificial."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Aula de susto",
+     "texto": "O sistema Watson, da IBM, recebeu cem trailers de terror cortados em cenas. Analisou imagem, som e composição para descobrir o que dá medo."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Dez cenas",
+     "texto": "Depois, assistiu aos 90 minutos de “Morgan” e separou dez cenas, com seis minutos ao todo."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Faltava alguém",
+     "texto": "Só que cenas soltas não contam história. Um editor de verdade pôs tudo em ordem. O trabalho, que costuma levar de dez dias a um mês, coube em 24 horas. A máquina achou o susto. A pessoa deu sentido a ele."
+    }
+   ],
+   "perguntas": [
+    "O que mais assusta vocês num trailer?",
+    "Que cenas entrariam no trailer da vida de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2016/09/01/ibm-watson-movie-trailer-morgan/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Morgan: A Evolução",
+     "Morgan"
+    ],
+    "anos": [
+     2016
+    ]
+   }
+  },
+  {
+   "id": "ia-beatles-guitarras",
+   "tipo": "tema",
+   "nomes": [
+    "As conversas dos Beatles"
+   ],
+   "categorias": [
+    "ia",
+    "documentario",
+    "shows",
+    "series"
+   ],
+   "assunto": "As conversas dos Beatles",
+   "titulo": "Eles tocavam alto para ninguém ouvir",
+   "chamada": "Os Beatles esconderam conversas atrás das guitarras. E deu certo por décadas.",
+   "resumo": "O segredo atrás das guitarras",
+   "cena": "discos",
+   "paginas": [
+    {
+     "cena": "rolos",
+     "titulo": "150 horas guardadas",
+     "texto": "A série “The Beatles: Get Back” nasceu de cerca de 150 horas de imagens, filmadas para o documentário “Let It Be”, de 1970."
+    },
+    {
+     "cena": "show",
+     "titulo": "Um truque barulhento",
+     "texto": "John e George sabiam que estavam sendo gravados. Segundo o diretor Peter Jackson, quando queriam conversar em paz, aumentavam o som e tocavam qualquer coisa por cima."
+    },
+    {
+     "cena": "robo",
+     "titulo": "A máquina aprendeu a ouvir",
+     "texto": "A equipe ensinou um computador a reconhecer guitarra, voz, bateria e baixo. Assim ele conseguia separar cada som, mesmo gravado tudo junto."
+    },
+    {
+     "cena": "discos",
+     "titulo": "E as guitarras sumiram",
+     "texto": "Sem as guitarras na frente, as conversas apareceram. O truque funcionou por décadas. Eles só não contavam com o futuro."
+    }
+   ],
+   "perguntas": [
+    "Qual é o truque de vocês para conversar sem ninguém ouvir?",
+    "Que conversa antiga vocês queriam ter gravada?"
+   ],
+   "fontes": [
+    {
+     "nome": "Guitar.com",
+     "url": "https://www.guitar.com/features/interviews/peter-jackson-the-beatles-hidden-studio-conversations-on-get-back/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "The Beatles: Get Back"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "broad-city-email",
+   "tipo": "tema",
+   "nomes": [
+    "Broad City"
+   ],
+   "categorias": [
+    "webseries",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Broad City",
+   "titulo": "Um e-mail mudou a vida das duas",
+   "chamada": "Elas gastaram tudo o que tinham e chamaram a ídola para o último episódio.",
+   "resumo": "De vídeo na internet a série de TV",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "palco",
+     "titulo": "Amigas de improviso",
+     "texto": "Ilana Glazer e Abbi Jacobson se conheceram em 2006, num grupo de improviso em Nova York. Em 2010, a amizade delas virou uma websérie: “Broad City”."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "Até o táxi",
+     "texto": "Fizeram 18 episódios em um ano. Ilana conta que usaram todo o dinheiro que tinham para gravar, editar e pagar o táxi de quem ia ajudar."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "O convite ousado",
+     "texto": "Para o episódio final, escreveram para a comediante Amy Poehler. Ela gostou do e-mail e do que viu. E a gravação era perto da casa dela."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Um não no caminho",
+     "texto": "Amy topou e ajudou a levar a ideia para a TV. O primeiro canal desistiu depois de cerca de um ano. O segundo disse sim: a série estreou em 2014 e durou cinco anos."
+    }
+   ],
+   "perguntas": [
+    "Para quem vocês mandariam um e-mail ousado?",
+    "Que história da amizade de vocês daria um episódio?"
+   ],
+   "fontes": [
+    {
+     "nome": "Television Academy",
+     "url": "https://www.televisionacademy.com/news/features/broad-city-oral-history-ilana-glazer-abbi-jacobson"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Broad City"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "homestar-livrinho",
+   "tipo": "tema",
+   "nomes": [
+    "Homestar Runner"
+   ],
+   "categorias": [
+    "webseries",
+    "desenhos",
+    "animacao",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Homestar Runner",
+   "titulo": "O desenho que nasceu na copiadora",
+   "chamada": "Um livrinho caseiro, um videogame e milhares de e-mails por dia.",
+   "resumo": "O livrinho que virou site",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Um livro de brincadeira",
+     "texto": "Em 1996, Mike Chapman e o amigo Craig Zobel inventaram um livro ilustrado com um personagem chamado Homestar Runner. As cópias foram feitas e encadernadas numa copiadora."
+    },
+    {
+     "cena": "jogo",
+     "titulo": "Animado no videogame",
+     "texto": "Depois, os personagens ganharam um vídeo feito com “Mario Paint”, um jogo de desenhar do Super Nintendo."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Dois irmãos e um site",
+     "texto": "Mike e o irmão Matt passaram a animar no computador e abriram o site em 2000. Matt fez a voz de quase todo mundo. A Marzipan ficou com Missy, mulher de Mike."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "O vilão respondia cartas",
+     "texto": "O vilão Strong Bad respondia a e-mails de fãs, e os e-mails eram reais. Em 2003, os irmãos calculavam cerca de 7 mil por dia. Nada mau para um livrinho de copiadora."
+    }
+   ],
+   "perguntas": [
+    "Que personagem vocês dois inventariam juntos?",
+    "O que perguntariam a um vilão por e-mail?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/16-fast-facts-about-homestar-runner"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Homestar Runner"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "facas-cadeira",
+   "tipo": "tema",
+   "nomes": [
+    "Entre Facas e Segredos"
+   ],
+   "categorias": [
+    "crimes",
+    "suspense",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "Entre Facas e Segredos",
+   "titulo": "Ninguém sabia explicar aquela cadeira",
+   "chamada": "O roteiro pedia uma cadeira de facas. Só não dizia como ela era.",
+   "resumo": "A cadeira de facas",
+   "cena": "casarao",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Uma linha no roteiro",
+     "texto": "Em “Entre Facas e Segredos”, o detetive interroga a família diante de uma cadeira cheia de facas. Ela já estava no roteiro, mas sem nenhuma explicação de como seria."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Mais de um mês",
+     "texto": "A equipe do cenógrafo David Crank passou mais de um mês testando versões. Rebecca Greene achou a grande estrutura e prendeu as facas nela com arame."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "A casa era de família",
+     "texto": "Parte das cenas foi feita numa mansão de verdade, em Massachusetts. Ela agradou porque ninguém a tinha modernizado."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Repare nos livros",
+     "texto": "O dono da casa é um escritor de mistérios. Criaram capas para os livros dele, com um estilo para cada década. E as facas? Apontam todas para a cabeça de quem se senta ali."
+    }
+   ],
+   "perguntas": [
+    "Quem de vocês seria o melhor detetive?",
+    "Que objeto da casa de vocês renderia um mistério?"
+   ],
+   "fontes": [
+    {
+     "nome": "Variety",
+     "url": "https://variety.com/2019/film/features/knives-out-house-production-designer-interview-1203419982"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Entre Facas e Segredos",
+     "Knives Out"
+    ],
+    "anos": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "kill-bill-bola",
+   "tipo": "tema",
+   "nomes": [
+    "Kill Bill: Volume 1"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "crimes",
+    "filmes"
+   ],
+   "assunto": "Kill Bill: Volume 1",
+   "titulo": "A bola foi cortada de verdade",
+   "chamada": "Uma espada, uma bola de beisebol e nenhum truque.",
+   "resumo": "O corte que parece mentira",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Nasceu em outro filme",
+     "texto": "A Noiva de “Kill Bill” foi inventada por Quentin Tarantino e Uma Thurman durante as gravações de “Pulp Fiction”."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Ele preferiu esperar",
+     "texto": "Quando o filme ia sair do papel, Uma ficou grávida. Tarantino parou tudo e esperou por ela. Para ele, não havia outra Noiva."
+    },
+    {
+     "cena": "capa",
+     "titulo": "Um macacão com história",
+     "texto": "O macacão amarelo é uma homenagem à roupa de Bruce Lee em “Jogo da Morte”."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Zoë e a espada",
+     "texto": "Na loja de Hattori Hanzo, ele joga uma bola de beisebol, e ela é cortada ao meio. Parece efeito, mas não é. Quem acertou o golpe foi a dublê Zoë Bell."
+    }
+   ],
+   "perguntas": [
+    "Por quem vocês esperariam o tempo que fosse?",
+    "Que habilidade impossível vocês gostariam de ter?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/facts-about-kill-bill-vol-1-quentin-tarantino"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Kill Bill: Volume 1",
+     "Kill Bill: Vol. 1"
+    ],
+    "anos": [
+     2003
+    ]
+   }
+  },
+  {
+   "id": "kill-bill-flauta",
+   "tipo": "tema",
+   "nomes": [
+    "A flauta de Bill"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "crimes",
+    "filmes"
+   ],
+   "assunto": "A flauta de Bill",
+   "titulo": "A flauta de Bill veio de casa",
+   "chamada": "Ela tinha uns trinta anos e já conhecia o kung fu.",
+   "resumo": "A flauta de Kill Bill",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "nomes",
+     "titulo": "Ele não era o primeiro",
+     "texto": "Tarantino queria Warren Beatty como Bill. Não deu certo. Ele então chamou David Carradine, astro de “Kung Fu”, série que adorava quando criança."
+    },
+    {
+     "cena": "palco",
+     "titulo": "O que é isso na sua mão?",
+     "texto": "Carradine apareceu nos ensaios de luta com uma flauta. Tarantino gostou tanto que a colocou no roteiro."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Um mestre em dois papéis",
+     "texto": "Outro ídolo do diretor está ali: Gordon Liu, lenda do kung fu. Ele lidera os Crazy 88 no primeiro filme e vira o mestre Pai Mei no segundo."
+    },
+    {
+     "cena": "deserto",
+     "titulo": "Feita à mão",
+     "texto": "E a flauta? O próprio Carradine a tinha feito nos anos 1970, nos bastidores de “Kung Fu”. O menino que via a série cresceu e filmou um pedacinho dela."
+    }
+   ],
+   "perguntas": [
+    "Que objeto antigo de vocês merecia entrar num filme?",
+    "Que série da infância marcou cada um?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-things-you-probably-didnt-know-about-kill-bill-vol-2"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Kill Bill: Volume 2",
+     "Kill Bill: Vol. 2"
+    ],
+    "anos": [
+     2004
+    ]
+   }
+  },
+  {
+   "id": "fantasma-hong-kong",
+   "tipo": "tema",
+   "nomes": [
+    "O Fantasma do Futuro"
+   ],
+   "categorias": [
+    "animes",
+    "ficcao",
+    "animacao",
+    "filmes"
+   ],
+   "assunto": "O Fantasma do Futuro",
+   "titulo": "O futuro já existia em Hong Kong",
+   "chamada": "O diretor procurou a cidade do amanhã e a encontrou no presente.",
+   "resumo": "A cidade de O Fantasma do Futuro",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "nomes",
+     "titulo": "Não era o plano dele",
+     "texto": "Mamoru Oshii queria dirigir outro filme. O estúdio pediu que ele adaptasse um mangá de 1989. Assim nasceu “O Fantasma do Futuro”."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "Letreiros e barulho",
+     "texto": "Para criar a cidade, ele se inspirou nas ruas reais de Hong Kong, cheias de placas e de sons. Os artistas desenharam justamente essa bagunça."
+    },
+    {
+     "cena": "discos",
+     "titulo": "O coro que não veio",
+     "texto": "Para a música, Kenji Kawai queria cantoras folclóricas da Bulgária. Acabou chamando cantoras folclóricas do Japão e misturou os dois mundos."
+    },
+    {
+     "cena": "lua1902",
+     "titulo": "Uma canção de casamento",
+     "texto": "Aquele coro arrepiante da abertura é, no fundo, uma canção de casamento, cantada para afastar o mal. Escutem de novo sabendo disso."
+    }
+   ],
+   "perguntas": [
+    "Que cidade de hoje já parece o futuro para vocês?",
+    "Que música não poderia faltar num casamento?"
+   ],
+   "fontes": [
+    {
+     "nome": "Wikiwand (Wikipédia em inglês)",
+     "url": "https://wikiwand.com/en/Ghost_in_the_Shell_(1995_film)"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Fantasma do Futuro",
+     "Ghost in the Shell"
+    ],
+    "anos": [
+     1995
+    ]
+   }
+  },
+  {
+   "id": "fantasma-locadora",
+   "tipo": "tema",
+   "nomes": [
+    "O sucesso de O Fantasma do Futuro"
+   ],
+   "categorias": [
+    "animes",
+    "ficcao",
+    "animacao",
+    "filmes"
+   ],
+   "assunto": "O sucesso de O Fantasma do Futuro",
+   "titulo": "Foi mal no cinema e venceu em casa",
+   "chamada": "Primeiro veio o fracasso. Depois, o topo da lista e um fã muito especial.",
+   "resumo": "O anime que as fitas salvaram",
+   "cena": "locadora",
+   "paginas": [
+    {
+     "cena": "plateia",
+     "titulo": "Um começo frio",
+     "texto": "Quando saiu, em 1995, “O Fantasma do Futuro” decepcionou nas bilheterias."
+    },
+    {
+     "cena": "locadora",
+     "titulo": "De fita em fita",
+     "texto": "Aí chegou o vídeo. Em agosto de 1996, foi o primeiro filme japonês a liderar a lista de fitas mais vendidas da revista Billboard, nos Estados Unidos."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Mais de um milhão",
+     "texto": "Até 2002, o filme já tinha vendido mais de 1,6 milhão de cópias para ver em casa, no mundo todo."
+    },
+    {
+     "cena": "zona",
+     "titulo": "“Queremos fazer isso de verdade”",
+     "texto": "Entre os fãs estavam as irmãs Wachowski. Elas mostraram o anime a um produtor e disseram que queriam fazer aquilo com atores. O resultado foi “Matrix”."
+    }
+   ],
+   "perguntas": [
+    "Que filme vocês só descobriram muito depois?",
+    "Que desenho vocês gostariam de ver com atores?"
+   ],
+   "fontes": [
+    {
+     "nome": "Wikiwand (Wikipédia em inglês)",
+     "url": "https://wikiwand.com/en/Ghost_in_the_Shell_(1995_film)"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Fantasma do Futuro",
+     "Ghost in the Shell"
+    ],
+    "anos": [
+     1995
+    ]
+   }
+  },
+  {
+   "id": "dorama-goblin",
+   "tipo": "tema",
+   "nomes": [
+    "Goblin"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "fantasia",
+    "series"
+   ],
+   "assunto": "Goblin",
+   "titulo": "O quebra-mar que virou ponto de encontro",
+   "chamada": "Flor, cachecol vermelho e a cena para repetir.",
+   "resumo": "Os lugares de Goblin",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Onde eles se encontram",
+     "texto": "Em “Goblin”, o casal se encontra pela primeira vez num quebra-mar da praia de Jumunjin, na Coreia do Sul. No começo de 2017, os fãs já lotavam os lugares da série."
+    },
+    {
+     "cena": "capa",
+     "titulo": "A foto completa",
+     "texto": "Dava até para se vestir para a foto: flores, cachecóis vermelhos e guarda-chuvas como os da história eram vendidos por mil wons cada."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "A livraria acordou",
+     "texto": "Uma livraria antiga de Incheon também apareceu. Segundo o dono, nos fins de semana o movimento aumentou mais de dez vezes."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "A mansão já era famosa",
+     "texto": "E a mansão branca do Goblin? É um palácio que fica numa universidade de Seul. Ele já tinha aparecido em outro dorama, “Princess Hours”, de 2006. Casa de conto de fadas também repete papel."
+    }
+   ],
+   "perguntas": [
+    "Que lugar marcou o primeiro encontro de vocês?",
+    "Que cena de série vocês gostariam de repetir numa foto?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Jakarta Post",
+     "url": "https://www.thejakartapost.com/travel/2017/01/12/tourists-flock-to-korean-drama-goblin-filming-sites.html"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Goblin",
+     "Guardian: The Lonely and Great God"
+    ],
+    "serie": true
    }
   }
  ]
