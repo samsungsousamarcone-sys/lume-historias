@@ -10722,6 +10722,3605 @@
     ],
     "serie": true
    }
+  },
+  {
+   "id": "muppets-sonho",
+   "tipo": "tema",
+   "nomes": [
+    "O novo Caco"
+   ],
+   "categorias": [
+    "natal",
+    "musical",
+    "familia",
+    "fantasia",
+    "filmes"
+   ],
+   "assunto": "O novo Caco",
+   "titulo": "Ele sonhou com o dono da voz",
+   "chamada": "Na véspera de virar o Caco, um sonho acalmou o seu coração.",
+   "resumo": "A primeira cena do novo Caco",
+   "cena": "estrelas",
+   "paginas": [
+    {
+     "cena": "palco",
+     "titulo": "Um lugar vazio",
+     "texto": "“O Conto de Natal dos Muppets” foi o primeiro filme da turma sem Jim Henson, criador dos bonecos e voz do sapo Caco. Steve Whitmire recebeu a missão de continuar."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "O filho na direção",
+     "texto": "Quem dirigiu foi Brian Henson, filho de Jim. Era o seu primeiro longa."
+    },
+    {
+     "cena": "lua1902",
+     "titulo": "O recado",
+     "texto": "Na noite antes da primeira cena, Steve sonhou que encontrava Jim no saguão de um hotel. Ele disse que aquilo ia passar. No dia seguinte, Steve se sentiu melhor."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "A estrela que passa",
+     "texto": "No fim de uma das canções, uma estrela cadente cruza o céu. É uma lembrança do primeiro filme dos Muppets. O filme inteiro é dedicado a Jim."
+    }
+   ],
+   "perguntas": [
+    "Quem já acalmou vocês antes de um dia importante?",
+    "Que tradição da família vocês querem continuar?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/14-things-you-might-not-know-about-muppet-christmas-carol"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Conto de Natal dos Muppets",
+     "The Muppet Christmas Carol"
+    ],
+    "anos": [
+     1992
+    ]
+   }
+  },
+  {
+   "id": "muppets-rua",
+   "tipo": "tema",
+   "nomes": [
+    "A rua dos Muppets"
+   ],
+   "categorias": [
+    "natal",
+    "musical",
+    "familia",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "A rua dos Muppets",
+   "titulo": "Debaixo da rua havia gente",
+   "chamada": "Londres foi construída no alto, para os braços caberem embaixo.",
+   "resumo": "O chão falso de Londres",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "cidade",
+     "titulo": "Uma Londres suspensa",
+     "texto": "Em “O Conto de Natal dos Muppets”, as ruas foram montadas acima do chão. Embaixo, os manipuladores andavam com os bonecos para o alto."
+    },
+    {
+     "cena": "trem",
+     "titulo": "Cuidado onde pisa",
+     "texto": "Já os atores de carne e osso passavam por tábuas e plataformas. Michael Caine, o Scrooge, achou muito divertido."
+    },
+    {
+     "cena": "neve",
+     "titulo": "Dez pessoas por um passeio",
+     "texto": "Para o Caco andar na neve com o sobrinho Robin, foram precisas dez pessoas e um barril giratório coberto de neve falsa."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Uma loja com segredo",
+     "texto": "No final, repare numa loja chamada Micklewhite’s. É o verdadeiro sobrenome de Michael Caine, escondido no cenário como um presente."
+    }
+   ],
+   "perguntas": [
+    "Que nome vocês esconderiam numa fachada de filme?",
+    "Qual Muppet combina com cada um de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/14-things-you-might-not-know-about-muppet-christmas-carol"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Conto de Natal dos Muppets",
+     "The Muppet Christmas Carol"
+    ],
+    "anos": [
+     1992
+    ]
+   }
+  },
+  {
+   "id": "expresso-polar-hanks",
+   "tipo": "tema",
+   "nomes": [
+    "Os papéis de Tom Hanks"
+   ],
+   "categorias": [
+    "natal",
+    "animacao",
+    "familia",
+    "fantasia",
+    "filmes"
+   ],
+   "assunto": "Os papéis de Tom Hanks",
+   "titulo": "Tom Hanks conversava com Tom Hanks",
+   "chamada": "Cinco papéis, um ator só e muita troca de lugar.",
+   "resumo": "Os cinco papéis de O Expresso Polar",
+   "cena": "trem",
+   "paginas": [
+    {
+     "cena": "trem",
+     "titulo": "Um elenco de um",
+     "texto": "Em “O Expresso Polar”, Tom Hanks faz cinco papéis: o narrador, o pai, o condutor, o andarilho do trem e o Papai Noel."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Trocando de lado",
+     "texto": "Quando dois deles se encontravam, outra pessoa ficava no lugar de um. Depois Hanks trocava de papel e fazia a outra metade."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Tudo começou com gente",
+     "texto": "Todos os personagens nasceram dos movimentos de atores de verdade. O livro dos recordes registra o filme como o primeiro feito inteiro desse jeito."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "O menino sem nome",
+     "texto": "E o menino da história? Ninguém diz como ele se chama. Nos créditos, é só o “Menino Herói”. Assim, pode ser qualquer um de nós."
+    }
+   ],
+   "perguntas": [
+    "Se um de vocês fizesse cinco papéis, quais seriam?",
+    "Vocês entrariam no trem sem saber o destino?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/the-polar-express-tom-hanks-movie-facts"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Expresso Polar",
+     "The Polar Express"
+    ],
+    "anos": [
+     2004
+    ]
+   }
+  },
+  {
+   "id": "rudolph-sotao",
+   "tipo": "tema",
+   "nomes": [
+    "Os bonecos de Rudolph"
+   ],
+   "categorias": [
+    "natal",
+    "desenhos",
+    "animacao",
+    "familia",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "Os bonecos de Rudolph",
+   "titulo": "A rena estava no sótão",
+   "chamada": "O boneco mais famoso do Natal americano sumiu por décadas.",
+   "resumo": "O boneco perdido de Rudolph",
+   "cena": "neve",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Uma rena de estimação",
+     "texto": "Desde 1964, o especial da rena Rudolph volta à TV americana todo Natal. Ele foi feito com bonecos, movidos aos pouquinhos."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Guardados e esquecidos",
+     "texto": "Uma funcionária do estúdio tinha levado para casa os bonecos do Papai Noel e de Rudolph. Ficaram no sótão pelo menos desde os anos 1970."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "A grande aparição",
+     "texto": "Em 2006, os dois ressurgiram num programa de TV que avalia antiguidades. Rudolph tinha perdido justamente o nariz vermelho."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "De nariz novo",
+     "texto": "Eles foram restaurados e ganharam um lar num museu de bonecos. Moral da história: antes de jogar fora, olhe bem o sótão."
+    }
+   ],
+   "perguntas": [
+    "Que tesouro pode estar esquecido na casa da família?",
+    "Que objeto de Natal vocês nunca jogariam fora?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/35-festive-facts-about-your-favorite-holiday-movies"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Rudolph, a Rena do Nariz Vermelho",
+     "Rudolph the Red-Nosed Reindeer"
+    ],
+    "anos": [
+     1964
+    ]
+   }
+  },
+  {
+   "id": "grinch-banco",
+   "tipo": "tema",
+   "nomes": [
+    "O Grinch na TV"
+   ],
+   "categorias": [
+    "natal",
+    "desenhos",
+    "animacao",
+    "familia",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O Grinch na TV",
+   "titulo": "Quem pagou o Grinch foram os bancos",
+   "chamada": "Mais de vinte empresas disseram não ao ranzinza verde.",
+   "resumo": "O patrocínio do Grinch",
+   "cena": "neve",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Sem cor no livro",
+     "texto": "No livro de 1957, o Grinch é preto e branco, com toques de rosa. Quem o pintou de verde foi o diretor Chuck Jones, para o desenho da TV."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "De onde veio o verde?",
+     "texto": "Conta-se que a ideia veio de um carro alugado, todo verde. Mas isso é só o que dizem."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Porta na cara",
+     "texto": "Jones ofereceu o desenho a mais de vinte patrocinadores, de cereal a doce. Todos recusaram."
+    },
+    {
+     "cena": "capa",
+     "titulo": "O sim mais estranho",
+     "texto": "Quem aceitou foi uma associação de bancos. Logo eles, numa história que diz que o Natal não vem de uma loja. Nem o diretor acreditou."
+    }
+   ],
+   "perguntas": [
+    "O que é Natal para vocês, sem presente nenhum?",
+    "Quem é o Grinch da casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/35-festive-facts-about-your-favorite-holiday-movies"
+    },
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/18-facts-about-your-favorite-christmas-tv-specials"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Como o Grinch Roubou o Natal",
+     "How the Grinch Stole Christmas!"
+    ],
+    "anos": [
+     1966
+    ]
+   }
+  },
+  {
+   "id": "simplesmente-amor-danca",
+   "tipo": "tema",
+   "nomes": [
+    "A dança de Hugh Grant"
+   ],
+   "categorias": [
+    "natal",
+    "romance",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "A dança de Hugh Grant",
+   "titulo": "Ele não queria dançar de jeito nenhum",
+   "chamada": "A cena mais solta do filme foi deixada para o último dia.",
+   "resumo": "A dança de Simplesmente Amor",
+   "cena": "riso",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Amor demais",
+     "texto": "O diretor Richard Curtis queria catorze histórias em “Simplesmente Amor”. Duas caíram no roteiro. Outras duas foram gravadas e cortadas."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Um ministro sério",
+     "texto": "Hugh Grant faz o primeiro-ministro e queria que ele fosse pé no chão. Não gostou da ideia de dançar e se recusou a ensaiar."
+    },
+    {
+     "cena": "alameda",
+     "titulo": "O último dia",
+     "texto": "A dança ficou para o fim das gravações, sem ensaio."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Deu certo até demais",
+     "texto": "Segundo o diretor, Grant se soltou tanto que começou a cantar junto. Quem disse que não dança só não achou a música ainda."
+    }
+   ],
+   "perguntas": [
+    "Que música faz cada um dançar escondido?",
+    "Qual história de amor do filme parece a de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/35-festive-facts-about-your-favorite-holiday-movies"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Simplesmente Amor",
+     "Love Actually"
+    ],
+    "anos": [
+     2003
+    ]
+   }
+  },
+  {
+   "id": "rua-34-noel",
+   "tipo": "tema",
+   "nomes": [
+    "O Papai Noel da Rua 34"
+   ],
+   "categorias": [
+    "natal",
+    "classicos",
+    "familia",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "O Papai Noel da Rua 34",
+   "titulo": "Para ela, ele era o Papai Noel",
+   "chamada": "Uma atriz de 8 anos, uma barba e uma dúvida boa.",
+   "resumo": "A menina que acreditou no colega",
+   "cena": "neve",
+   "paginas": [
+    {
+     "cena": "neve",
+     "titulo": "Meio acreditando",
+     "texto": "Natalie Wood tinha 8 anos quando fez “De Ilusão Também se Vive”. Ela contou que ainda acreditava um pouquinho no Papai Noel."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Horas de barba",
+     "texto": "O ator Edmund Gwenn passava horas, toda manhã, colocando a barba. Para Natalie, não havia dúvida: era ele mesmo."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "Lojas de verdade",
+     "texto": "O filme cita duas lojas famosas de Nova York. Elas foram avisadas, mas só puderam ver as cenas quando a gravação acabou."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Todos felizes",
+     "texto": "As duas gostaram do resultado. E faz sentido: numa história sobre acreditar, a menina do elenco já acreditava antes de ligarem a câmera."
+    }
+   ],
+   "perguntas": [
+    "Até que idade cada um acreditou no Papai Noel?",
+    "Em que coisa boa vocês ainda acreditam?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/holidays/christmas/35-festive-facts-about-your-favorite-holiday-movies"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "De Ilusão Também se Vive",
+     "Milagre na Rua 34",
+     "Miracle on 34th Street"
+    ],
+    "anos": [
+     1947
+    ]
+   }
+  },
+  {
+   "id": "sol-mina",
+   "tipo": "tema",
+   "nomes": [
+    "A mina de Descendentes do Sol"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "acao",
+    "series"
+   ],
+   "assunto": "A mina de Descendentes do Sol",
+   "titulo": "O país distante era uma mina de carvão",
+   "chamada": "Uruk não existe. E ficava bem mais perto do que parecia.",
+   "resumo": "Onde fica Uruk",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "Um lugar inventado",
+     "texto": "Em “Descendentes do Sol”, o casal vive em Uruk, um país que não existe. Muita gente achou que tudo tinha sido gravado no exterior."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Carvão e saudade",
+     "texto": "Boa parte era em Taebaek, na Coreia, a umas três horas de Seul. O lugar era uma mina de carvão abandonada desde 2008."
+    },
+    {
+     "cena": "planta",
+     "titulo": "Cabia tudo",
+     "texto": "Lá havia espaço para o quartel, o hospital e a equipe médica. E, no alto da montanha, ficava difícil alguém espiar."
+    },
+    {
+     "cena": "mar",
+     "titulo": "Emenda invisível",
+     "texto": "Outras cenas vieram da Grécia. A equipe planejou tudo para ninguém notar a troca. Um passo na Europa, outro na mina, e a gente suspirando sem perceber."
+    }
+   ],
+   "perguntas": [
+    "Que lugar perto de vocês passaria por outro país?",
+    "Aonde vocês iriam para fugir de todos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Soompi",
+     "url": "https://www.soompi.com/article/839125wpp/new-behind-the-scenes-information-revealed-about-the-filming-for-descendants-of-the-sun"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Descendentes do Sol",
+     "Descendants of the Sun"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "sol-saudade",
+   "tipo": "tema",
+   "nomes": [
+    "O cenário que sumiu"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "series"
+   ],
+   "assunto": "O cenário que sumiu",
+   "titulo": "Os fãs chegaram. O cenário, não",
+   "chamada": "A cidade derrubou tudo antes de saber que seria amada.",
+   "resumo": "O cenário desmontado cedo demais",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "oficina",
+     "titulo": "Fim de gravação",
+     "texto": "Quando “Descendentes do Sol” acabou de ser gravado, em novembro de 2015, o cenário da mina foi derrubado. A ideia era plantar árvores no lugar."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Aí veio a estreia",
+     "texto": "Em fevereiro de 2016, a série virou febre. Passou de 30% da audiência na Coreia e somou cerca de 1,1 bilhão de acessos num site chinês."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "Nada para ver",
+     "texto": "Os fãs correram para Taebaek e encontraram um terreno vazio. Uma visitante achou o lugar desolador."
+    },
+    {
+     "cena": "planta",
+     "titulo": "Fazer de novo",
+     "texto": "A cidade então planejou reconstruir o cenário inteiro. Às vezes a gente só descobre o valor de um lugar depois que ele vai embora."
+    }
+   ],
+   "perguntas": [
+    "Que lugar que já não existe vocês visitariam de novo?",
+    "Que cenário de série vocês queriam conhecer?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/amp/southkorea/20160324/descendants-of-the-sun-makes-taebaek-a-tourism-magnet"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Descendentes do Sol",
+     "Descendants of the Sun"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "sol-helicoptero",
+   "tipo": "tema",
+   "nomes": [
+    "O exército no dorama"
+   ],
+   "categorias": [
+    "doramas",
+    "acao",
+    "series"
+   ],
+   "assunto": "O exército no dorama",
+   "titulo": "Os helicópteros eram de verdade",
+   "chamada": "Por fora dava para imitar. Por dentro, não.",
+   "resumo": "A ajuda do exército",
+   "cena": "nave",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Pronto antes da estreia",
+     "texto": "Muitos doramas são gravados enquanto passam na TV. “Descendentes do Sol” foi diferente: ficou pronto inteiro antes de estrear."
+    },
+    {
+     "cena": "nave",
+     "titulo": "O problema do lado de dentro",
+     "texto": "Segundo os roteiristas, dá para copiar um helicóptero militar por fora. Difícil é copiar o que há dentro. Então pediram ajuda ao exército."
+    },
+    {
+     "cena": "armadura",
+     "titulo": "Aula no quartel",
+     "texto": "Roteiristas e atores visitaram uma base das forças especiais. Soldados também foram ao estúdio ensinar Jin Goo nas cenas de treino."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Valeu o cuidado",
+     "texto": "Sem essa ajuda, contaram eles, tudo sairia mais caro e demorado. É por isso que, entre um suspiro e outro, a farda parece tão real."
+    }
+   ],
+   "perguntas": [
+    "Que profissão vocês gostariam de aprender por um dia?",
+    "O que mais convence vocês num romance?"
+   ],
+   "fontes": [
+    {
+     "nome": "Soompi",
+     "url": "https://www.soompi.com/article/839125wpp/new-behind-the-scenes-information-revealed-about-the-filming-for-descendants-of-the-sun"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Descendentes do Sol",
+     "Descendants of the Sun"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "tangerinas-vila",
+   "tipo": "tema",
+   "nomes": [
+    "A vila de Tangerinas"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "drama",
+    "series"
+   ],
+   "assunto": "A vila de Tangerinas",
+   "titulo": "Fizeram até as pedras da ilha",
+   "chamada": "Quinze meses para construir um passado inteiro.",
+   "resumo": "Uma ilha feita à mão",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "sitio",
+     "titulo": "Um lugar que mudou",
+     "texto": "“Se a Vida Te Der Tangerinas” atravessa décadas na ilha de Jeju. A equipe precisava de um lugar que já não existe mais daquele jeito."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Do zero",
+     "texto": "A diretora de arte Ryu Seong-hee e seu time passaram mais de 15 meses construindo vila, casas e ruas da Seul de antigamente."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Cada caderninho",
+     "texto": "Telhado de palha, papel de parede, cadernos com letra de outra pessoa: tudo foi feito. Até as pedras vulcânicas, já gastas pelo vento."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Do avô ao neto",
+     "texto": "A equipe tinha gente dos 20 aos 50 anos. Para os mais novos, contou ela, talvez parecesse ficção científica. Para outros, era como voltar para casa."
+    }
+   ],
+   "perguntas": [
+    "Que época vocês construiriam de novo, pedra por pedra?",
+    "Que detalhe da casa dos avós vocês guardam?"
+   ],
+   "fontes": [
+    {
+     "nome": "Sportskeeda",
+     "url": "https://www.sportskeeda.com/us/k-pop/we-even-made-individual-volcanic-rocks-when-life-gives-you-tangerines-art-director-reveals-bts-secrets-60-billion-krw-netflix-series"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Se a Vida Te Der Tangerinas",
+     "When Life Gives You Tangerines"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "tangerinas-titulo",
+   "tipo": "tema",
+   "nomes": [
+    "O título de Tangerinas"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "drama",
+    "series"
+   ],
+   "assunto": "O título de Tangerinas",
+   "titulo": "O nome da série é um agradecimento",
+   "chamada": "Em Jeju, há um jeito bonito de dizer que alguém se esforçou.",
+   "resumo": "O que o título quer dizer",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Um nome difícil",
+     "texto": "Em coreano, a série se chama “Pokssak Sogatsuda”. É uma expressão do dialeto da ilha de Jeju."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "O que ela diz",
+     "texto": "Quer dizer algo como “obrigado pelo seu esforço”. É o que se fala a quem trabalhou duro."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Tangerina para o mundo",
+     "texto": "Em inglês, o nome quase foi “You Have Done Well”, ou “Você fez bem”. Depois viraram tangerinas, o símbolo da ilha."
+    },
+    {
+     "cena": "alameda",
+     "titulo": "Quem é o vilão?",
+     "texto": "O diretor disse que o verdadeiro vilão ali é a própria época. Talvez por isso o título seja um abraço em quem passou por ela."
+    }
+   ],
+   "perguntas": [
+    "A quem vocês diriam “obrigado pelo seu esforço”?",
+    "Que expressão da sua terra ninguém entende fora dela?"
+   ],
+   "fontes": [
+    {
+     "nome": "Hype Malaysia",
+     "url": "https://hype.my/when-life-gives-you-tangerines-10-fun-facts-about-park-bo-gum-ius-new-kdrama/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Se a Vida Te Der Tangerinas",
+     "When Life Gives You Tangerines"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "tangerinas-pinta",
+   "tipo": "tema",
+   "nomes": [
+    "A pinta de Ae-sun"
+   ],
+   "categorias": [
+    "doramas",
+    "drama",
+    "series"
+   ],
+   "assunto": "A pinta de Ae-sun",
+   "titulo": "Ela pediu uma pinta no rosto",
+   "chamada": "Duas atrizes, uma personagem e um pontinho em comum.",
+   "resumo": "Como duas atrizes viraram uma",
+   "cena": "espelho",
+   "paginas": [
+    {
+     "cena": "espelho",
+     "titulo": "Uma vida, duas atrizes",
+     "texto": "Em “Se a Vida Te Der Tangerinas”, Ae-sun é vivida por IU quando jovem e por Moon So-ri mais velha."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "A ideia da pinta",
+     "texto": "Foi Moon So-ri quem pediu à maquiagem uma pinta como a de IU. Ela contou que o detalhe a ajudou a entrar na personagem."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Visitas",
+     "texto": "O elenco contou que costumava se visitar em casa, para entender melhor os personagens."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Ele também mudou",
+     "texto": "Park Bo-gum, o par de IU, ganhou peso e cortou o cabelo bem curto, porque seu personagem treina como atleta. Amor de dorama também dá trabalho."
+    }
+   ],
+   "perguntas": [
+    "Que detalhe do rosto do outro vocês reconheceriam sempre?",
+    "Como vocês se imaginam mais velhos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Hype Malaysia",
+     "url": "https://hype.my/when-life-gives-you-tangerines-10-fun-facts-about-park-bo-gum-ius-new-kdrama/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Se a Vida Te Der Tangerinas",
+     "When Life Gives You Tangerines"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "tangerinas-devagar",
+   "tipo": "tema",
+   "nomes": [
+    "Tangerinas sem maratona"
+   ],
+   "categorias": [
+    "doramas",
+    "romance",
+    "series"
+   ],
+   "assunto": "Tangerinas sem maratona",
+   "titulo": "O diretor não queria que você maratonasse",
+   "chamada": "Dezesseis episódios, quatro semanas e um bom motivo.",
+   "resumo": "Uma série para ver com calma",
+   "cena": "televisao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Tudo de uma vez?",
+     "texto": "A Netflix costuma soltar a temporada inteira num dia. Com “Se a Vida Te Der Tangerinas” foi diferente."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Quatro por semana",
+     "texto": "Os 16 episódios chegaram em grupos de quatro, de 7 a 28 de março de 2025."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Sem correria",
+     "texto": "O diretor achava que 16 episódios de uma vez seriam demais e que as pessoas passariam correndo. Queria que cada um fosse saboreado."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Um motivo para voltar",
+     "texto": "Funcionou: na segunda semana, a série chegou ao segundo lugar mundial entre as que não são em inglês. Fica a dica para o próximo dorama de vocês."
+    }
+   ],
+   "perguntas": [
+    "Vocês são de maratonar ou de saborear?",
+    "Quem costuma assistir ao próximo escondido?"
+   ],
+   "fontes": [
+    {
+     "nome": "Hype Malaysia",
+     "url": "https://hype.my/when-life-gives-you-tangerines-10-fun-facts-about-park-bo-gum-ius-new-kdrama/"
+    },
+    {
+     "nome": "Sportskeeda",
+     "url": "https://www.sportskeeda.com/us/k-pop/we-even-made-individual-volcanic-rocks-when-life-gives-you-tangerines-art-director-reveals-bts-secrets-60-billion-krw-netflix-series"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Se a Vida Te Der Tangerinas",
+     "When Life Gives You Tangerines"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "reply-1988-hyeri",
+   "tipo": "tema",
+   "nomes": [
+    "Duk-sun, de Reply 1988"
+   ],
+   "categorias": [
+    "doramas",
+    "comedia",
+    "familia",
+    "series"
+   ],
+   "assunto": "Duk-sun, de Reply 1988",
+   "titulo": "Ela quase perdeu o papel por ser famosa",
+   "chamada": "A personagem foi inventada para ela. E quase ficou com outra.",
+   "resumo": "A escolha de Hyeri",
+   "cena": "televisao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "A rua de 1988",
+     "texto": "“Reply 1988” acompanha cinco amigos vizinhos e suas famílias num bairro de Seul."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Sob medida",
+     "texto": "A personagem Duk-sun foi imaginada desde o começo com Hyeri na cabeça. Ela era cantora, e o diretor a conhecia de programas de TV."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Famosa demais",
+     "texto": "Só que, no meio do caminho, Hyeri ficou muito popular. A equipe achou que já não combinava e quase desistiu dela."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Ainda bem",
+     "texto": "Ficaram. O diretor elogiou o jeito natural dela. O último episódio bateu 18,8% de audiência, recorde da TV paga coreana naquele momento."
+    }
+   ],
+   "perguntas": [
+    "Quem eram os amigos da rua de vocês?",
+    "Que papel escreveriam sob medida um para o outro?"
+   ],
+   "fontes": [
+    {
+     "nome": "allkpop",
+     "url": "https://www.allkpop.com/article/2015/11/reply-1988-producer-explains-why-he-chose-to-cast-hyeri"
+    },
+    {
+     "nome": "Wikiwand (Wikipédia em inglês)",
+     "url": "https://wikiwand.com/en/Reply_1988"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Reply 1988"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "retrato-maos",
+   "tipo": "tema",
+   "nomes": [
+    "As mãos do Retrato"
+   ],
+   "categorias": [
+    "lgbt",
+    "romance",
+    "drama",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "As mãos do Retrato",
+   "titulo": "As mãos que pintam são de outra pessoa",
+   "chamada": "A atriz não era pintora. A pintora não podia aparecer.",
+   "resumo": "A pintora escondida",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Quadro por quadro",
+     "texto": "“Retrato de uma Jovem em Chamas” conta o amor entre uma pintora e a moça que ela retrata. O filme precisava de quadros de verdade."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Seis ou sete vezes",
+     "texto": "A artista Hélène Delmaire pintou cerca de 14 retratos. Era um para cada momento da história, sempre um pouco mais pronto."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Quase sem se mexer",
+     "texto": "Quando a câmera mostra as mãos pintando, são as de Hélène. A câmera ficava colada atrás dela, e ela mal podia se mover."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Onde foram parar",
+     "texto": "Depois, os quadros se dividiram. Hélène acha que a diretora ficou com o preferido dela. Quem não ficaria?"
+    }
+   ],
+   "perguntas": [
+    "Quem pinta quem primeiro?",
+    "Que momento de vocês merecia um quadro?"
+   ],
+   "fontes": [
+    {
+     "nome": "SlashFilm",
+     "url": "https://www.slashfilm.com/1161765/creating-the-titular-paintings-for-portrait-of-a-lady-on-fire-was-a-massive-undertaking/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Retrato de uma Jovem em Chamas",
+     "Portrait de la jeune fille en feu",
+     "Portrait of a Lady on Fire"
+    ],
+    "anos": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "retrato-instagram",
+   "tipo": "tema",
+   "nomes": [
+    "A pintora do Instagram"
+   ],
+   "categorias": [
+    "lgbt",
+    "romance",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "A pintora do Instagram",
+   "titulo": "A diretora achou a pintora no Instagram",
+   "chamada": "Rostos riscados chamaram a atenção de quem procurava um rosto.",
+   "resumo": "Como a pintora entrou no filme",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Rostos cobertos",
+     "texto": "Hélène Delmaire publicava retratos com uma pincelada grossa em cima dos olhos. A diretora Céline Sciamma viu no Instagram."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "O convite",
+     "texto": "Sciamma a chamou para pintar os quadros de “Retrato de uma Jovem em Chamas”. As duas começaram com muitos estudos."
+    },
+    {
+     "cena": "capa",
+     "titulo": "De volta à tela",
+     "texto": "Tempos depois, uma edição especial do filme precisou de capa. Hélène voltou a um daqueles primeiros esboços."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Mil dobras",
+     "texto": "O mais demorado foi o vestido verde. Ela pintou as dobras ouvindo uma história no rádio. No fim, passou uma pincelada no rosto. Era a sua assinatura."
+    }
+   ],
+   "perguntas": [
+    "Que foto do celular de vocês daria um quadro?",
+    "O que vocês escutam enquanto fazem algo demorado?"
+   ],
+   "fontes": [
+    {
+     "nome": "Criterion",
+     "url": "https://www.criterion.com/current/posts/7084-the-brush-behind-the-film-how-painter-helene-delmaire-created-our-portrait-of-a-lady-on-fire-cover"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Retrato de uma Jovem em Chamas",
+     "Portrait de la jeune fille en feu",
+     "Portrait of a Lady on Fire"
+    ],
+    "anos": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "priscilla-chinelos",
+   "tipo": "tema",
+   "nomes": [
+    "O vestido de chinelos"
+   ],
+   "categorias": [
+    "lgbt",
+    "comedia",
+    "musical",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "O vestido de chinelos",
+   "titulo": "Um vestido de chinelos por sete dólares",
+   "chamada": "Ele é lindo, famoso e péssimo de usar.",
+   "resumo": "O figurino barato de Priscilla",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "Pouco dinheiro",
+     "texto": "“Priscilla, a Rainha do Deserto” cruza a Austrália num ônibus, com três artistas e muito brilho. Para as roupas, havia só 20 mil dólares australianos."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Direto da promoção",
+     "texto": "O vestido mais lembrado é feito de chinelos de dedo. O material saiu de uma loja popular e custou sete dólares."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Bonito de longe",
+     "texto": "O ator Hugo Weaving disse que a peça era extraordinária, desconfortável e difícil de andar. O figurinista confessou: a beleza não vinha com conforto."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "E o prêmio foi para...",
+     "texto": "Os figurinos ganharam o Oscar. Sobra de promoção também sobe ao palco."
+    }
+   ],
+   "perguntas": [
+    "O que vocês fariam com sete dólares e uma boa ideia?",
+    "Que roupa cada um usaria no deserto?"
+   ],
+   "fontes": [
+    {
+     "nome": "NFSA, arquivo de cinema da Austrália",
+     "url": "https://www.nfsa.gov.au/stories/deep-dives/adventures-of-priscilla-queen-of-the-desert"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Priscilla, a Rainha do Deserto",
+     "The Adventures of Priscilla, Queen of the Desert"
+    ],
+    "anos": [
+     1994
+    ]
+   }
+  },
+  {
+   "id": "priscilla-cartoes",
+   "tipo": "tema",
+   "nomes": [
+    "O vestido de cartões"
+   ],
+   "categorias": [
+    "lgbt",
+    "comedia",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "O vestido de cartões",
+   "titulo": "Proibiram o vestido. Ela foi com ele ao Oscar",
+   "chamada": "A ideia não entrou no filme e acabou num museu.",
+   "resumo": "O vestido de cartões dourados",
+   "cena": "capa",
+   "paginas": [
+    {
+     "cena": "capa",
+     "titulo": "Uma ideia dourada",
+     "texto": "Para “Priscilla”, a figurinista Lizzy Gardiner imaginou um vestido feito de cartões de crédito dourados. A empresa dos cartões não deixou."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Outras loucuras",
+     "texto": "O filme seguiu com chinelos, lagartos e pompons. Alguns pompons foram feitos por detentos de um presídio australiano."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "27 de março de 1995",
+     "texto": "Chegou a noite do Oscar. Lizzy apareceu com o quê? Com o vestido de cartões."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "Vai para a parede",
+     "texto": "Ela ganhou a estatueta de figurino vestida com a ideia recusada. Hoje a peça está num grande museu de Melbourne."
+    }
+   ],
+   "perguntas": [
+    "Que ideia de vocês ouviu um não e merece voltar?",
+    "O que cada um vestiria para receber um Oscar?"
+   ],
+   "fontes": [
+    {
+     "nome": "NFSA, arquivo de cinema da Austrália",
+     "url": "https://www.nfsa.gov.au/stories/deep-dives/adventures-of-priscilla-queen-of-the-desert"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Priscilla, a Rainha do Deserto",
+     "The Adventures of Priscilla, Queen of the Desert"
+    ],
+    "anos": [
+     1994
+    ]
+   }
+  },
+  {
+   "id": "heartstopper-folhas",
+   "tipo": "tema",
+   "nomes": [
+    "Os desenhos de Heartstopper"
+   ],
+   "categorias": [
+    "lgbt",
+    "romance",
+    "series"
+   ],
+   "assunto": "Os desenhos de Heartstopper",
+   "titulo": "As folhinhas saíram do caderno dela",
+   "chamada": "Quando o coração dispara, aparece um desenho.",
+   "resumo": "Os desenhos na tela",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Antes da série",
+     "texto": "“Heartstopper” nasceu como quadrinho de Alice Oseman. Quando virou série, ela mesma escreveu os roteiros."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Um jeito de mostrar",
+     "texto": "Alice queria algum desenho nas cenas mais emocionantes. A equipe apelidou esses instantes de “momentos Heartstopper”."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Dedo com dedo",
+     "texto": "Ela rabiscou as ideias, e a animadora Anna Peronetto deu vida a elas. São borboletas e folhas coloridas em volta de Nick e Charlie."
+    },
+    {
+     "cena": "trem",
+     "titulo": "Procure a autora",
+     "texto": "No episódio 8 da primeira temporada, Alice está no trem para a praia. E o que ela faz ali? Desenha os dois."
+    }
+   ],
+   "perguntas": [
+    "Que desenho apareceria no primeiro olhar de vocês?",
+    "Qual foi o momento Heartstopper de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/alice-oseman-heartstopper-doodles"
+    },
+    {
+     "nome": "HuffPost UK, no Yahoo",
+     "url": "https://uk.news.yahoo.com/heartstopper-24-behind-scenes-secrets-060004770.html"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Heartstopper"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "heartstopper-teste",
+   "tipo": "tema",
+   "nomes": [
+    "O teste de Heartstopper"
+   ],
+   "categorias": [
+    "lgbt",
+    "romance",
+    "comedia",
+    "series"
+   ],
+   "assunto": "O teste de Heartstopper",
+   "titulo": "Dez mil vídeos e um grito",
+   "chamada": "Ele mandou um vídeo de casa. Do outro lado, havia uma fila enorme.",
+   "resumo": "Como acharam Charlie e Nick",
+   "cena": "televisao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Podia ser qualquer um",
+     "texto": "A produção de “Heartstopper” abriu o teste para todo mundo. Bastava mandar um vídeo. Chegaram dez mil."
+    },
+    {
+     "cena": "mar",
+     "titulo": "Da ilha para Londres",
+     "texto": "Um deles era de Joe Locke, da Ilha de Man. Quando soube que o papel de Charlie era seu, ele gritou bem alto."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Papel trocado",
+     "texto": "Kit Connor tentou primeiro ser o Charlie e achava que não tinha chance. Acabou virando o Nick."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Charlie é ruim, tá?",
+     "texto": "Joe foi a um único treino de rúgbi. Depois decidiu, por conta própria, que Charlie não precisava jogar bem. Ótima desculpa."
+    }
+   ],
+   "perguntas": [
+    "Vocês fariam um teste em vídeo? Para qual papel?",
+    "Em que esporte cada um é um desastre?"
+   ],
+   "fontes": [
+    {
+     "nome": "HuffPost UK, no Yahoo",
+     "url": "https://uk.news.yahoo.com/heartstopper-24-behind-scenes-secrets-060004770.html"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Heartstopper"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "voltar-sozinho-cinema",
+   "tipo": "tema",
+   "nomes": [
+    "Um cinema para Mossoró"
+   ],
+   "categorias": [
+    "lgbt",
+    "nacional",
+    "romance",
+    "filmes"
+   ],
+   "assunto": "Um cinema para Mossoró",
+   "titulo": "Pediram um cinema só para ver este filme",
+   "chamada": "Um curta na internet criou uma torcida pelo Brasil.",
+   "resumo": "A torcida de Hoje Eu Quero Voltar Sozinho",
+   "cena": "plateia",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Começou pequeno",
+     "texto": "Em 2010, Daniel Ribeiro fez o curta “Eu Não Quero Voltar Sozinho”. Na internet, passou de 3 milhões de visualizações."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Virou longa",
+     "texto": "Ele voltou ao começo da história de Leo, um garoto cego que se apaixona, e fez “Hoje Eu Quero Voltar Sozinho”."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Aplausos longe daqui",
+     "texto": "O filme foi premiado em Berlim. No México, os fãs cercaram o elenco na porta do hotel."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "E em Mossoró?",
+     "texto": "No Rio Grande do Norte, um grupo se juntou no Facebook para pedir que construíssem um cinema na cidade. Tudo para não perder o filme."
+    }
+   ],
+   "perguntas": [
+    "Até onde vocês iriam para ver um filme?",
+    "Que filme merecia passar na cidade de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "AdoroCinema",
+     "url": "https://www.adorocinema.com/noticias/filmes/noticia-106082/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Hoje Eu Quero Voltar Sozinho"
+    ],
+    "anos": [
+     2014
+    ]
+   }
+  },
+  {
+   "id": "voltar-sozinho-cabelo",
+   "tipo": "tema",
+   "nomes": [
+    "O elenco de Hoje Eu Quero Voltar Sozinho"
+   ],
+   "categorias": [
+    "lgbt",
+    "nacional",
+    "romance",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O elenco de Hoje Eu Quero Voltar Sozinho",
+   "titulo": "Três meses sem cortar o cabelo",
+   "chamada": "Um truque simples para o tempo andar para trás.",
+   "resumo": "O truque do cabelo",
+   "cena": "espelho",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Outro nome",
+     "texto": "Durante o trabalho, o filme se chamava “Todas as Coisas Mais Simples”. Mudou para lembrar o curta e falar da independência de Leo."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Mais novos",
+     "texto": "O diretor queria que os atores parecessem mais novos. Pediu que deixassem o cabelo crescer, começando três meses antes de filmar."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Que surpresa",
+     "texto": "Guilherme Lobo, o Leo, convenceu tanto que jornalistas só acreditaram que ele enxergava quando o viram entrar na sala."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Do pequeno ao mundo",
+     "texto": "Sem atores famosos, o filme foi vendido para vários países, da França a Taiwan. As coisas mais simples viajam longe."
+    }
+   ],
+   "perguntas": [
+    "Que corte de cabelo antigo vocês queriam esquecer?",
+    "Como foi o primeiro amor de cada um?"
+   ],
+   "fontes": [
+    {
+     "nome": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/viva/entrevista-daniel-ribeiro-um-final-feliz-possivel/"
+    },
+    {
+     "nome": "AdoroCinema",
+     "url": "https://www.adorocinema.com/noticias/filmes/noticia-106082/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Hoje Eu Quero Voltar Sozinho"
+    ],
+    "anos": [
+     2014
+    ]
+   }
+  },
+  {
+   "id": "ainda-aqui-casa",
+   "tipo": "tema",
+   "nomes": [
+    "A casa de Ainda Estou Aqui"
+   ],
+   "categorias": [
+    "nacional",
+    "drama",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "A casa de Ainda Estou Aqui",
+   "titulo": "Ela desenhou a casa da infância à mão",
+   "chamada": "A casa de verdade já não existia. Restava a memória.",
+   "resumo": "A casa desenhada a lápis",
+   "cena": "casarao",
+   "paginas": [
+    {
+     "cena": "casarao",
+     "titulo": "A casa sumiu",
+     "texto": "A família de “Ainda Estou Aqui” morava em frente à praia do Leblon. A casa foi demolida há muito tempo."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "A cidade inteira",
+     "texto": "A equipe procurou por todo o Rio até achar uma casa parecida, na Urca, a quase 10 quilômetros dali."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Lápis de cor",
+     "texto": "Nalu Paiva, uma das filhas, desenhou cada cômodo de que se lembrava, a lápis de cor. A produção usou os desenhos."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Igualzinha",
+     "texto": "Quando o filme estreou em Veneza, Nalu viu a casa na tela e reagiu na hora: “nossa, igualzinha”."
+    }
+   ],
+   "perguntas": [
+    "Vocês conseguiriam desenhar a casa da infância?",
+    "Que cômodo guarda mais lembranças?"
+   ],
+   "fontes": [
+    {
+     "nome": "Jornal Opção",
+     "url": "https://www.jornalopcao.com.br/cultura/familia-que-morou-na-casa-usada-como-cenario-para-ainda-estou-aqui-comenta-transformacao-feita-para-o-filme-662506/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/pop/cinema/8-curiosidades-que-voce-ainda-nao-sabia-sobre-ainda-estou-aqui/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Ainda Estou Aqui"
+    ],
+    "anos": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "ainda-aqui-praia",
+   "tipo": "tema",
+   "nomes": [
+    "O elenco de Ainda Estou Aqui"
+   ],
+   "categorias": [
+    "nacional",
+    "drama",
+    "familia",
+    "filmes"
+   ],
+   "assunto": "O elenco de Ainda Estou Aqui",
+   "titulo": "O menino foi descoberto na praia",
+   "chamada": "Um garoto, dois cachorros e um casaco difícil de achar.",
+   "resumo": "Os achados do filme",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Quer fazer um teste?",
+     "texto": "Guilherme Silveira nunca tinha atuado. Estava na praia quando uma mulher perguntou se ele queria tentar um filme de Walter Salles."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "O cão era dupla",
+     "texto": "O cachorrinho Pimpão é feito por dois: Ozzy e Suri, da raça jack russell. O diretor até gravou um vídeo de agradecimento."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "A rua de 1970",
+     "texto": "Alugaram cerca de 25 carros antigos, além de ônibus, motos e caminhões da época."
+    },
+    {
+     "cena": "capa",
+     "titulo": "Bastava olhar aqui",
+     "texto": "Faltava um casaco igual ao de uma das filhas. Procuraram até na Europa. Ele estava num brechó brasileiro."
+    }
+   ],
+   "perguntas": [
+    "Qual foi o melhor achado de vocês num brechó?",
+    "O que diriam se alguém os chamasse para um filme?"
+   ],
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/pop/cinema/8-curiosidades-que-voce-ainda-nao-sabia-sobre-ainda-estou-aqui/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Ainda Estou Aqui"
+    ],
+    "anos": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "pagador-cannes",
+   "tipo": "tema",
+   "nomes": [
+    "O Pagador de Promessas"
+   ],
+   "categorias": [
+    "nacional",
+    "classicos",
+    "premiados",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O Pagador de Promessas",
+   "titulo": "O brasileiro que venceu os gigantes",
+   "chamada": "Ninguém contava com ele. Ele levou a Palma.",
+   "resumo": "A Palma de Ouro do Brasil",
+   "cena": "estrelas",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "Não era o favorito",
+     "texto": "Em 1962, muita gente dava como certo que outro filme representaria o Brasil em Cannes. Foi “O Pagador de Promessas”, de Anselmo Duarte."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Um homem e uma cruz",
+     "texto": "A história, de Dias Gomes, segue Zé do Burro, que carrega uma cruz até Salvador para pagar uma promessa."
+    },
+    {
+     "cena": "tribunal",
+     "titulo": "Adversários de peso",
+     "texto": "Na disputa estavam Buñuel, Antonioni e Bresson, três dos maiores diretores do mundo."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "23 de maio de 1962",
+     "texto": "Conta-se que o júri estava dividido entre dois filmes e que o Brasil virou o caminho do meio. Seja como for, a Palma de Ouro veio para casa."
+    }
+   ],
+   "perguntas": [
+    "Que promessa vocês já pagaram?",
+    "Em que torcida o Brasil mais emocionou vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/viva/cinema/ha-60-anos-o-pagador-de-promessas-ganhava-a-palma-de-ouro-em-cannes/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Pagador de Promessas"
+    ],
+    "anos": [
+     1962
+    ]
+   }
+  },
+  {
+   "id": "menino-mundo-rabisco",
+   "tipo": "tema",
+   "nomes": [
+    "O Menino e o Mundo"
+   ],
+   "categorias": [
+    "nacional",
+    "animacao",
+    "desenhos",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "O Menino e o Mundo",
+   "titulo": "O herói era um rabisco de outro filme",
+   "chamada": "Um diretor abriu o caderno e largou tudo por um menino.",
+   "resumo": "O menino do caderno",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Quem é você?",
+     "texto": "Alê Abreu preparava um documentário animado sobre a América Latina. Ao folhear o caderno, deu com um menino rabiscado. Deixou o outro projeto de lado."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Sem roteiro",
+     "texto": "“O Menino e o Mundo” começou antes de a história estar pronta. As cenas iam sendo inventadas durante a própria animação."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Tela de papel",
+     "texto": "Alê pedia que a equipe tratasse a tela do computador como uma folha de papel. Tem giz, lápis de cor, canetinha e aquarela."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O rabisco cresceu",
+     "texto": "O filme quase não tem falas e foi indicado ao Oscar de animação de 2016. Guardem os seus rabiscos."
+    }
+   ],
+   "perguntas": [
+    "O que vocês rabiscam quando estão distraídos?",
+    "Que história vocês contariam sem palavras?"
+   ],
+   "fontes": [
+    {
+     "nome": "Format",
+     "url": "https://www.format.com/pt/magazine/features/illustration/ale-abreu-filmmaker-interview-boy-and-the-world/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Menino e o Mundo",
+     "Boy and the World"
+    ],
+    "anos": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "tropa-documentario",
+   "tipo": "tema",
+   "nomes": [
+    "Tropa de Elite"
+   ],
+   "categorias": [
+    "nacional",
+    "crimes",
+    "acao",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "Tropa de Elite",
+   "titulo": "Era para ser um documentário",
+   "chamada": "O filme mudou de forma e escapou antes da hora.",
+   "resumo": "Como nasceu Tropa de Elite",
+   "cena": "zona",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Outra ideia",
+     "texto": "José Padilha queria fazer um documentário sobre a polícia do Rio. Mas quase ninguém aceitava contar tudo diante da câmera. A saída foi a ficção."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Dois anos perguntando",
+     "texto": "Ele pesquisou por dois anos e entrevistou 15 policiais antes de filmar “Tropa de Elite”."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Fugiu do forno",
+     "texto": "Antes da estreia, uma cópia inacabada foi parar nos camelôs do país inteiro. O Ibope calculou 11 milhões de espectadores."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "E o cinema encheu",
+     "texto": "Mesmo assim, quase 2,5 milhões de pessoas pagaram ingresso. Depois veio o Urso de Ouro, o maior prêmio do Festival de Berlim."
+    }
+   ],
+   "perguntas": [
+    "Que filme brasileiro vocês veriam de novo no cinema?",
+    "Que assunto daria um bom documentário?"
+   ],
+   "fontes": [
+    {
+     "nome": "AdoroCinema",
+     "url": "https://www.adorocinema.com/filmes/filme-133548/curiosidades/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Tropa de Elite"
+    ],
+    "anos": [
+     2007
+    ]
+   }
+  },
+  {
+   "id": "porta-dos-fundos",
+   "tipo": "tema",
+   "nomes": [
+    "Porta dos Fundos"
+   ],
+   "categorias": [
+    "nacional",
+    "webseries",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Porta dos Fundos",
+   "titulo": "Eles disseram não para a TV",
+   "chamada": "Cinco amigos preferiram a internet. Era 2012.",
+   "resumo": "Por que o Porta ficou na internet",
+   "cena": "riso",
+   "paginas": [
+    {
+     "cena": "riso",
+     "titulo": "Um espaço vazio",
+     "texto": "Em 2012, cinco amigos do Rio abriram um canal de humor na internet. Fábio Porchat achava que a TV deixava um espaço vazio, e eles queriam ocupá-lo."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Obrigado, mas não",
+     "texto": "A TV chamou. O grupo recusou, porque dizia que a liberdade era essencial."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "O caminho ao contrário",
+     "texto": "Em 2014, um canal passou a exibir os vídeos que já estavam na internet. Em 2016, veio um filme no cinema."
+    },
+    {
+     "cena": "casarao",
+     "titulo": "De volta para casa",
+     "texto": "Em 2017, uma gigante americana comprou a maior parte da empresa. Em 2025, três dos fundadores compraram de volta. A porta reabriu por dentro."
+    }
+   ],
+   "perguntas": [
+    "De que esquete vocês mais riem juntos?",
+    "Que convite vocês recusariam para ficar livres?"
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipédia em inglês",
+     "url": "https://en.wikipedia.org/wiki/Porta_dos_Fundos"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Porta dos Fundos"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "matar-morrer-trem",
+   "tipo": "tema",
+   "nomes": [
+    "O trem de Matar ou Morrer"
+   ],
+   "categorias": [
+    "faroeste",
+    "classicos",
+    "suspense",
+    "filmes"
+   ],
+   "assunto": "O trem de Matar ou Morrer",
+   "titulo": "A fumaça preta era um aviso",
+   "chamada": "Que imagem linda! Só que o trem não conseguia parar.",
+   "resumo": "O trem que não parava",
+   "cena": "trem",
+   "paginas": [
+    {
+     "cena": "trem",
+     "titulo": "Câmera nos trilhos",
+     "texto": "Em “Matar ou Morrer”, o diretor Fred Zinnemann pôs a câmera nos trilhos para filmar um trem chegando de frente."
+    },
+    {
+     "cena": "flash",
+     "titulo": "Que fumaça bonita",
+     "texto": "A fumaça branca ficou preta. Ele e o fotógrafo acharam ótimo. Não sabiam que era sinal de freio falhando."
+    },
+    {
+     "cena": "terremoto",
+     "titulo": "Corre!",
+     "texto": "Os dois saíram por pouco. O tripé ficou preso no trilho, e o trem atingiu o equipamento."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Sobrou o filme",
+     "texto": "O rolo dentro da câmera se salvou, e a cena está no filme. Quando a fumaça escurecer, vocês já sabem o que o diretor não sabia."
+    }
+   ],
+   "perguntas": [
+    "Que sinal vocês já demoraram a entender?",
+    "Quem de vocês sairia correndo primeiro?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/12-timely-facts-about-high-noon"
+    },
+    {
+     "nome": "Listverse",
+     "url": "https://listverse.com/2025/05/09/10-wild-facts-about-the-making-of-popular-westerns/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Matar ou Morrer",
+     "High Noon"
+    ],
+    "anos": [
+     1952
+    ]
+   }
+  },
+  {
+   "id": "banze-titulo",
+   "tipo": "tema",
+   "nomes": [
+    "Banzé no Oeste"
+   ],
+   "categorias": [
+    "faroeste",
+    "comedia",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "Banzé no Oeste",
+   "titulo": "O caubói mais famoso leu e fugiu",
+   "chamada": "John Wayne riu do roteiro inteiro. E disse não.",
+   "resumo": "O convite para John Wayne",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Que nome dar?",
+     "texto": "Mel Brooks trocou o título de “Banzé no Oeste” várias vezes. O nome final, em inglês, teria aparecido no chuveiro."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Um convite ousado",
+     "texto": "Ele deu o roteiro a John Wayne, o maior caubói do cinema. Wayne achou hilário, mas teve medo pela carreira."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Primeiro da fila",
+     "texto": "Ele recusou, mas prometeu: seria o primeiro da fila para assistir."
+    },
+    {
+     "cena": "riso",
+     "titulo": "O jantar dos caubóis",
+     "texto": "O filme ficou famoso por uma cena de feijão em volta da fogueira, com muitos puns. Brooks até aumentou o som, para as risadas do cinema não cobrirem."
+    }
+   ],
+   "perguntas": [
+    "Que filme bobo faz vocês chorarem de rir?",
+    "Qual foi o convite mais ousado que já fizeram?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/article/54636/11-things-you-might-not-know-about-blazing-saddles"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Banzé no Oeste",
+     "Blazing Saddles"
+    ],
+    "anos": [
+     1974
+    ]
+   }
+  },
+  {
+   "id": "sete-homens-tiques",
+   "tipo": "tema",
+   "nomes": [
+    "Sete Homens e um Destino"
+   ],
+   "categorias": [
+    "faroeste",
+    "classicos",
+    "acao",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Sete Homens e um Destino",
+   "titulo": "Um falava. O outro fazia barulho",
+   "chamada": "Dois astros, um deserto e uma disputa por atenção.",
+   "resumo": "A briga por atenção",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "Do Japão ao deserto",
+     "texto": "“Sete Homens e um Destino” é a versão de faroeste de “Os Sete Samurais”. Boa parte foi filmada no México."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Olhe para mim",
+     "texto": "Yul Brynner era a estrela. Steve McQueen queria ser. Nas falas do colega, ele chacoalhava cartuchos ou jogava uma moeda para o alto."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "O montinho de terra",
+     "texto": "Brynner fazia cenas em cima de um montinho de terra. McQueen ia lá e desmanchava."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Anos depois",
+     "texto": "Conta-se que, já no fim da vida, McQueen procurou Brynner para agradecer. Até briga de caubói pode terminar bem."
+    }
+   ],
+   "perguntas": [
+    "Quem de vocês rouba a cena nas fotos?",
+    "A quem vocês ainda devem um obrigado?"
+   ],
+   "fontes": [
+    {
+     "nome": "Listverse",
+     "url": "https://listverse.com/2025/05/09/10-wild-facts-about-the-making-of-popular-westerns/"
+    },
+    {
+     "nome": "TV Insider",
+     "url": "https://www.tvinsider.com/1343003/magnificent-seven-steve-mcqueen-facts/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Sete Homens e um Destino",
+     "The Magnificent Seven"
+    ],
+    "anos": [
+     1960
+    ]
+   }
+  },
+  {
+   "id": "diligencias-canutt",
+   "tipo": "tema",
+   "nomes": [
+    "No Tempo das Diligências"
+   ],
+   "categorias": [
+    "faroeste",
+    "classicos",
+    "aventura",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "No Tempo das Diligências",
+   "titulo": "Ele se arrastou por baixo da carruagem",
+   "chamada": "Um salto tão arriscado que o diretor jurou nunca repetir.",
+   "resumo": "O salto de Yakima Canutt",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "nomes",
+     "titulo": "A indicação",
+     "texto": "Em 1939, John Ford filmava “No Tempo das Diligências”. John Wayne indicou um dublê em quem confiava: Yakima Canutt."
+    },
+    {
+     "cena": "deserto",
+     "titulo": "Cavalos a galope",
+     "texto": "Na cena, ele cai entre os cavalos em disparada e é arrastado. Diz-se que iam a mais de 70 quilômetros por hora."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "O segredo",
+     "texto": "Barras de metal mantinham os cavalos afastados, e uma peça foi adaptada para ele se segurar. Coragem, sim, mas com muito cálculo."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Uma vez só",
+     "texto": "Ford teria dito que nunca mais filmaria aquilo. Nem precisava: a cena saiu perfeita."
+    }
+   ],
+   "perguntas": [
+    "Que coisa vocês fizeram uma vez e nunca mais?",
+    "Em quem vocês confiam de olhos fechados?"
+   ],
+   "fontes": [
+    {
+     "nome": "Listverse",
+     "url": "https://listverse.com/2025/05/09/10-wild-facts-about-the-making-of-popular-westerns/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "No Tempo das Diligências",
+     "Stagecoach"
+    ],
+    "anos": [
+     1939
+    ]
+   }
+  },
+  {
+   "id": "bastardos-cinema",
+   "tipo": "tema",
+   "nomes": [
+    "Bastardos Inglórios"
+   ],
+   "categorias": [
+    "guerra",
+    "drama",
+    "suspense",
+    "filmes"
+   ],
+   "assunto": "Bastardos Inglórios",
+   "titulo": "Ela trabalhou dez dias num cinema",
+   "chamada": "Para fazer a dona de um cinema, foi aprender o serviço.",
+   "resumo": "A projecionista de Bastardos Inglórios",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Uma década na gaveta",
+     "texto": "Quentin Tarantino escreveu “Bastardos Inglórios” em 1998 e guardou. Fez outros filmes antes de voltar a ele."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Primeiro emprego",
+     "texto": "Mélanie Laurent faz a dona de um cinema em Paris. Para se preparar, trabalhou dez dias na cabine de projeção de um cinema de Los Angeles."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Um filme lá dentro",
+     "texto": "O filme exibido na história existe: tem uns seis minutos. Quem dirigiu foi Eli Roth, que também atua como um dos soldados."
+    },
+    {
+     "cena": "capa",
+     "titulo": "A letra é dele",
+     "texto": "O título na tela foi tirado da capa do roteiro, com a letra e os erros de propósito do Tarantino. O caderno virou cinema."
+    }
+   ],
+   "perguntas": [
+    "Que profissão vocês testariam por dez dias?",
+    "Que projeto de vocês está na gaveta?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/15-glorious-facts-about-inglourious-basterds"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Bastardos Inglórios",
+     "Inglourious Basterds"
+    ],
+    "anos": [
+     2009
+    ]
+   }
+  },
+  {
+   "id": "fugindo-moto",
+   "tipo": "tema",
+   "nomes": [
+    "A moto de Fugindo do Inferno"
+   ],
+   "categorias": [
+    "guerra",
+    "classicos",
+    "aventura",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "A moto de Fugindo do Inferno",
+   "titulo": "Steve McQueen perseguiu a si mesmo",
+   "chamada": "Na perseguição, ele estava nas duas pontas.",
+   "resumo": "A moto mais famosa da guerra",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "ringue",
+     "titulo": "Doido por motos",
+     "texto": "Em “Fugindo do Inferno”, Steve McQueen é um prisioneiro que foge de moto. Ele mesmo pilotou em boa parte das cenas."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Trocando de farda",
+     "texto": "Ele também vestiu o uniforme inimigo e pilotou uma das motos que vinham atrás. Ou seja: correu atrás de si mesmo."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O salto não é dele",
+     "texto": "E o famoso pulo sobre a cerca? Quem fez foi o amigo e dublê Bud Ekins."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Metade verdade",
+     "texto": "O filme se inspira numa fuga real, mas a parte americana foi inventada para agradar ao público dos Estados Unidos. A moto, pelo menos, voou de verdade."
+    }
+   ],
+   "perguntas": [
+    "Qual foi a maior fuga de vocês?",
+    "Em que vocês às vezes correm atrás de si mesmos?"
+   ],
+   "fontes": [
+    {
+     "nome": "TV Insider",
+     "url": "https://www.tvinsider.com/1343007/great-escape-steve-mcqueen-facts/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Fugindo do Inferno",
+     "The Great Escape"
+    ],
+    "anos": [
+     1963
+    ]
+   }
+  },
+  {
+   "id": "fugindo-blythe",
+   "tipo": "tema",
+   "nomes": [
+    "O falsificador de Fugindo do Inferno"
+   ],
+   "categorias": [
+    "guerra",
+    "classicos",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O falsificador de Fugindo do Inferno",
+   "titulo": "O ator já tinha vivido aquilo",
+   "chamada": "Ele tentou ajudar. Ninguém sabia por que ele entendia tanto.",
+   "resumo": "O prisioneiro que era de verdade",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "O homem dos papéis",
+     "texto": "Em “Fugindo do Inferno”, Donald Pleasence é Blythe, que falsifica os documentos da fuga."
+    },
+    {
+     "cena": "nave",
+     "titulo": "Antes do cinema",
+     "texto": "Na guerra de verdade, ele serviu na força aérea britânica. O avião foi derrubado, e ele acabou prisioneiro."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Ninguém sabia",
+     "texto": "No começo, o diretor não fazia ideia. Quando descobriu, a equipe passou a consultá-lo."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Mais ouvidos",
+     "texto": "James Garner também conversou com antigos prisioneiros para fazer seu papel. Às vezes, a pessoa mais quieta da sala é a que mais sabe."
+    }
+   ],
+   "perguntas": [
+    "Que história alguém da família viveu e quase não conta?",
+    "A quem vocês gostariam de fazer mais perguntas?"
+   ],
+   "fontes": [
+    {
+     "nome": "TV Insider",
+     "url": "https://www.tvinsider.com/1343007/great-escape-steve-mcqueen-facts/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Fugindo do Inferno",
+     "The Great Escape"
+    ],
+    "anos": [
+     1963
+    ]
+   }
+  },
+  {
+   "id": "fugindo-tuneis",
+   "tipo": "tema",
+   "nomes": [
+    "Os túneis de Fugindo do Inferno"
+   ],
+   "categorias": [
+    "guerra",
+    "classicos",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Os túneis de Fugindo do Inferno",
+   "titulo": "Tom, Dick e Harry eram túneis",
+   "chamada": "Eles tinham nome, luz e até trilhos.",
+   "resumo": "Os túneis com nome de gente",
+   "cena": "esgoto",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Saiu de um livro",
+     "texto": "“Fugindo do Inferno” vem de um livro de 1950 sobre uma fuga real, na Segunda Guerra."
+    },
+    {
+     "cena": "esgoto",
+     "titulo": "Nomes de batismo",
+     "texto": "Os prisioneiros cavaram três túneis e deram a eles nomes de gente: Tom, Dick e Harry."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Nada de miniatura",
+     "texto": "Para o filme, construíram túneis em tamanho real, com luz, trilhos e escoras de madeira. Tudo funcionava."
+    },
+    {
+     "cena": "planta",
+     "titulo": "Longe do estúdio",
+     "texto": "As filmagens foram na própria Alemanha, no meio da mata. Quem sente aperto naquelas cenas está certo: os atores estavam mesmo lá dentro."
+    }
+   ],
+   "perguntas": [
+    "A que coisa da casa vocês já deram nome de gente?",
+    "Vocês entrariam num túnel desses?"
+   ],
+   "fontes": [
+    {
+     "nome": "TV Insider",
+     "url": "https://www.tvinsider.com/1343007/great-escape-steve-mcqueen-facts/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Fugindo do Inferno",
+     "The Great Escape"
+    ],
+    "anos": [
+     1963
+    ]
+   }
+  },
+  {
+   "id": "id4-ovni",
+   "tipo": "tema",
+   "nomes": [
+    "O óvni de Independence Day"
+   ],
+   "categorias": [
+    "catastrofes",
+    "ficcao",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "O óvni de Independence Day",
+   "titulo": "Ligaram para a polícia por causa do filme",
+   "chamada": "Mais de 150 pessoas viram um óvni. E viram mesmo.",
+   "resumo": "O óvni que assustou a Califórnia",
+   "cena": "nave",
+   "paginas": [
+    {
+     "cena": "nave",
+     "titulo": "Luzes no céu",
+     "texto": "Para “Independence Day”, a produção encheu um helicóptero de luzes e foi testá-lo no céu da Califórnia."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Alô, polícia?",
+     "texto": "Mais de 150 pessoas ligaram para avisar que havia um disco voador."
+    },
+    {
+     "cena": "armadura",
+     "titulo": "O exército saiu fora",
+     "texto": "Os militares iam ajudar no filme. Desistiram ao descobrir que a história falava da Área 51, a base cercada de mistério."
+    },
+    {
+     "cena": "zona",
+     "titulo": "E a gosma?",
+     "texto": "O corpo grudento dos alienígenas também tem segredo: era gel lubrificante de farmácia. O universo é imenso, mas o orçamento não."
+    }
+   ],
+   "perguntas": [
+    "Vocês já viram algo estranho no céu?",
+    "Se um óvni pousasse hoje, quem falaria com ele?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/16-earth-shattering-facts-about-independence-day"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Independence Day"
+    ],
+    "anos": [
+     1996
+    ]
+   }
+  },
+  {
+   "id": "id4-discurso",
+   "tipo": "tema",
+   "nomes": [
+    "O discurso de Independence Day"
+   ],
+   "categorias": [
+    "catastrofes",
+    "ficcao",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "O discurso de Independence Day",
+   "titulo": "O discurso de cinco minutos",
+   "chamada": "Era só um rascunho. Virou a cena que todos lembram.",
+   "resumo": "O discurso do presidente",
+   "cena": "palco",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "Quase outro nome",
+     "texto": "O estúdio pensava em chamar o filme de “Doomsday”, algo como “O Dia do Juízo”. O nome “Independence Day” era de outra empresa."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Só para constar",
+     "texto": "O roteirista Dean Devlin conta que escreveu a fala do presidente em uns cinco minutos. Era para melhorar depois."
+    },
+    {
+     "cena": "palco",
+     "titulo": "O nome no fim",
+     "texto": "O discurso termina com as palavras do título. Era também um jeito de convencer o estúdio a ficar com ele."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Ninguém mexeu",
+     "texto": "Funcionou. O rascunho ficou quase igual, e o filme foi a maior bilheteria do ano. Nem sempre a gente precisa passar a limpo."
+    }
+   ],
+   "perguntas": [
+    "Que decisão rápida deu certo para vocês?",
+    "Que discurso vocês fariam para salvar o mundo?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/16-earth-shattering-facts-about-independence-day"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Independence Day"
+    ],
+    "anos": [
+     1996
+    ]
+   }
+  },
+  {
+   "id": "impossivel-ano",
+   "tipo": "tema",
+   "nomes": [
+    "O Impossível"
+   ],
+   "categorias": [
+    "catastrofes",
+    "drama",
+    "inspiradores",
+    "filmes"
+   ],
+   "assunto": "O Impossível",
+   "titulo": "Dez minutos que levaram um ano",
+   "chamada": "A cena é curta. O respeito por trás dela é enorme.",
+   "resumo": "A onda de O Impossível",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Uma família real",
+     "texto": "“O Impossível” conta a história da família de María Belón, que passava férias na Tailândia em 2004, quando veio o tsunami."
+    },
+    {
+     "cena": "discos",
+     "titulo": "O primeiro som",
+     "texto": "O filme abre com um barulho de avião a jato. É assim que María descreveu o som da onda."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Um ano inteiro",
+     "texto": "A sequência da destruição dura cerca de dez minutos. Levou um ano para ficar pronta."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Quem estava lá",
+     "texto": "Muitos figurantes eram sobreviventes de verdade. Eles ajudaram a contar a própria história. Isso nenhum efeito especial consegue fazer."
+    }
+   ],
+   "perguntas": [
+    "Quem vocês procurariam primeiro numa hora difícil?",
+    "Que viagem mudou vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Listverse",
+     "url": "https://listverse.com/2022/06/11/10-little-known-facts-about-popular-disaster-movies/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Impossível",
+     "Lo imposible",
+     "The Impossible"
+    ],
+    "anos": [
+     2012
+    ]
+   }
+  },
+  {
+   "id": "onda-noruega",
+   "tipo": "tema",
+   "nomes": [
+    "A Onda"
+   ],
+   "categorias": [
+    "catastrofes",
+    "suspense",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "A Onda",
+   "titulo": "Uma chance só, com 40 mil litros",
+   "chamada": "Seis meses de preparo para uma única tomada.",
+   "resumo": "A cena mais cara da Noruega",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "jornal",
+     "titulo": "Um perigo de verdade",
+     "texto": "O filme norueguês “A Onda” imagina uma montanha caindo no mar. A ideia vem de um deslizamento real, em 1934."
+    },
+    {
+     "cena": "planta",
+     "titulo": "Seis meses pensando",
+     "texto": "A cena da água foi planejada por meio ano. O cenário foi construído só para ela."
+    },
+    {
+     "cena": "mar",
+     "titulo": "Agora ou nunca",
+     "texto": "Eram 40 mil litros de água, e só dava para filmar uma vez. É descrita como a cena mais cara já feita na Noruega."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Davi e o dinossauro",
+     "texto": "Deu certo. No fim de semana de estreia no país, o filme vendeu 30% mais ingressos que “Jurassic World”."
+    }
+   ],
+   "perguntas": [
+    "O que vocês só tiveram uma chance de fazer?",
+    "Vocês preferem montanha ou mar?"
+   ],
+   "fontes": [
+    {
+     "nome": "Listverse",
+     "url": "https://listverse.com/2022/06/11/10-little-known-facts-about-popular-disaster-movies/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "A Onda",
+     "Bølgen",
+     "The Wave"
+    ],
+    "anos": [
+     2015
+    ]
+   }
+  },
+  {
+   "id": "pulp-coelha",
+   "tipo": "tema",
+   "nomes": [
+    "A coelha de Pulp Fiction"
+   ],
+   "categorias": [
+    "crimes",
+    "comedia",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "A coelha de Pulp Fiction",
+   "titulo": "Uma coelha deu nome à personagem",
+   "chamada": "Ela pediu um favor. Ganhou uma homenagem.",
+   "resumo": "Quem era Honey Bunny",
+   "cena": "cidade",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Letra difícil",
+     "texto": "Tarantino escreveu “Pulp Fiction” à mão. Quem passou tudo a limpo foi Linda Chen."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "Cuida da minha coelha?",
+     "texto": "Em troca, ela pediu que ele cuidasse de sua coelha, a Honey Bunny. Ele disse não. Quando a coelha morreu, deu o nome dela a uma personagem."
+    },
+    {
+     "cena": "jogo",
+     "titulo": "O teste do sofá e do dado",
+     "texto": "Para convencer John Travolta, passou um dia inteiro com ele jogando jogos de tabuleiro dos próprios filmes e séries do ator."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Valeu a partida",
+     "texto": "O filme custou cerca de 8,5 milhões de dólares e passou disso logo no primeiro fim de semana. A coelha, quem diria, ficou famosa."
+    }
+   ],
+   "perguntas": [
+    "Que bicho de vocês merecia virar personagem?",
+    "Que jogo sempre termina em briga?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/20-things-you-might-not-know-about-pulp-fiction"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Pulp Fiction: Tempo de Violência",
+     "Pulp Fiction"
+    ],
+    "anos": [
+     1994
+    ]
+   }
+  },
+  {
+   "id": "rush-hour-dinheiro",
+   "tipo": "tema",
+   "nomes": [
+    "O dinheiro de A Hora do Rush 2"
+   ],
+   "categorias": [
+    "crimes",
+    "marciais",
+    "comedia",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "O dinheiro de A Hora do Rush 2",
+   "titulo": "Um trilhão de dólares de mentira",
+   "chamada": "Era só para a cena. Alguém tentou levar para casa.",
+   "resumo": "As notas de mentira",
+   "cena": "jogo",
+   "paginas": [
+    {
+     "cena": "jogo",
+     "titulo": "Um cassino e muita nota",
+     "texto": "“A Hora do Rush 2” precisava de dinheiro voando por todo lado. A produção fabricou cerca de 1 trilhão de dólares de mentira."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "No bolso",
+     "texto": "Alguns figurantes não resistiram e guardaram notas para si."
+    },
+    {
+     "cena": "tribunal",
+     "titulo": "Visita inesperada",
+     "texto": "O serviço secreto dos Estados Unidos apareceu. Recolheu e destruiu tudo, até os arquivos do computador."
+    },
+    {
+     "cena": "nave",
+     "titulo": "Estreia nas nuvens",
+     "texto": "O filme foi mostrado primeiro num avião, de Los Angeles a Hong Kong, rebatizado de “Expresso Hora do Rush”. Esse, pelo menos, era de verdade."
+    }
+   ],
+   "perguntas": [
+    "O que fariam com um trilhão de mentirinha?",
+    "Que filme vocês veriam num avião?"
+   ],
+   "fontes": [
+    {
+     "nome": "Cracked",
+     "url": "https://www.cracked.com/article_39425_everybody-knows-war-25-trivia-tidbits-about-the-rush-hour-movies.html"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "A Hora do Rush 2",
+     "Rush Hour 2"
+    ],
+    "anos": [
+     2001
+    ]
+   }
+  },
+  {
+   "id": "rush-hour-amizade",
+   "tipo": "tema",
+   "nomes": [
+    "Jackie Chan e Chris Tucker"
+   ],
+   "categorias": [
+    "marciais",
+    "crimes",
+    "comedia",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "Jackie Chan e Chris Tucker",
+   "titulo": "Uma dupla que mal se entendia",
+   "chamada": "Um improvisava. O outro ainda aprendia inglês.",
+   "resumo": "A amizade de A Hora do Rush",
+   "cena": "riso",
+   "paginas": [
+    {
+     "cena": "nave",
+     "titulo": "Meia volta ao mundo",
+     "texto": "O diretor de “A Hora do Rush” foi até a África do Sul só para convidar Jackie Chan. Ele pensou uns dias e aceitou."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Meia hora de conversa",
+     "texto": "Em Los Angeles, Jackie e Chris Tucker conversaram por meia hora. Depois, Tucker chamou o diretor lá fora para falar do inglês do parceiro."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Que fala é essa?",
+     "texto": "Tucker inventava falas o tempo todo. O diretor precisava avisar Jackie da hora de responder."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Fora do filme",
+     "texto": "Hoje são amigos. Trocam roupas, e Tucker ensina músicas de rap a Jackie. Entender cada palavra nunca foi o mais importante."
+    }
+   ],
+   "perguntas": [
+    "Quando vocês se entenderam sem dizer nada?",
+    "Quem de vocês improvisa mais?"
+   ],
+   "fontes": [
+    {
+     "nome": "Cracked",
+     "url": "https://www.cracked.com/article_39425_everybody-knows-war-25-trivia-tidbits-about-the-rush-hour-movies.html"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "A Hora do Rush",
+     "Rush Hour"
+    ],
+    "anos": [
+     1998
+    ]
+   }
+  },
+  {
+   "id": "dragao-branco-gaveta",
+   "tipo": "tema",
+   "nomes": [
+    "O Grande Dragão Branco"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O Grande Dragão Branco",
+   "titulo": "O produtor odiou. O astro foi para a tesoura",
+   "chamada": "O filme passou dois anos esquecido. Aí Van Damme ajudou a salvá-lo.",
+   "resumo": "O filme salvo na montagem",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "nomes",
+     "titulo": "Um chute no ar",
+     "texto": "Conta-se que Van Damme ganhou o papel ao dar um chute alto bem na frente do rosto do produtor. Há quem conte de outro jeito."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Sem dublês",
+     "texto": "Os adversários eram lutadores de verdade. Um deles era um velho amigo de academia de Van Damme, na Bélgica."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Dois anos na gaveta",
+     "texto": "O produtor não gostou do que viu e deixou o filme parado por dois anos. Queria mandar direto para as locadoras."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Corta de novo",
+     "texto": "Um montador refez o filme em torno das lutas, e o próprio Van Damme cuidou dos cortes delas. “O Grande Dragão Branco” virou o cartão de visita dele."
+    }
+   ],
+   "perguntas": [
+    "O que vocês já salvaram na última hora?",
+    "Que filme de luta marcou a infância?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/10-kick-ass-facts-about-bloodsport"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Grande Dragão Branco",
+     "Bloodsport"
+    ],
+    "anos": [
+     1988
+    ]
+   }
+  },
+  {
+   "id": "dragao-branco-cage",
+   "tipo": "tema",
+   "nomes": [
+    "De Van Damme a Mortal Kombat"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "filmes"
+   ],
+   "assunto": "De Van Damme a Mortal Kombat",
+   "titulo": "O lutador do cinema que foi parar no jogo",
+   "chamada": "O acordo não saiu. A homenagem, sim.",
+   "resumo": "A origem de Johnny Cage",
+   "cena": "jogo",
+   "paginas": [
+    {
+     "cena": "jogo",
+     "titulo": "Queriam o Van Damme",
+     "texto": "Os criadores do primeiro “Mortal Kombat” tinham um plano: fazer um jogo com um filme de Van Damme. O acordo caiu."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Nasce Johnny Cage",
+     "texto": "Então inventaram um ator lutador, com roupa parecida com a de “O Grande Dragão Branco” e um golpe em que abre as pernas até o chão."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Olhe as letras",
+     "texto": "Jean-Claude, Johnny Cage. As iniciais são as mesmas."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Já havia um aviso",
+     "texto": "No filme de 1988, os lutadores brincam com um fliperama de caratê no hotel. O jogo estava no filme antes de o filme estar no jogo."
+    }
+   ],
+   "perguntas": [
+    "Que golpe especial cada um teria num jogo?",
+    "Que fliperama ou jogo marcou vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/movies/10-kick-ass-facts-about-bloodsport"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "O Grande Dragão Branco",
+     "Bloodsport"
+    ],
+    "anos": [
+     1988
+    ]
+   }
+  },
+  {
+   "id": "mortal-kombat-templo",
+   "tipo": "tema",
+   "nomes": [
+    "Mortal Kombat no cinema"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "fantasia",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Mortal Kombat no cinema",
+   "titulo": "Havia monges de verdade no torneio",
+   "chamada": "Um templo antigo, um monstro de controle remoto e três semanas no topo.",
+   "resumo": "Os bastidores de Mortal Kombat",
+   "cena": "mascaras",
+   "paginas": [
+    {
+     "cena": "pavilhao",
+     "titulo": "China? Tailândia",
+     "texto": "Os templos de “Mortal Kombat” foram filmados na Tailândia, num lugar construído nos anos 1600. Alguns figurantes eram monges de verdade."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Golpe que encosta",
+     "texto": "O elenco tinha campeões de artes marciais. O produtor contou que, em muitas lutas, eles se tocavam mesmo, sem dublê."
+    },
+    {
+     "cena": "robo",
+     "titulo": "O gigante de quatro braços",
+     "texto": "Goro era uma pessoa dentro de uma roupa, com braços de cima e rosto mexidos por gente fora da cena."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "O outro mundo",
+     "texto": "E o reino sombrio? Era uma siderúrgica abandonada perto de Los Angeles, a mesma do final de “O Exterminador do Futuro 2”."
+    }
+   ],
+   "perguntas": [
+    "Que jogo daria um bom filme?",
+    "Com quatro braços, o que cada um faria em casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "GameSpot",
+     "url": "https://www.gamespot.com/gallery/mortal-kombat-movie-40-kool-easter-eggs-to-check-o/2900-3460/"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Mortal Kombat"
+    ],
+    "anos": [
+     1995
+    ]
+   }
+  },
+  {
+   "id": "sailor-moon-v",
+   "tipo": "tema",
+   "nomes": [
+    "Sailor Moon"
+   ],
+   "categorias": [
+    "animes",
+    "desenhos",
+    "fantasia",
+    "series"
+   ],
+   "assunto": "Sailor Moon",
+   "titulo": "Antes de Sailor Moon, havia Sailor V",
+   "chamada": "Era para ser uma história só. Aí veio a Lua.",
+   "resumo": "A heroína que veio antes",
+   "cena": "lua1902",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "A primeira heroína",
+     "texto": "Em 1991, Naoko Takeuchi publicou um mangá sobre Sailor V, a futura Sailor Vênus. A ideia era fazer uma edição só."
+    },
+    {
+     "cena": "lua1902",
+     "titulo": "Chega Usagi",
+     "texto": "No mesmo ano saiu “Sailor Moon”, com uma garota de 14 anos que descobre ter sido princesa da Lua. O sucesso foi enorme."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Um ano depois",
+     "texto": "Em 1992, já era anime. Antes dela, as meninas mágicas costumavam ser bruxas ou fadas. Sailor Moon era uma guerreira."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Ninguém ficou para trás",
+     "texto": "A autora então continuou as duas histórias ao mesmo tempo. O mangá passou de 46 milhões de exemplares. Tem lugar para todas no céu."
+    }
+   ],
+   "perguntas": [
+    "Qual seria a frase de transformação de cada um?",
+    "Que planeta combina com vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/tv/facts-sailor-moon-impact-anime"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Sailor Moon"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "dbz-bruce-lee",
+   "tipo": "tema",
+   "nomes": [
+    "O olhar do Super Saiyajin"
+   ],
+   "categorias": [
+    "animes",
+    "desenhos",
+    "acao",
+    "series"
+   ],
+   "assunto": "O olhar do Super Saiyajin",
+   "titulo": "O olhar de Goku é de Bruce Lee",
+   "chamada": "Quando o cabelo fica dourado, repare nos olhos.",
+   "resumo": "De onde veio o Super Saiyajin",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "A audiência caiu",
+     "texto": "O primeiro “Dragon Ball” estava perdendo público. A saída foi mostrar Goku adulto, numa série mais séria. Em 1989, estreou “Dragon Ball Z”."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "A última letra",
+     "texto": "Akira Toriyama escolheu o Z, a última letra, porque já pensava em encerrar a história."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Aquele olhar",
+     "texto": "Para o Super Saiyajin, ele se inspirou no olhar de Bruce Lee. O desenhista da série diz que a pose também é toda dele."
+    },
+    {
+     "cena": "riso",
+     "titulo": "O fim que não veio",
+     "texto": "O final demorou: a segunda série teve 138 episódios a mais que a primeira. Às vezes, o Z é só o começo."
+    }
+   ],
+   "perguntas": [
+    "Quem de vocês vira Super Saiyajin mais rápido?",
+    "Que desenho vocês corriam para ver depois da escola?"
+   ],
+   "fontes": [
+    {
+     "nome": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/khal/dragon-ball-z-things-you-didnt-know"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Dragon Ball Z"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "dbz-nove-mil",
+   "tipo": "tema",
+   "nomes": [
+    "Mais de nove mil"
+   ],
+   "categorias": [
+    "animes",
+    "desenhos",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Mais de nove mil",
+   "titulo": "O número mais famoso do anime está errado",
+   "chamada": "Eram oito mil. Um engano mudou tudo.",
+   "resumo": "O erro que virou piada mundial",
+   "cena": "flash",
+   "paginas": [
+    {
+     "cena": "flash",
+     "titulo": "Que poder é esse?",
+     "texto": "Em “Dragon Ball Z”, Vegeta mede a força de Goku e leva um susto. No original, passa de 8 mil."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Um milhar a mais",
+     "texto": "Numa dublagem em inglês, saiu 9 mil. Foi um engano de gravação."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Vinte anos de piada",
+     "texto": "Anos depois, alguém pôs a cena na internet. De 20 mil visualizações num dia, saltou para 200 mil."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Melhor assim",
+     "texto": "Até quem nunca viu a série conhece a frase em inglês. Oito mil estava certo. Nove mil ficou para a história."
+    }
+   ],
+   "perguntas": [
+    "Que erro virou piada entre vocês?",
+    "De 0 a 9 mil, qual é a fome de vocês agora?"
+   ],
+   "fontes": [
+    {
+     "nome": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/khal/dragon-ball-z-things-you-didnt-know"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Dragon Ball Z"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "dbz-vegeta",
+   "tipo": "tema",
+   "nomes": [
+    "Vegeta"
+   ],
+   "categorias": [
+    "animes",
+    "desenhos",
+    "acao",
+    "series"
+   ],
+   "assunto": "Vegeta",
+   "titulo": "Vegeta devia sair cedo da história",
+   "chamada": "O vilão ficou, e os fãs votaram nele.",
+   "resumo": "O vilão que o público salvou",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "mascaras",
+     "titulo": "Só uma visita",
+     "texto": "Vegeta chega a “Dragon Ball Z” como vilão. O plano do autor era que ele saísse no fim daquela primeira batalha."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "A votação",
+     "texto": "O público pensou diferente. Akira Toriyama contou que ele chegou a ter mais votos que Goku entre os favoritos."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Por um triz",
+     "texto": "Ele ficou e ainda passou perto do fim em três fases diferentes da série."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Orgulho é orgulho",
+     "texto": "Segundo uma contagem, em toda a série Vegeta só disse o nome “Goku” oito vezes. Amigos, sim. Admitir já é outra coisa."
+    }
+   ],
+   "perguntas": [
+    "De que vilão vocês gostam mais que do herói?",
+    "Quem de vocês é mais orgulhoso?"
+   ],
+   "fontes": [
+    {
+     "nome": "Complex",
+     "url": "https://www.complex.com/pop-culture/a/khal/dragon-ball-z-things-you-didnt-know"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Dragon Ball Z"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "flow-gato",
+   "tipo": "tema",
+   "nomes": [
+    "Flow"
+   ],
+   "categorias": [
+    "desenhos",
+    "animacao",
+    "aventura",
+    "familia",
+    "independente",
+    "filmes"
+   ],
+   "assunto": "Flow",
+   "titulo": "O gato ficou mudo diante do microfone",
+   "chamada": "Um filme sem falas precisava de um bom miado.",
+   "resumo": "Os bichos de Flow",
+   "cena": "rio",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Um medo antigo",
+     "texto": "Aos 15 anos, o letão Gints Zilbalodis fez um curta sobre um gato com medo de água. Anos depois, a ideia cresceu e virou “Flow”."
+    },
+    {
+     "cena": "rio",
+     "titulo": "Equipe pequena",
+     "texto": "Não há gente nem diálogo, só bichos num barco. Toda a água do filme foi feita por duas pessoas."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Silêncio no estúdio",
+     "texto": "O responsável pelo som quis gravar o próprio gato. Era só apontar o microfone, e ele se calava. O jeito foi esconder microfones pela casa."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Do barquinho ao mundo",
+     "texto": "Custou 3,5 milhões de euros, levou cinco anos e meio e estreou em Cannes. E o gato, claro, não deu entrevista."
+    }
+   ],
+   "perguntas": [
+    "Que bicho cada um seria naquele barco?",
+    "Que medo vocês já venceram juntos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Empire",
+     "url": "https://empireonline.com/movies/features/flow-making-of-gints-zilbalodis-article"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Flow",
+     "Straume"
+    ],
+    "anos": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "scooby-ao-contrario",
+   "tipo": "tema",
+   "nomes": [
+    "Scooby-Doo"
+   ],
+   "categorias": [
+    "desenhos",
+    "familia",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Scooby-Doo",
+   "titulo": "Scooby é um campeão ao contrário",
+   "chamada": "Perguntaram como era o cão perfeito. E fizeram o oposto.",
+   "resumo": "O cachorro todo errado",
+   "cena": "casarao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Assustador demais",
+     "texto": "Em 1969, a ideia era um desenho de casa mal-assombrada. O chefe do canal achou que dava medo e disse não."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Duas horas depois",
+     "texto": "Fred Silverman refez o plano em umas duas horas: Salsicha e o cachorro seriam o centro, e tudo ficaria mais engraçado."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Obrigado, Sinatra",
+     "texto": "Faltava o nome. Num voo de madrugada, ele ouviu Frank Sinatra cantarolar umas sílabas soltas. Dali tirou Scooby-Doo."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Tudo ao contrário",
+     "texto": "O desenhista Iwao Takamoto perguntou a quem criava a raça como era um dogue alemão perfeito. E desenhou o avesso. Ninguém ama Scooby por ser perfeito."
+    }
+   ],
+   "perguntas": [
+    "Que defeito do outro vocês adoram?",
+    "Quem seria o Salsicha da casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://www.mentalfloss.com/entertainment/tv/13-fun-facts-about-scooby-doo"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Scooby-Doo, Cadê Você!",
+     "Scooby-Doo, Where Are You!"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "marble-hornets-nome",
+   "tipo": "tema",
+   "nomes": [
+    "O nome de Marble Hornets"
+   ],
+   "categorias": [
+    "webseries",
+    "terror",
+    "suspense",
+    "series"
+   ],
+   "assunto": "O nome de Marble Hornets",
+   "titulo": "O título estava na beira da estrada",
+   "chamada": "Ele prometeu usar a primeira coisa que visse.",
+   "resumo": "De onde veio Marble Hornets",
+   "cena": "esgoto",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "Uma ideia da internet",
+     "texto": "Em 2009, Troy Wagner e Joseph DeLage leram sobre o Slender Man, um monstro inventado num fórum. Dez dias depois, o primeiro vídeo estava no ar."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "A próxima coisa",
+     "texto": "Faltava o nome. Troy decidiu usar o que aparecesse pela frente. Viu placas de mármore e um carro com a palavra “hornets”, vespas."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Fichinhas de papel",
+     "texto": "Os primeiros 26 episódios foram planejados em fichas. O dinheiro para começar era de uns 500 dólares."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Virou fenômeno",
+     "texto": "A série passou de 125 milhões de visualizações. Nada mau para um nome achado na rua."
+    }
+   ],
+   "perguntas": [
+    "Que nome teria a série de vocês, pelo que há na janela?",
+    "Vocês veriam essa sozinhos, à noite?"
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipédia em inglês",
+     "url": "https://en.wikipedia.org/wiki/Marble_Hornets"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Marble Hornets"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "marble-hornets-operador",
+   "tipo": "tema",
+   "nomes": [
+    "O Operador de Marble Hornets"
+   ],
+   "categorias": [
+    "webseries",
+    "terror",
+    "series"
+   ],
+   "assunto": "O Operador de Marble Hornets",
+   "titulo": "O monstro usava chinelo e meia-calça",
+   "chamada": "Assustador na tela. Nos bastidores, nem tanto.",
+   "resumo": "A fantasia do Operador",
+   "cena": "mascaras",
+   "paginas": [
+    {
+     "cena": "mascaras",
+     "titulo": "Alto e sem rosto",
+     "texto": "O vilão de “Marble Hornets” é o Operador, um homem comprido, de terno, sem rosto."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "O segredo",
+     "texto": "Só dez anos depois, Joseph DeLage contou como o fez na primeira cena: chinelos presos com fita para ganhar altura e uma meia-calça na cabeça."
+    },
+    {
+     "cena": "discos",
+     "titulo": "O barulho estranho",
+     "texto": "O som chiado vinha de um aparelhinho musical modificado em casa por Tim Sutton, um dos atores."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Por que calar",
+     "texto": "Por anos, o grupo não revelou os truques. Dizia que o medo mora no que a gente não conhece. Agora que vocês sabem, tentem não rir."
+    }
+   ],
+   "perguntas": [
+    "O que dá mais medo: ver ou imaginar?",
+    "Que fantasia vocês fariam com o que há em casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipédia em inglês",
+     "url": "https://en.wikipedia.org/wiki/Marble_Hornets"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Marble Hornets"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "free-solo-camera",
+   "tipo": "tema",
+   "nomes": [
+    "Free Solo"
+   ],
+   "categorias": [
+    "documentario",
+    "inspiradores",
+    "aventura",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "Free Solo",
+   "titulo": "E se a câmera o fizesse cair?",
+   "chamada": "Para filmar um amigo sem corda, eles pararam para pensar.",
+   "resumo": "A dúvida por trás de Free Solo",
+   "cena": "estrelas",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Não era esse o filme",
+     "texto": "Jimmy Chin e Chai Vasarhelyi queriam só fazer um retrato do escalador Alex Honnold. Aí ele contou o plano: subir o El Capitan, de 900 metros, sem corda."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Uma longa pausa",
+     "texto": "A dupla parou por meses para decidir se devia filmar. Só seguiu em frente quando entendeu os riscos."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Ensaio na parede",
+     "texto": "A equipe era de escaladores e treinou com ele por dois anos. Onde ninguém cabia, ficavam câmeras sozinhas. Era ligar e torcer."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "3 de junho de 2017",
+     "texto": "Alex subiu. Para Jimmy, sucesso era o amigo vivo e a equipe a salvo. O filme foi só o que veio depois."
+    }
+   ],
+   "perguntas": [
+    "Vocês conseguiriam assistir sem tapar os olhos?",
+    "Que sonho do outro dá um friozinho na barriga?"
+   ],
+   "fontes": [
+    {
+     "nome": "No Film School",
+     "url": "https://nofilmschool.com/2018/10/free-solo-vasarhelyi-chin"
+    },
+    {
+     "nome": "Broadcast",
+     "url": "https://www.broadcastnow.co.uk/capturing-the-drama-of-a-free-solo-climb-up-el-capitan/5136372.article"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Free Solo"
+    ],
+    "anos": [
+     2018
+    ]
+   }
+  },
+  {
+   "id": "stop-making-sense-terno",
+   "tipo": "tema",
+   "nomes": [
+    "O terno gigante de Stop Making Sense"
+   ],
+   "categorias": [
+    "shows",
+    "documentario",
+    "musical",
+    "filmes"
+   ],
+   "assunto": "O terno gigante de Stop Making Sense",
+   "titulo": "O terno era maior que o cantor",
+   "chamada": "No palco, tudo cresce. Ele levou a sério.",
+   "resumo": "O terno de David Byrne",
+   "cena": "show",
+   "paginas": [
+    {
+     "cena": "show",
+     "titulo": "Um palco vazio",
+     "texto": "“Stop Making Sense” começa só com David Byrne, um violão e um toca-fitas. A cada música, chega mais gente da banda Talking Heads."
+    },
+    {
+     "cena": "capa",
+     "titulo": "Tudo é maior",
+     "texto": "Um amigo estilista disse a ele que, no palco, as coisas precisam ser maiores. Com o teatro japonês na cabeça, Byrne pediu um terno enorme."
+    },
+    {
+     "cena": "riso",
+     "titulo": "A roupa não voltou",
+     "texto": "O baterista Chris Frantz ficou sem a roupa, que estava na lavanderia. Usou uma camisa polo turquesa e teve de repeti-la até o fim das gravações."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Perdido e achado",
+     "texto": "Décadas depois, procuraram o filme original. Estava no cofre de outro estúdio. Restaurado, voltou aos cinemas em 2023. O terno continua enorme."
+    }
+   ],
+   "perguntas": [
+    "Que roupa exagerada cada um usaria num palco?",
+    "Que show vocês queriam ter visto juntos?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Ringer",
+     "url": "https://www.theringer.com/music/2023/9/27/23891070/stop-making-sense-talking-heads-movie-oral-history"
+    },
+    {
+     "nome": "Wikipédia em inglês",
+     "url": "https://en.wikipedia.org/wiki/Stop_Making_Sense"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Stop Making Sense"
+    ],
+    "anos": [
+     1984
+    ]
+   }
+  },
+  {
+   "id": "ia-aqui-espelho",
+   "tipo": "tema",
+   "nomes": [
+    "O espelho de Aqui"
+   ],
+   "categorias": [
+    "ia",
+    "drama",
+    "romance",
+    "filmes"
+   ],
+   "assunto": "O espelho de Aqui",
+   "titulo": "Um espelho que devolvia a juventude",
+   "chamada": "Tom Hanks olhava para o monitor e se via jovem de novo.",
+   "resumo": "O espelho da juventude",
+   "cena": "espelho",
+   "paginas": [
+    {
+     "cena": "casarao",
+     "titulo": "Uma vida num lugar só",
+     "texto": "Em “Aqui”, Tom Hanks e Robin Wright atravessam décadas, da juventude à velhice."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Estudando um rosto",
+     "texto": "Um computador aprendeu com fotos e vídeos antigos de Hanks. No primeiro teste, em 2022, ele ficou parecido com o jovem de “Quero Ser Grande”."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Quase na hora",
+     "texto": "No estúdio, um monitor mostrava os atores mais novos enquanto ensaiavam. O atraso era de um piscar de olhos."
+    },
+    {
+     "cena": "nomes",
+     "titulo": "Cinco Toms",
+     "texto": "Hanks aparece em cinco idades. Robin, em quatro. A máquina cuidou do rosto. O jeito de andar e de olhar, isso ainda foi com eles."
+    }
+   ],
+   "perguntas": [
+    "Que idade vocês visitariam por um dia?",
+    "O que diriam um ao outro aos 18 anos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Creative Bloq",
+     "url": "https://www.creativebloq.com/ai/this-is-how-ai-helped-radically-de-age-tom-hanks-in-the-new-movie-here"
+    },
+    {
+     "nome": "PetaPixel",
+     "url": "https://petapixel.com/2025/03/05/this-is-the-insane-de-aging-tech-used-in-tom-hanks-movie-here"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Aqui",
+     "Here"
+    ],
+    "anos": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "ia-vizinhos",
+   "tipo": "tema",
+   "nomes": [
+    "Dear Upstairs Neighbors"
+   ],
+   "categorias": [
+    "ia",
+    "curtas",
+    "animacao",
+    "comedia",
+    "filmes"
+   ],
+   "assunto": "Dear Upstairs Neighbors",
+   "titulo": "O barulho do vizinho virou filme",
+   "chamada": "Ela não conseguia dormir. Então fez um curta.",
+   "resumo": "Os vizinhos de cima",
+   "cena": "casarao",
+   "paginas": [
+    {
+     "cena": "casarao",
+     "titulo": "Quem está aí em cima?",
+     "texto": "Na pandemia, a diretora Connie He passava o dia no apartamento, ouvindo os barulhos do andar de cima. Não conseguia dormir."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Da insônia ao desenho",
+     "texto": "Ela, que já tinha trabalhado em “Divertida Mente 2”, transformou aquilo no curta “Dear Upstairs Neighbors”, ou “Queridos vizinhos de cima”."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Primeiro o artista",
+     "texto": "A equipe usou inteligência artificial, mas não bastava escrever um pedido. Artistas animavam a cena, e a máquina a vestia de pintura."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Sem pressa",
+     "texto": "Ela diz que nunca quis economizar tempo. Queria que a imagem sentisse o mesmo que a personagem. Em 2026, o curta chegou ao festival de Tribeca."
+    }
+   ],
+   "perguntas": [
+    "Qual foi o vizinho mais barulhento de vocês?",
+    "O que vocês fazem quando o sono não vem?"
+   ],
+   "fontes": [
+    {
+     "nome": "No Film School",
+     "url": "https://nofilmschool.com/dear-upstairs-neighbors-hybrid-ai-short-film"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "ver": {
+    "nomes": [
+     "Dear Upstairs Neighbors"
+    ],
+    "anos": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "ia-now-and-then",
+   "tipo": "tema",
+   "nomes": [
+    "A última música dos Beatles"
+   ],
+   "categorias": [
+    "ia",
+    "shows",
+    "musical"
+   ],
+   "assunto": "A última música dos Beatles",
+   "titulo": "A voz estava presa atrás do piano",
+   "chamada": "Uma fita caseira esperou décadas por uma máquina que soubesse ouvir.",
+   "resumo": "A última canção dos Beatles",
+   "cena": "discos",
+   "paginas": [
+    {
+     "cena": "discos",
+     "titulo": "Uma fita dos anos 1970",
+     "texto": "John Lennon gravou “Now and Then” em casa, cantando ao piano. O som era ruim, e a voz se misturava às teclas."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Ainda não dava",
+     "texto": "Em 1995, os outros três tentaram terminar a canção. Não havia como separar a voz do piano, e ela voltou para a gaveta."
+    },
+    {
+     "cena": "robo",
+     "titulo": "A máquina que ouve",
+     "texto": "Anos depois, a equipe de Peter Jackson ensinou um computador a reconhecer cada som. A voz de John saiu sozinha, limpa."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Os quatro outra vez",
+     "texto": "Paul e Ringo gravaram de novo, e as guitarras de George vinham de 1995. Em 2023, a música saiu. Para Ringo, foi o mais perto de ter John de volta na sala."
+    }
+   ],
+   "perguntas": [
+    "Que voz antiga vocês queriam ouvir de novo?",
+    "Que áudio um do outro vocês guardam?"
+   ],
+   "fontes": [
+    {
+     "nome": "MusicRadar",
+     "url": "https://www.musicradar.com/news/ai-stem-separation-now-and-then-the-beatles"
+    }
+   ],
+   "revisado": "2026-12-31",
+   "semTitulo": true
   }
  ]
 }
