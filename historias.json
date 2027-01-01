@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-31",
+ "em": "2027-01-01",
  "historias": [
   {
    "id": "prilili",
@@ -14321,6 +14321,856 @@
    ],
    "revisado": "2026-12-31",
    "semTitulo": true
+  },
+  {
+   "id": "fire-of-love-arquivo",
+   "tipo": "tema",
+   "nomes": [
+    "Fire of Love"
+   ],
+   "categorias": [
+    "documentario",
+    "catastrofes",
+    "romance",
+    "documentarios",
+    "filmes"
+   ],
+   "assunto": "Fire of Love",
+   "titulo": "O casal que filmava vulcões",
+   "chamada": "Eles deixaram centenas de horas de imagens. Quase nenhuma tinha som.",
+   "resumo": "O amor à beira do vulcão",
+   "cena": "terremoto",
+   "paginas": [
+    {
+     "cena": "terremoto",
+     "titulo": "Um amor diferente",
+     "texto": "Katia e Maurice Krafft eram franceses, casados e apaixonados por vulcões. Os dois filmavam bem de perto o que quase todo mundo só vê de longe."
+    },
+    {
+     "cena": "neve",
+     "titulo": "A viagem que não saiu",
+     "texto": "A diretora Sara Dosa planejava um filme na Sibéria. A visita marcada para abril de 2020 caiu com a pandemia. Então a equipe se voltou para o arquivo do casal."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Filme mudo",
+     "texto": "Eram centenas de horas de vulcões, mas as imagens de campo vieram sem som. Só nas aparições na TV dava para ouvir os dois conversando."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "A voz estava nos livros",
+     "texto": "O casal escreveu quase 20 livros, muitos em primeira pessoa. Foi uma das pistas para contar a história dos dois: o que o filme não dizia, o papel guardava."
+    }
+   ],
+   "perguntas": [
+    "Que paixão vocês dois dividem?",
+    "Se alguém achasse os vídeos de vocês, que história contaria?"
+   ],
+   "fontes": [
+    {
+     "nome": "Slant Magazine",
+     "url": "https://www.slantmagazine.com/film/sara-dosa-interview-fire-of-love/"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Fire of Love"
+    ],
+    "anos": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "eles-nao-envelhecerao-labios",
+   "tipo": "tema",
+   "nomes": [
+    "Eles Não Envelhecerão"
+   ],
+   "categorias": [
+    "documentario",
+    "guerra",
+    "documentarios",
+    "filmes"
+   ],
+   "assunto": "Eles Não Envelhecerão",
+   "titulo": "Leram os lábios de cem anos atrás",
+   "chamada": "Os soldados falavam, mas o filme era mudo. Alguém precisava descobrir o quê.",
+   "resumo": "A voz dos soldados",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "rolos",
+     "titulo": "Bocas sem voz",
+     "texto": "As imagens da Primeira Guerra eram mudas. Os soldados conversavam diante da câmera, e ninguém sabia mais o que diziam."
+    },
+    {
+     "cena": "tribunal",
+     "titulo": "Ajuda de outro mundo",
+     "texto": "Peter Jackson chamou leitores de lábios que costumam trabalhar com a polícia, descobrindo falas em câmeras de segurança sem som."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Uma voz para cada um",
+     "texto": "Atores então deram voz àquelas palavras. Elas se juntaram a entrevistas de antigos combatentes, guardadas nos arquivos da BBC."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Sem professor no meio",
+     "texto": "O filme não tem historiador nem narrador. São só eles contando. Jackson queria atravessar a névoa do tempo e trazer aqueles homens para perto."
+    }
+   ],
+   "perguntas": [
+    "Que conversa antiga da família vocês queriam ouvir?",
+    "O que vocês diriam para uma câmera, pensando em daqui a cem anos?"
+   ],
+   "fontes": [
+    {
+     "nome": "The Irish Times",
+     "url": "https://www.irishtimes.com/culture/film/lip-readers-give-a-voice-to-peter-jackson-s-first-world-war-soldiers-1.3658405"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Eles Não Envelhecerão",
+     "They Shall Not Grow Old"
+    ],
+    "anos": [
+     2018
+    ]
+   }
+  },
+  {
+   "id": "eles-nao-envelhecerao-cores",
+   "tipo": "tema",
+   "nomes": [
+    "As cores de Eles Não Envelhecerão"
+   ],
+   "categorias": [
+    "documentario",
+    "guerra",
+    "documentarios",
+    "filmes"
+   ],
+   "assunto": "As cores de Eles Não Envelhecerão",
+   "titulo": "A cor mais difícil era a da farda",
+   "chamada": "Mais de 400 artistas pintaram uma guerra que só existia em preto e branco.",
+   "resumo": "As cores da Primeira Guerra",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "rolos",
+     "titulo": "Tudo andava estranho",
+     "texto": "O filme antigo tinha cerca de 13 imagens por segundo. Hoje são 24. Foi preciso acertar o ritmo para os soldados andarem como gente de verdade."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "Quadro por quadro",
+     "texto": "Mais de 400 artistas trabalharam nas imagens. Um historiador explicava, cena a cena, o posto de cada soldado e a cor da sua farda."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Uma cor que fugia",
+     "texto": "O tom da farda britânica deu um trabalho danado para acertar. A equipe também fotografou os lugares reais, para copiar as cores da paisagem."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Cada um com a sua camisa",
+     "texto": "Alguns soldados usavam camisas compradas por conta própria. A equipe variou as cores delas. Assim, a tropa deixou de ser uma massa cinza e virou gente."
+    }
+   ],
+   "perguntas": [
+    "Que foto antiga vocês queriam ver colorida?",
+    "Que roupa de vocês conta uma história?"
+   ],
+   "fontes": [
+    {
+     "nome": "Yahoo Movies UK",
+     "url": "https://www.yahoo.com/news/world-war-colour-peter-jackson-made-100-year-old-footage-look-brand-new-143239900.html"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Eles Não Envelhecerão",
+     "They Shall Not Grow Old"
+    ],
+    "anos": [
+     2018
+    ]
+   }
+  },
+  {
+   "id": "ia-aneis-fuga",
+   "tipo": "tema",
+   "nomes": [
+    "Os soldados digitais de O Senhor dos Anéis"
+   ],
+   "categorias": [
+    "ia",
+    "fantasia",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Os soldados digitais de O Senhor dos Anéis",
+   "titulo": "Alguns guerreiros preferiram fugir",
+   "chamada": "Deram um cérebro a cada soldado digital. Nem todos quiseram brigar.",
+   "resumo": "O exército que pensava",
+   "cena": "armadura",
+   "paginas": [
+    {
+     "cena": "armadura",
+     "titulo": "Gente demais",
+     "texto": "Para as batalhas de “O Senhor dos Anéis”, juntar uns 70 mil figurantes de verdade estava fora de questão."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Um cérebro para cada um",
+     "texto": "Stephen Regelous criou então o programa Massive. Nele, cada guerreiro digital enxerga, ouve e decide sozinho o que fazer."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "Aprenderam com dublês",
+     "texto": "Os movimentos vinham de dublês de verdade, gravados pela equipe. Mas a escolha de cada golpe ficava com o soldado do computador."
+    },
+    {
+     "cena": "deserto",
+     "titulo": "Pernas para que te quero",
+     "texto": "No primeiro teste, mil guerreiros prateados enfrentaram mil dourados. No meio da confusão, alguns saíram correndo para as colinas."
+    }
+   ],
+   "perguntas": [
+    "Numa batalha dessas, quem de vocês correria primeiro?",
+    "Quem decide mais rápido na hora do aperto?"
+   ],
+   "fontes": [
+    {
+     "nome": "WIRED",
+     "url": "https://wirednews.pages.dev/2002/12/digital-actors-in-rings-can-think"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "O Senhor dos Anéis: As Duas Torres",
+     "The Lord of the Rings: The Two Towers"
+    ],
+    "anos": [
+     2002
+    ]
+   }
+  },
+  {
+   "id": "marcel-casamento",
+   "tipo": "tema",
+   "nomes": [
+    "Marcel the Shell"
+   ],
+   "categorias": [
+    "webseries",
+    "curtas",
+    "animacao",
+    "comedia",
+    "familia"
+   ],
+   "assunto": "Marcel the Shell",
+   "titulo": "A conchinha nasceu num quarto apertado",
+   "chamada": "Uma piada de casamento, um par de sapatinhos e 48 horas.",
+   "resumo": "Marcel, a concha de sapatos",
+   "cena": "casarao",
+   "paginas": [
+    {
+     "cena": "casarao",
+     "titulo": "Sem espaço",
+     "texto": "Jenny Slate e Dean Fleischer Camp foram ao casamento de um amigo e ficaram num quarto minúsculo. Ela se sentia espremida ali dentro."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Uma vozinha",
+     "texto": "Para mostrar o aperto, Jenny começou a falar com uma voz bem pequenininha. A brincadeira pegou, e os dois não pararam mais."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Concha, olho e sapato",
+     "texto": "Dean resolveu entrevistar aquela voz. Comprou uma concha, sapatinhos e olhinhos de plástico. Gravou, montou e animou tudo em umas 48 horas."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Do quarto para o mundo",
+     "texto": "O curta chegou ao YouTube em outubro de 2010 e foi premiado no festival da AFI. Depois veio um livro infantil e, em 2022, Marcel ganhou os cinemas num longa."
+    }
+   ],
+   "perguntas": [
+    "Que voz boba só existe entre vocês dois?",
+    "Que piada de vocês daria um filme?"
+   ],
+   "fontes": [
+    {
+     "nome": "SlashFilm",
+     "url": "https://www.slashfilm.com/1150509/marcel-the-shell-with-shoes-on-was-born-out-of-a-cramped-wedding"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Marcel the Shell with Shoes On"
+    ],
+    "anos": [
+     2022,
+     2010
+    ]
+   }
+  },
+  {
+   "id": "rango-teatro",
+   "tipo": "tema",
+   "nomes": [
+    "Rango"
+   ],
+   "categorias": [
+    "faroeste",
+    "animacao",
+    "aventura",
+    "comedia",
+    "familia",
+    "filmes"
+   ],
+   "assunto": "Rango",
+   "titulo": "O desenho foi encenado de verdade",
+   "chamada": "Em vez de só gravar as vozes, o elenco correu pelo cenário.",
+   "resumo": "Os bastidores de Rango",
+   "cena": "discos",
+   "paginas": [
+    {
+     "cena": "discos",
+     "titulo": "O jeito de sempre",
+     "texto": "Na maioria das animações, o ator grava suas falas num estúdio vazio, diante do microfone. Gore Verbinski não queria isso em “Rango”."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Um teatrinho no deserto",
+     "texto": "Ele montou um cenário simples da cidade do filme e pôs o elenco para atuar junto. Um animador disse que parecia uma pequena trupe de teatro."
+    },
+    {
+     "cena": "desenho",
+     "titulo": "De olho nos gestos",
+     "texto": "Os atores corriam feito desenho animado. Os animadores estudavam os olhares, o corpo e os pequenos gestos de cada um."
+    },
+    {
+     "cena": "deserto",
+     "titulo": "Poeira de mentira",
+     "texto": "O diretor queria um faroeste sujo e suado, quase com cheiro. E conseguiu, num filme em que nem um grão de areia é real: tudo foi feito no computador."
+    }
+   ],
+   "perguntas": [
+    "Se vocês fossem bichos num faroeste, quais seriam?",
+    "Quem de vocês é mais teatral contando uma história?"
+   ],
+   "fontes": [
+    {
+     "nome": "CBS News",
+     "url": "https://www.cbsnews.com/news/rango-anatomy-of-a-live-animation"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Rango"
+    ],
+    "anos": [
+     2011
+    ]
+   }
+  },
+  {
+   "id": "bravura-saia",
+   "tipo": "tema",
+   "nomes": [
+    "A Mattie de Bravura Indômita"
+   ],
+   "categorias": [
+    "faroeste",
+    "drama",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "A Mattie de Bravura Indômita",
+   "titulo": "A mãe costurou a saia na véspera",
+   "chamada": "Uma menina de 13 anos, um pano rústico e a chance da vida dela.",
+   "resumo": "O teste de Hailee Steinfeld",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "Meses de procura",
+     "texto": "Os irmãos Coen passaram meses atrás da menina certa para viver Mattie Ross em “Bravura Indômita”."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Linha, agulha e mãe",
+     "texto": "Na noite antes do teste, Hailee Steinfeld, de 13 anos, foi com a mãe a uma loja de tecidos. A mãe costurou uma saia, e uma blusa velha completou a roupa."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Tudo muito rápido",
+     "texto": "Dois dias depois, chamaram a menina de volta. Ela fez outro teste, com Jeff Bridges, diante dos Coen. Cerca de uma semana mais tarde, já estava no avião."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Só o começo",
+     "texto": "Era seu primeiro longa, e ele rendeu uma indicação ao Oscar. No último dia de filmagem, Jeff Bridges e Matt Damon disseram a ela: isto é só o começo."
+    }
+   ],
+   "perguntas": [
+    "Quem já fez um esforço de última hora por vocês?",
+    "Que “só o começo” vocês lembram com carinho?"
+   ],
+   "fontes": [
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2015/05/17/407308705/a-13-year-old-a-burlap-dress-and-a-career-launch-that-took-grit"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Bravura Indômita",
+     "True Grit"
+    ],
+    "anos": [
+     2010
+    ]
+   }
+  },
+  {
+   "id": "poseidon-queen-mary",
+   "tipo": "tema",
+   "nomes": [
+    "O Destino do Poseidon"
+   ],
+   "categorias": [
+    "catastrofes",
+    "aventura",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O Destino do Poseidon",
+   "titulo": "Ele estava no navio quando a onda veio",
+   "chamada": "O susto de um passageiro em 1937 virou um dos grandes filmes de desastre.",
+   "resumo": "A onda de verdade",
+   "cena": "mar",
+   "paginas": [
+    {
+     "cena": "mar",
+     "titulo": "Uma viagem em 1937",
+     "texto": "O escritor Paul Gallico viajava no Queen Mary quando uma onda gigante derrubou o navio para o lado. Por sorte, ninguém morreu."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "E se tivesse virado?",
+     "texto": "Gallico guardou aquele susto por décadas. Em 1969, lançou um romance sobre um navio que vira de cabeça para baixo."
+    },
+    {
+     "cena": "navio",
+     "titulo": "O navio voltou",
+     "texto": "No filme, a miniatura do Poseidon foi feita a partir das plantas do Queen Mary. E o próprio Queen Mary aparece em algumas cenas."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "Metade do bolso",
+     "texto": "O produtor Irwin Allen se ofereceu para levantar metade dos 5 milhões de dólares. O filme arrecadou mais de 160 milhões e abriu a porta para outros desastres."
+    }
+   ],
+   "perguntas": [
+    "Qual foi o maior susto de vocês numa viagem?",
+    "Um cruzeiro: sonho ou pesadelo?"
+   ],
+   "fontes": [
+    {
+     "nome": "TCM",
+     "url": "https://www.tcm.com/articles/1036665/the-poseidon-adventure"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "O Destino do Poseidon",
+     "The Poseidon Adventure"
+    ],
+    "anos": [
+     1972
+    ]
+   }
+  },
+  {
+   "id": "poseidon-cenario",
+   "tipo": "tema",
+   "nomes": [
+    "O cenário de O Destino do Poseidon"
+   ],
+   "categorias": [
+    "catastrofes",
+    "aventura",
+    "classicos",
+    "filmes"
+   ],
+   "assunto": "O cenário de O Destino do Poseidon",
+   "titulo": "O cenário balançava com o elenco dentro",
+   "chamada": "Cada dia de filmagem deixava os atores mais sujos. E era essa a ideia.",
+   "resumo": "O navio que balançava",
+   "cena": "navio",
+   "paginas": [
+    {
+     "cena": "navio",
+     "titulo": "O chão se mexia",
+     "texto": "Os cenários do navio foram montados sobre uma estrutura que se inclinava. Assim, os atores sentiam mesmo o balanço do Poseidon."
+    },
+    {
+     "cena": "escada",
+     "titulo": "Do começo ao fim",
+     "texto": "O filme foi rodado na ordem da história. A cada dia, o elenco ficava mais descabelado e mais sujo de óleo."
+    },
+    {
+     "cena": "torre",
+     "titulo": "A queda famosa",
+     "texto": "A maioria dos astros fez as próprias cenas de perigo. Já a queda sobre a claraboia ficou com o dublê Ernie Orsatti, e foi feita de verdade."
+    },
+    {
+     "cena": "mar",
+     "titulo": "O final que faltou",
+     "texto": "O plano era terminar com o navio virado, cercado de barcos de resgate. Para economizar, ficou só um helicóptero subindo. E bastou."
+    }
+   ],
+   "perguntas": [
+    "Numa aventura dessas, quem de vocês lideraria o grupo?",
+    "Que final simples já emocionou vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "TCM",
+     "url": "https://www.tcm.com/articles/1036665/the-poseidon-adventure"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "O Destino do Poseidon",
+     "The Poseidon Adventure"
+    ],
+    "anos": [
+     1972
+    ]
+   }
+  },
+  {
+   "id": "tudo-lugar-irmaos",
+   "tipo": "tema",
+   "nomes": [
+    "Os irmãos de Tudo em Todo o Lugar"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "comedia",
+    "ficcao",
+    "filmes"
+   ],
+   "assunto": "Os irmãos de Tudo em Todo o Lugar",
+   "titulo": "Aprenderam a lutar imitando filmes",
+   "chamada": "Não havia dinheiro para as aulas. Havia filmes de kung fu.",
+   "resumo": "Os irmãos Le",
+   "cena": "televisao",
+   "paginas": [
+    {
+     "cena": "televisao",
+     "titulo": "A escola era a TV",
+     "texto": "Os irmãos Andy e Brian Le queriam aprender artes marciais, mas a família, que tinha vindo do Vietnã, não podia pagar. Eles copiavam os filmes de kung fu."
+    },
+    {
+     "cena": "locadora",
+     "titulo": "Um canal entre amigos",
+     "texto": "Em 2011, abriram um canal no YouTube com o amigo Daniel Ma: o Martial Club. Os vídeos passaram de 100 milhões de visualizações."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "O convite",
+     "texto": "Depois eles foram criar as lutas de “Tudo em Todo o Lugar ao Mesmo Tempo”, com Michelle Yeoh. Ganharam liberdade para inventar."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Obrigado aos mestres",
+     "texto": "Andy diz que as lutas são uma homenagem ao cinema de Hong Kong. Os meninos que imitavam aqueles filmes agora devolviam o presente."
+    }
+   ],
+   "perguntas": [
+    "O que vocês aprenderam sozinhos, só de olhar?",
+    "Que filme vocês imitavam quando crianças?"
+   ],
+   "fontes": [
+    {
+     "nome": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/everything-everywhere-fight-scene-choreography/"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Tudo em Todo o Lugar ao Mesmo Tempo",
+     "Everything Everywhere All at Once"
+    ],
+    "anos": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "tudo-lugar-pochete",
+   "tipo": "tema",
+   "nomes": [
+    "A luta da pochete"
+   ],
+   "categorias": [
+    "marciais",
+    "acao",
+    "comedia",
+    "ficcao",
+    "filmes"
+   ],
+   "assunto": "A luta da pochete",
+   "titulo": "A arma secreta era uma pochete",
+   "chamada": "Ele treinou tanto que quase não precisou de dublê.",
+   "resumo": "Ke Huy Quan e a pochete",
+   "cena": "ringue",
+   "paginas": [
+    {
+     "cena": "ringue",
+     "titulo": "Uma luta bem boba",
+     "texto": "A primeira grande luta de “Tudo em Todo o Lugar ao Mesmo Tempo” é de Waymond, o marido gentil. A arma dele? Uma pochete."
+    },
+    {
+     "cena": "escada",
+     "titulo": "Treino e mais treino",
+     "texto": "Ke Huy Quan ensaiava sem parar com a pochete. Mesmo assim, um golpe não saía: enrolar a pochete no pescoço e chutá-la para a câmera."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Sem tempo para errar",
+     "texto": "Na hora de filmar, o diretor avisou que não dava para repetir muitas vezes. Na segunda tentativa, o golpe saiu."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Quase tudo é ele",
+     "texto": "Segundo os diretores, só um movimento da luta é de um dublê. O resto é o próprio Ke, com sua pochete e sua teimosia."
+    }
+   ],
+   "perguntas": [
+    "Que objeto da casa viraria a arma secreta de vocês?",
+    "O que vocês só conseguiram de tanto insistir?"
+   ],
+   "fontes": [
+    {
+     "nome": "Den of Geek",
+     "url": "https://www.denofgeek.com/movies/everything-everywhere-fight-scene-choreography/"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Tudo em Todo o Lugar ao Mesmo Tempo",
+     "Everything Everywhere All at Once"
+    ],
+    "anos": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "chefao-gato",
+   "tipo": "tema",
+   "nomes": [
+    "O gato de O Poderoso Chefão"
+   ],
+   "categorias": [
+    "crimes",
+    "classicos",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O gato de O Poderoso Chefão",
+   "titulo": "O gato não estava no roteiro",
+   "chamada": "Ele vivia solto no estúdio e roubou a cena de Marlon Brando.",
+   "resumo": "O gato do Chefão",
+   "cena": "alameda",
+   "paginas": [
+    {
+     "cena": "alameda",
+     "titulo": "Um ator sem contrato",
+     "texto": "O gato que aparece no colo de Don Corleone era um bichano de rua, que andava pelo estúdio. Ninguém tinha planejado nada com ele."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Sem dizer uma palavra",
+     "texto": "O diretor Francis Ford Coppola pegou o gato e o pôs nas mãos de Marlon Brando, sem explicar nada. Brando gostava de gatos e seguiu a cena."
+    },
+    {
+     "cena": "discos",
+     "titulo": "Ronronou demais",
+     "texto": "O gato adorou o colo. Ronronou tão alto que atrapalhou as falas de Brando. Pensaram até em pôr legendas."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "A última palavra",
+     "texto": "No fim, as falas foram gravadas de novo e encaixadas na cena. O homem mais temido do cinema precisou se repetir por causa de um gato feliz."
+    }
+   ],
+   "perguntas": [
+    "Que bicho já roubou a cena na casa de vocês?",
+    "Qual foi o melhor improviso de vocês dois?"
+   ],
+   "fontes": [
+    {
+     "nome": "SlashFilm",
+     "url": "https://www.slashfilm.com/676084/this-memorable-godfather-moment-almost-didnt-happen"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "O Poderoso Chefão",
+     "The Godfather"
+    ],
+    "anos": [
+     1972
+    ]
+   }
+  },
+  {
+   "id": "your-name-mitsuha",
+   "tipo": "tema",
+   "nomes": [
+    "Your Name"
+   ],
+   "categorias": [
+    "animes",
+    "romance",
+    "animacao",
+    "fantasia",
+    "filmes"
+   ],
+   "assunto": "Your Name",
+   "titulo": "A menina do campo é o diretor",
+   "chamada": "Ele saiu de casa aos 18 anos. E pôs essa vontade numa personagem.",
+   "resumo": "Mitsuha, de Your Name",
+   "cena": "sitio",
+   "paginas": [
+    {
+     "cena": "sitio",
+     "titulo": "Um lugar inventado",
+     "texto": "Itomori, a cidadezinha à beira do lago em “Your Name”, não existe. Mas quem a criou sabia bem como é crescer longe da cidade grande."
+    },
+    {
+     "cena": "alameda",
+     "titulo": "Mitsuha sou eu",
+     "texto": "Makoto Shinkai cresceu em Nagano, no interior do Japão, e saiu de casa aos 18 anos. Ele contou que Mitsuha, a menina que sonha com Tóquio, é praticamente ele."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "Tóquio de sonho",
+     "texto": "A Tóquio do filme também não é bem a de hoje. Mesmo com visitas aos lugares reais, ele quis mostrar a cidade que se imagina de longe."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O sonho foi longe",
+     "texto": "O filme arrecadou no Japão tanto quanto alguns sucessos de Hayao Miyazaki. Era a primeira vez que um anime de outro diretor conseguia isso."
+    }
+   ],
+   "perguntas": [
+    "Com que lugar vocês sonhavam quando crianças?",
+    "Se trocassem de corpo por um dia, o que fariam primeiro?"
+   ],
+   "fontes": [
+    {
+     "nome": "BFI Sight and Sound",
+     "url": "https://www.bfi.org.uk/sight-and-sound/interviews/trading-places-makoto-shinkai-your-name"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Your Name",
+     "Kimi no Na wa"
+    ],
+    "anos": [
+     2016
+    ]
+   }
+  },
+  {
+   "id": "your-name-banda",
+   "tipo": "tema",
+   "nomes": [
+    "A música de Your Name"
+   ],
+   "categorias": [
+    "animes",
+    "musical",
+    "romance",
+    "animacao",
+    "filmes"
+   ],
+   "assunto": "A música de Your Name",
+   "titulo": "Pediram uma música. A banda quis todas",
+   "chamada": "O diretor trocou os parceiros de sempre por uma banda que ele admirava.",
+   "resumo": "A banda de Your Name",
+   "cena": "discos",
+   "paginas": [
+    {
+     "cena": "discos",
+     "titulo": "Um fã na direção",
+     "texto": "Makoto Shinkai queria em “Your Name” o tipo de música que ele mesmo gostaria de ouvir. Pensou na banda japonesa RADWIMPS."
+    },
+    {
+     "cena": "show",
+     "titulo": "Por que só uma?",
+     "texto": "A banda não quis ficar só com a canção-tema. Quis fazer a trilha do filme inteiro."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Ar fresco",
+     "texto": "Foi uma mudança: Shinkai costumava trabalhar com outros músicos. Ele buscava algo diferente do que se ouve em animes e disse que a banda trouxe velocidade e ar fresco."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Nada a mudar",
+     "texto": "Tempos depois, perguntaram ao produtor Koichiro Ito se algo no filme o incomodava. Ele respondeu que não havia uma única coisa."
+    }
+   ],
+   "perguntas": [
+    "Qual música seria a trilha de vocês dois?",
+    "Que banda vocês chamariam para o filme de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "BFI Sight and Sound",
+     "url": "https://www.bfi.org.uk/sight-and-sound/interviews/trading-places-makoto-shinkai-your-name"
+    },
+    {
+     "nome": "Anime News Network",
+     "url": "https://www.animenewsnetwork.com/feature/2017-04-28/interview-comix-wave-koichiro-ito/.115324"
+    }
+   ],
+   "revisado": "2027-01-01",
+   "ver": {
+    "nomes": [
+     "Your Name",
+     "Kimi no Na wa"
+    ],
+    "anos": [
+     2016
+    ]
+   }
   }
  ]
 }
