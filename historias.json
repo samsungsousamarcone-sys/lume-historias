@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2027-01-01",
+ "em": "2027-01-02",
  "historias": [
   {
    "id": "prilili",
@@ -15169,6 +15169,861 @@
     ],
     "anos": [
      2016
+    ]
+   }
+  },
+  {
+   "id": "vidas-vento-vozes",
+   "tipo": "tema",
+   "nomes": [
+    "Os sons de Vidas ao Vento"
+   ],
+   "categorias": [
+    "animes",
+    "catastrofes",
+    "guerra",
+    "animacao",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "Os sons de Vidas ao Vento",
+   "titulo": "O motor do avião é uma boca",
+   "chamada": "Feche os olhos neste filme: até o terremoto tem voz de gente.",
+   "resumo": "Os sons de Vidas ao Vento",
+   "cena": "estrelas",
+   "paginas": [
+    {
+     "cena": "estrelas",
+     "titulo": "Um avião que respira",
+     "texto": "“Vidas ao Vento”, de Hayao Miyazaki, conta a história de um criador de aviões. Mas os motores que a gente ouve não vieram só de motores."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Feito com a boca",
+     "texto": "As válvulas e os canos de escape são sons de boca e de voz humana. Na primeira vez que o avião dá partida, dá para perceber: é uma pessoa."
+    },
+    {
+     "cena": "terremoto",
+     "titulo": "A terra geme",
+     "texto": "No terremoto, a voz volta. Há gritos agudos e rosnados graves, como os de um bicho enorme, que vão subindo enquanto as casas se aproximam."
+    },
+    {
+     "cena": "nave",
+     "titulo": "Do sonho ao susto",
+     "texto": "Os aviões dos sonhos de Jiro também têm esse som. É a mesma voz humana no sonho mais bonito e no dia mais assustador."
+    }
+   ],
+   "perguntas": [
+    "Qual barulho vocês sabem imitar melhor com a boca?",
+    "Que som faz vocês se sentirem em casa?"
+   ],
+   "fontes": [
+    {
+     "nome": "Kottke",
+     "url": "https://kottke.org/18/03/a-close-reading-of-miyazakis-sound-design-in-the-wind-rises"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Vidas ao Vento",
+     "The Wind Rises",
+     "Kaze Tachinu"
+    ],
+    "anos": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "vidas-vento-recusa",
+   "tipo": "tema",
+   "nomes": [
+    "Vidas ao Vento"
+   ],
+   "categorias": [
+    "animes",
+    "guerra",
+    "drama",
+    "animacao",
+    "filmes"
+   ],
+   "assunto": "Vidas ao Vento",
+   "titulo": "Ele disse não várias vezes ao próprio filme",
+   "chamada": "Era só um passatempo no papel. O produtor viu ali um filme.",
+   "resumo": "Por que Miyazaki não queria filmar",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Só por gosto",
+     "texto": "Hayao Miyazaki desenhava, como passatempo, um mangá sobre Jiro Horikoshi, engenheiro de aviões. Era para ser só isso."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Não, não e não",
+     "texto": "O produtor pediu que virasse filme. Miyazaki recusou muitas vezes: achava que não daria um bom filme, porque as crianças ficariam de fora."
+    },
+    {
+     "cena": "leitura",
+     "titulo": "Aprender a andar de novo",
+     "texto": "Havia outro problema: a equipe conhecia pouco daquela época. Foi preciso estudar fotos antigas, os modos no tatame e até o jeito de andar de quimono."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Valeu a teimosia",
+     "texto": "Ele chegou a brincar que, fazendo um filme assim, o estúdio cavava a própria cova. O passatempo que não daria um bom filme acabou indicado ao Oscar."
+    }
+   ],
+   "perguntas": [
+    "Que passatempo de vocês daria um filme?",
+    "Quem já convenceu vocês a fazer algo que deu certo?"
+   ],
+   "fontes": [
+    {
+     "nome": "Animation World Network",
+     "url": "https://www.awn.com/animationworld/the-hayao-miyazak%C4%B1-interview"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Vidas ao Vento",
+     "The Wind Rises",
+     "Kaze Tachinu"
+    ],
+    "anos": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "rwby-ideia",
+   "tipo": "tema",
+   "nomes": [
+    "RWBY"
+   ],
+   "categorias": [
+    "webseries",
+    "animes",
+    "animacao",
+    "acao",
+    "fantasia",
+    "series"
+   ],
+   "assunto": "RWBY",
+   "titulo": "“Tive uma ideia nova ontem!”",
+   "chamada": "Uma maratona de trabalho, quatro cores e quatro contos de fadas.",
+   "resumo": "Como nasceu RWBY",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Trinta e cinco horas",
+     "texto": "Monty Oum estava numa maratona de 35 horas animando quando, segundo ele, a ideia apareceu inteira: as personagens, o mundo e a história."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Assim, do nada",
+     "texto": "Ele trabalhava em “Red vs. Blue”. Um colega lembra que Monty chegou de repente dizendo que tinha tido uma ideia nova no dia anterior."
+    },
+    {
+     "cena": "lobo",
+     "titulo": "Contos de fadas de briga",
+     "texto": "Eram quatro lutadoras, cada uma com uma cor. Ruby vem de Chapeuzinho Vermelho, Weiss de Branca de Neve, Blake de A Bela e a Fera, e Yang de Cachinhos Dourados."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Quase sozinho",
+     "texto": "O primeiro trailer foi feito quase todo por ele. Foi o que convenceu a equipe e os chefes. E o nome da série vem das quatro cores: vermelho, branco, preto e amarelo."
+    }
+   ],
+   "perguntas": [
+    "Se vocês fossem de um conto de fadas, qual seria?",
+    "Que cor combina com cada um de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "Crunchyroll",
+     "url": "https://medium.com/crunchyroll/15-things-you-probably-didnt-know-about-rwby-65cf7ef1effe"
+    },
+    {
+     "nome": "Gigazine",
+     "url": "https://gigazine.net/gsc_news/en/20151024-rwby-interview"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "RWBY"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "rwby-japao",
+   "tipo": "tema",
+   "nomes": [
+    "RWBY no Japão"
+   ],
+   "categorias": [
+    "webseries",
+    "animes",
+    "animacao",
+    "acao",
+    "series"
+   ],
+   "assunto": "RWBY no Japão",
+   "titulo": "Da internet para os cinemas do Japão",
+   "chamada": "Fãs de anime fizeram uma série. E a terra dos animes quis ver.",
+   "resumo": "A viagem de RWBY",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Uma turma pequena",
+     "texto": "“RWBY” nasceu na internet, feita fora do Japão por gente apaixonada por animes. Eram de 15 a 20 pessoas, e menos de dez animavam."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "No último minuto",
+     "texto": "Cada episódio da segunda metade da primeira temporada levava duas ou três semanas. Alguns ainda não estavam prontos poucas horas antes de ir ao ar."
+    },
+    {
+     "cena": "cidade",
+     "titulo": "Ninguém tinha pensado nisso",
+     "texto": "A primeira temporada passou de 70 milhões de visualizações no YouTube. Mesmo assim, o estúdio não planejava ir ao Japão. Foi o pessoal de lá que chamou."
+    },
+    {
+     "cena": "plateia",
+     "titulo": "A volta para casa",
+     "texto": "Em novembro de 2015, a série dublada em japonês ganhou sessões em seis cinemas do país. A homenagem chegou à terra que a inspirou."
+    }
+   ],
+   "perguntas": [
+    "Que coisa vocês amam tanto que fariam a própria versão?",
+    "Vocês preferem ver dublado ou no idioma original?"
+   ],
+   "fontes": [
+    {
+     "nome": "Gigazine",
+     "url": "https://gigazine.net/gsc_news/en/20151024-rwby-interview"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "RWBY"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "irlandes-memoria",
+   "tipo": "tema",
+   "nomes": [
+    "O rosto jovem de O Irlandês"
+   ],
+   "categorias": [
+    "ia",
+    "crimes",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O rosto jovem de O Irlandês",
+   "titulo": "O computador reviu a carreira inteira deles",
+   "chamada": "Para lembrar como era De Niro mais novo, foi preciso rever tudo.",
+   "resumo": "A memória por trás de O Irlandês",
+   "cena": "espelho",
+   "paginas": [
+    {
+     "cena": "espelho",
+     "titulo": "Dos 24 em diante",
+     "texto": "Em “O Irlandês”, Robert De Niro, com 76 anos, vive o mesmo homem em várias idades. A mais nova é 24."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Dois anos de arquivo",
+     "texto": "Durante dois anos, a equipe juntou imagens da carreira toda de De Niro, Al Pacino e Joe Pesci."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Ache um igual",
+     "texto": "Um programa de inteligência artificial comparava cada rosto criado com essa coleção. Procurava momentos com a mesma luz, o mesmo ângulo e a mesma posição da boca."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "A emoção é deles",
+     "texto": "A máquina servia de conferência. Ninguém inventou expressões: cada gesto saiu da atuação dos três. O que mudou foi a idade, não o sentimento."
+    }
+   ],
+   "perguntas": [
+    "Que idade vocês gostariam de rever um no outro?",
+    "Qual foto antiga de vocês merece ir para a parede?"
+   ],
+   "fontes": [
+    {
+     "nome": "Animation World Network",
+     "url": "https://www.awn.com/print/vfxworld/irishman-solving-age-old-problem"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "O Irlandês",
+     "The Irishman"
+    ],
+    "anos": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "irlandes-teste",
+   "tipo": "tema",
+   "nomes": [
+    "O teste de O Irlandês"
+   ],
+   "categorias": [
+    "crimes",
+    "ia",
+    "drama",
+    "filmes"
+   ],
+   "assunto": "O teste de O Irlandês",
+   "titulo": "De Niro refez uma cena de 25 anos antes",
+   "chamada": "Antes de dizer sim ao filme, era preciso provar que dava certo.",
+   "resumo": "O teste com Os Bons Companheiros",
+   "cena": "rolos",
+   "paginas": [
+    {
+     "cena": "rolos",
+     "titulo": "De volta a 1990",
+     "texto": "Em 2015, Martin Scorsese pediu a De Niro que refizesse por um dia uma cena de “Os Bons Companheiros”, de 1990, no mesmo papel."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Dez semanas",
+     "texto": "A equipe passou dez semanas trabalhando para devolver a ele o rosto daquela época."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Nada no rosto",
+     "texto": "Scorsese não queria pontinhos colados na pele nem aparelhos nos atores. A saída foi uma câmera no centro e duas ao lado, que enxergavam luz infravermelha."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "Mil rostos",
+     "texto": "No filme pronto, cerca de mil tomadas têm rostos rejuvenescidos. E nenhum dos três precisou de pontinhos nem de maquiagem para ficar mais jovem."
+    }
+   ],
+   "perguntas": [
+    "Que dia da vida de vocês refariam igualzinho?",
+    "Vocês se reconheceriam com 25 anos a menos?"
+   ],
+   "fontes": [
+    {
+     "nome": "Animation World Network",
+     "url": "https://www.awn.com/print/vfxworld/irishman-solving-age-old-problem"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "O Irlandês",
+     "The Irishman"
+    ],
+    "anos": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "warhol-voz",
+   "tipo": "tema",
+   "nomes": [
+    "A voz de Andy Warhol"
+   ],
+   "categorias": [
+    "ia",
+    "documentario",
+    "series",
+    "documentarios"
+   ],
+   "assunto": "A voz de Andy Warhol",
+   "titulo": "Três minutos para devolver uma voz",
+   "chamada": "O artista que queria ser máquina ganhou uma voz feita por uma.",
+   "resumo": "A voz em Diários de Andy Warhol",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Um diário falado",
+     "texto": "Nos anos 1970, Andy Warhol ditava o seu diário todos os dias a Pat Hackett. Décadas depois, o diário virou série. Mas quem iria ler?"
+    },
+    {
+     "cena": "discos",
+     "titulo": "Só três minutos",
+     "texto": "O diretor Andrew Rossi quis a voz do próprio Warhol, com autorização da fundação que leva o nome dele. De gravação boa, sobraram 3 minutos e 12 segundos."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Um ator emprestou a alma",
+     "texto": "O computador aprendeu a voz com isso. Para soar mais humana, ela foi misturada às leituras do ator Bill Irwin."
+    },
+    {
+     "cena": "robo",
+     "titulo": "Ele já tinha tentado",
+     "texto": "Warhol dizia que queria ser uma máquina. Em 1982, criou até um robô para imitar a sua voz e os seus gestos. Faltou dinheiro, e ele nunca ficou pronto."
+    }
+   ],
+   "perguntas": [
+    "Que voz vocês gostariam de ouvir de novo?",
+    "O que escreveriam hoje no diário de vocês dois?"
+   ],
+   "fontes": [
+    {
+     "nome": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/an-ai-generated-andy-warhol-reads-his-diary-to-you-in-new-documentary-180979658/"
+    },
+    {
+     "nome": "Resemble AI",
+     "url": "https://www.resemble.ai/resources/andy-warhol"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Diários de Andy Warhol",
+     "The Andy Warhol Diaries"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "aranhaverso-tracos",
+   "tipo": "tema",
+   "nomes": [
+    "Os traços do Aranhaverso"
+   ],
+   "categorias": [
+    "ia",
+    "animacao",
+    "acao",
+    "aventura",
+    "filmes"
+   ],
+   "assunto": "Os traços do Aranhaverso",
+   "titulo": "O computador aprendeu a riscar como gente",
+   "chamada": "Bastava o herói virar a cabeça para o desenho sair do lugar.",
+   "resumo": "Os traços de Homem-Aranha no Aranhaverso",
+   "cena": "desenho",
+   "paginas": [
+    {
+     "cena": "desenho",
+     "titulo": "Cara de gibi",
+     "texto": "Em “Homem-Aranha no Aranhaverso”, os rostos têm riscos de tinta, como nos quadrinhos. Parecia simples. Não era."
+    },
+    {
+     "cena": "mascaras",
+     "titulo": "O queixo fugia",
+     "texto": "Colar os riscos no rosto não funcionava. Quando Miles virava a cabeça, a linha do queixo já não batia. E regras prontas de computador não pareciam feitas à mão."
+    },
+    {
+     "cena": "oficina",
+     "titulo": "Uns 600 exemplos",
+     "texto": "Então artistas desenharam os riscos em cerca de 600 imagens de cada personagem. Com elas, o computador aprendeu a sugerir onde cada traço devia ir."
+    },
+    {
+     "cena": "escrita",
+     "titulo": "Aluno e professor",
+     "texto": "Os artistas corrigiam os palpites com um pincel. Depois, as correções viraram uma nova aula, e o computador melhorou. A palavra final era da mão."
+    }
+   ],
+   "perguntas": [
+    "O que um de vocês ensinou ao outro?",
+    "Qual super-herói vocês desenhariam de olhos fechados?"
+   ],
+   "fontes": [
+    {
+     "nome": "fxguide",
+     "url": "https://www.fxguide.com/fxfeatured/ink-lines-and-machine-learning/"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Homem-Aranha no Aranhaverso",
+     "Homem-Aranha: No Aranhaverso",
+     "Spider-Man: Into the Spider-Verse"
+    ],
+    "anos": [
+     2018
+    ]
+   }
+  },
+  {
+   "id": "equilibrista-camera",
+   "tipo": "tema",
+   "nomes": [
+    "O Equilibrista"
+   ],
+   "categorias": [
+    "documentario",
+    "crimes",
+    "inspiradores",
+    "filmes",
+    "documentarios"
+   ],
+   "assunto": "O Equilibrista",
+   "titulo": "A câmera estava lá. Ninguém conseguiu filmar",
+   "chamada": "Um homem andou entre as Torres Gêmeas. Onde está o filme disso?",
+   "resumo": "A cena que falta em O Equilibrista",
+   "cena": "torre",
+   "paginas": [
+    {
+     "cena": "torre",
+     "titulo": "Um plano de cinema",
+     "texto": "Em 1974, Philippe Petit andou num cabo entre as Torres Gêmeas, sem licença. Houve disfarces, crachás falsos e um vigia que quase descobriu tudo."
+    },
+    {
+     "cena": "escada",
+     "titulo": "Quatro horas puxando",
+     "texto": "O amigo Jean-Louis Blondeau levou uma câmera de filmar. Mas passou quatro horas puxando o cabo pesado e, exausto, só conseguiu tirar fotos."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "Um presente",
+     "texto": "O diretor James Marsh achou isso uma sorte. Como não há filme, a cena não ficou gasta de tanto passar na TV."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "Numa noite só",
+     "texto": "A caminhada ganhou vida com fotos paradas, montadas numa única sessão, noite adentro, ao som de Erik Satie. A gente prende a respiração do mesmo jeito."
+    }
+   ],
+   "perguntas": [
+    "Qual momento de vocês ficou sem foto, mas não sai da memória?",
+    "Que loucura bonita vocês fariam juntos?"
+   ],
+   "fontes": [
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2008/0807/414197-marshj"
+    },
+    {
+     "nome": "Filmmaker Magazine",
+     "url": "https://filmmakermagazine.com/?p=4759"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "O Equilibrista",
+     "Man on Wire"
+    ],
+    "anos": [
+     2008
+    ]
+   }
+  },
+  {
+   "id": "equilibrista-rolos",
+   "tipo": "tema",
+   "nomes": [
+    "Os rolos de O Equilibrista"
+   ],
+   "categorias": [
+    "documentario",
+    "inspiradores",
+    "filmes",
+    "documentarios"
+   ],
+   "assunto": "Os rolos de O Equilibrista",
+   "titulo": "Nove rolos que ninguém tinha revelado",
+   "chamada": "O coração do filme estava guardado, sem nunca ter sido visto.",
+   "resumo": "O achado de O Equilibrista",
+   "cena": "leitura",
+   "paginas": [
+    {
+     "cena": "leitura",
+     "titulo": "Uma história para dormir",
+     "texto": "James Marsh já conhecia a caminhada entre as Torres Gêmeas até por um livro infantil que lia para os filhos. Faltava convencer o equilibrista, Philippe Petit."
+    },
+    {
+     "cena": "palco",
+     "titulo": "Entrevista na parede",
+     "texto": "Foram meses de conversa. Quando enfim topou, Petit não quis só falar: corria pela sala e subia pelas paredes para mostrar como foi."
+    },
+    {
+     "cena": "rolos",
+     "titulo": "O tesouro",
+     "texto": "E havia nove rolos de filme colorido, nunca revelados, com os amigos se preparando. Para o diretor, ali estava o centro da emoção do documentário."
+    },
+    {
+     "cena": "torre",
+     "titulo": "Cada um com seu talento",
+     "texto": "Marsh nunca pediu aulas de corda bamba a Petit. Tinha um bom motivo: o homem que filmou essa história sofre de vertigem."
+    }
+   ],
+   "perguntas": [
+    "O que vocês têm guardado e nunca mais olharam?",
+    "De que altura vocês têm coragem de olhar para baixo?"
+   ],
+   "fontes": [
+    {
+     "nome": "Filmmaker Magazine",
+     "url": "https://filmmakermagazine.com/?p=4759"
+    },
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/entertainment/2008/0807/414197-marshj"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "O Equilibrista",
+     "Man on Wire"
+    ],
+    "anos": [
+     2008
+    ]
+   }
+  },
+  {
+   "id": "awkward-caderno",
+   "tipo": "tema",
+   "nomes": [
+    "Awkward Black Girl"
+   ],
+   "categorias": [
+    "webseries",
+    "comedia",
+    "series"
+   ],
+   "assunto": "Awkward Black Girl",
+   "titulo": "Uma frase no caderno mudou tudo",
+   "chamada": "Sentada na cama, ela escreveu quem era. Muita gente se reconheceu.",
+   "resumo": "Issa Rae antes da fama",
+   "cena": "escrita",
+   "paginas": [
+    {
+     "cena": "escrita",
+     "titulo": "Sou sem jeito",
+     "texto": "Em Nova York, sentada na cama, Issa Rae escreveu no caderno que era uma moça negra e sem jeito. Percebeu que nunca tinha visto uma protagonista assim."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Curtinho de propósito",
+     "texto": "Ela já fazia outra série na internet, com episódios de sete minutos, e achava que isso espantava o público. Na nova, ficou em três ou quatro."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Era para a família",
+     "texto": "Publicou o primeiro episódio de “Awkward Black Girl” pensando em parentes e amigos. Da noite para o dia, ele se espalhou."
+    },
+    {
+     "cena": "estrelas",
+     "titulo": "O telefone tocou",
+     "texto": "A segunda temporada teve Pharrell Williams como produtor. Uma emissora recusou outro projeto dela, mas a HBO ligou pedindo ideias. Dali saiu “Insecure”."
+    }
+   ],
+   "perguntas": [
+    "Qual foi a situação mais sem jeito que vocês viveram juntos?",
+    "Que frase descreve cada um de vocês?"
+   ],
+   "fontes": [
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/transcripts/501159971"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Awkward Black Girl",
+     "The Misadventures of Awkward Black Girl"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "mortal-kombat-legacy",
+   "tipo": "tema",
+   "nomes": [
+    "Mortal Kombat: Legacy"
+   ],
+   "categorias": [
+    "webseries",
+    "marciais",
+    "acao",
+    "series"
+   ],
+   "assunto": "Mortal Kombat: Legacy",
+   "titulo": "O vídeo era secreto. A internet viu",
+   "chamada": "Um engano no YouTube, milhares de mensagens e uma série inteira.",
+   "resumo": "Como nasceu Mortal Kombat: Legacy",
+   "cena": "jogo",
+   "paginas": [
+    {
+     "cena": "jogo",
+     "titulo": "Do próprio bolso",
+     "texto": "Kevin Tancharoen pagou do próprio bolso um curta de “Mortal Kombat”. Era só para mostrar a produtores o filme que ele sonhava fazer."
+    },
+    {
+     "cena": "televisao",
+     "titulo": "Achou que era fechado",
+     "texto": "Ele pôs o vídeo no YouTube, numa página que pensava ser particular. Em junho de 2010, o mundo inteiro estava vendo."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Três mil recados",
+     "texto": "Jeri Ryan, a Sonya, tinha feito o curta como favor. Soube da confusão pelos fãs: ao chegar ao trabalho, havia uns 3 mil recados para ela."
+    },
+    {
+     "cena": "ringue",
+     "titulo": "O melhor engano",
+     "texto": "O estúdio gostou e deu a ele uma série de nove episódios para a internet, que estreou em abril de 2011. Sem o engano, ele mesmo não sabe se ela existiria."
+    }
+   ],
+   "perguntas": [
+    "Qual engano de vocês acabou dando certo?",
+    "Quem ganharia de quem numa partida de luta?"
+   ],
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2011-04-12-mortal-kombat-web-series-from-leak-to-legacy.html"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Mortal Kombat: Legacy"
+    ],
+    "serie": true
+   }
+  },
+  {
+   "id": "fracos-cabelo",
+   "tipo": "tema",
+   "nomes": [
+    "O cabelo de Onde os Fracos Não Têm Vez"
+   ],
+   "categorias": [
+    "faroeste",
+    "crimes",
+    "suspense",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "O cabelo de Onde os Fracos Não Têm Vez",
+   "titulo": "O penteado veio de uma foto de bar",
+   "chamada": "O vilão mais frio do cinema deve muito a um desconhecido de 1979.",
+   "resumo": "O cabelo de Anton Chigurh",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "O homem errado?",
+     "texto": "Chamado para o vilão de “Onde os Fracos Não Têm Vez”, Javier Bardem avisou aos irmãos Coen: não dirigia, falava mal inglês e detestava violência."
+    },
+    {
+     "cena": "riso",
+     "titulo": "Por isso mesmo",
+     "texto": "Os diretores responderam que talvez fosse por isso que o tinham chamado. Faltava descobrir a cara do personagem."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Um freguês qualquer",
+     "texto": "Na pesquisa, a equipe achou uma foto de 1979: um homem num bar do oeste do Texas, com um cabelo muito esquisito. Era aquele."
+    },
+    {
+     "cena": "espelho",
+     "titulo": "Meio trabalho feito",
+     "texto": "Bardem brincou que o cabelo atuava sozinho. Em algum lugar do Texas, um desconhecido inspirou um dos vilões mais lembrados do cinema."
+    }
+   ],
+   "perguntas": [
+    "Qual foi o pior corte de cabelo de vocês?",
+    "Quem de vocês faria melhor um vilão?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://mentalfloss.com/article/514963/15-fascinating-facts-about-no-country-old-men"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Onde os Fracos Não Têm Vez",
+     "No Country for Old Men"
+    ],
+    "anos": [
+     2007
+    ]
+   }
+  },
+  {
+   "id": "fracos-fumaca",
+   "tipo": "tema",
+   "nomes": [
+    "A fumaça de Onde os Fracos Não Têm Vez"
+   ],
+   "categorias": [
+    "faroeste",
+    "crimes",
+    "suspense",
+    "premiados",
+    "filmes"
+   ],
+   "assunto": "A fumaça de Onde os Fracos Não Têm Vez",
+   "titulo": "A fumaça era do filme do vizinho",
+   "chamada": "Dois grandes filmes, o mesmo deserto e um dia de trabalho perdido.",
+   "resumo": "Um dia parado no deserto",
+   "cena": "deserto",
+   "paginas": [
+    {
+     "cena": "deserto",
+     "titulo": "Verão no Texas",
+     "texto": "Em 2006, os irmãos Coen filmavam “Onde os Fracos Não Têm Vez” perto de Marfa, no Texas. Enfrentaram vento forte, redemoinhos de poeira e tempestades de verdade."
+    },
+    {
+     "cena": "jornal",
+     "titulo": "Que fumaça é aquela?",
+     "texto": "Um dia, uma nuvem de fumaça entrou na paisagem. Não era incêndio: era outro filme, “Sangue Negro”, testando um efeito ali perto."
+    },
+    {
+     "cena": "trem",
+     "titulo": "Todo mundo para casa",
+     "texto": "A fumaça aparecia na câmera, e não houve jeito. Os Coen cancelaram as filmagens daquele dia."
+    },
+    {
+     "cena": "sitio",
+     "titulo": "Uma vez bastou",
+     "texto": "Em compensação, a cena final foi num instante. Tommy Lee Jones disse toda a fala do xerife uma vez só. Explicou que vinha ensaiando."
+    }
+   ],
+   "perguntas": [
+    "Que imprevisto já mudou um passeio de vocês?",
+    "O que vocês fazem bem logo de primeira?"
+   ],
+   "fontes": [
+    {
+     "nome": "Mental Floss",
+     "url": "https://mentalfloss.com/article/514963/15-fascinating-facts-about-no-country-old-men"
+    }
+   ],
+   "revisado": "2027-01-02",
+   "ver": {
+    "nomes": [
+     "Onde os Fracos Não Têm Vez",
+     "No Country for Old Men"
+    ],
+    "anos": [
+     2007
     ]
    }
   }
